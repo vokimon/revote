@@ -10,9 +10,17 @@ var priceLabelOffset = 250;
 
 var votes = function(v) { return d3.format(',.0f')(v).replace(/,/gi,'.');};
 
+function getProps(vn) {
+	return {
+		...vn.attrs,
+		poll: Revote.scenario()
+	};
+}
+
 const DHondtPriceBar = {};
 DHondtPriceBar.view = function(vn) {
-	var poll = Revote.scenario();
+	var props = getProps(vn)
+	var poll = props.poll;
 	var width = vn.dom?vn.dom.scrollWidth:500;
 	var height = vn.dom?vn.dom.scrollHeight:400;
 	var parentWidth = vn.dom?vn.dom.getParent().scrollWidth:400;
