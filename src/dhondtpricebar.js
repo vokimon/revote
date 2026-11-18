@@ -185,7 +185,7 @@ class DHondtPriceBarD3 {
 
 	update(element, props) {
 		var state = this
-		var poll = Revote.scenario();
+		var poll = props.poll;
 		if (poll === undefined) return
 
 		var width = element.scrollWidth - margin.left -margin.right;
