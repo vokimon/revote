@@ -14,40 +14,6 @@ var votes = function(v) { return d3.format(',.0f')(v).replace(/,/gi,'.');};
 var margin = { left: 70, top: 48, bottom: 24, right: 24 };
 var barwidth = 24;
 
-const DHondtPriceBar = {};
-
-function getProps(vn) {
-	return {
-		...vn.attrs,
-		poll: Revote.scenario()
-	};
-}
-
-DHondtPriceBar.view = function(vn) {
-	return m('.dhondtbars');
-};
-DHondtPriceBar.oninit = function(vn) {
-	vn.state.unsubscribe = Revote.subscribe(function() {
-		vn.state.d3?.update(vn.dom, getProps(vn));
-	})
-	window.addEventListener('resize', function() {
-		//console.log("onresize");
-		vn.state.d3?.update(vn.dom, getProps(vn));
-	});
-};
-DHondtPriceBar.onupdate = function(vn) {
-	//console.log("updating");
-	vn.state.d3?.update(vn.dom, getProps(vn));
-};
-DHondtPriceBar.oncreate = function(vn) {
-	vn.state.d3 = new DHondtPriceBarD3(vn.dom, getProps(vn))
-};
-DHondtPriceBar.onremove = function(vn) {
-	vn.state.unsubscribe?.();
-	vn.state.d3?.destroy();
-	vn.state.d3 = null;
-}
-
 class DHondtPriceBarD3 {
 	constructor(element, props) {
 		var state = this;
@@ -340,6 +306,41 @@ class DHondtPriceBarD3 {
 		state.priceLabel.update(poll.seatPrice);
 	}
 };
+
+const DHondtPriceBar = {};
+
+function getProps(vn) {
+	return {
+		...vn.attrs,
+		poll: Revote.scenario()
+	};
+}
+
+DHondtPriceBar.view = function(vn) {
+	return m('.dhondtbars');
+};
+DHondtPriceBar.oninit = function(vn) {
+	vn.state.unsubscribe = Revote.subscribe(function() {
+		//console.log("data update");
+		vn.state.d3?.update(vn.dom, getProps(vn));
+	})
+	window.addEventListener('resize', function() {
+		//console.log("onresize");
+		vn.state.d3?.update(vn.dom, getProps(vn));
+	});
+};
+DHondtPriceBar.onupdate = function(vn) {
+	//console.log("props update", vn.attrs);
+	vn.state.d3?.update(vn.dom, getProps(vn));
+};
+DHondtPriceBar.oncreate = function(vn) {
+	vn.state.d3 = new DHondtPriceBarD3(vn.dom, getProps(vn))
+};
+DHondtPriceBar.onremove = function(vn) {
+	vn.state.unsubscribe?.();
+	vn.state.d3?.destroy();
+	vn.state.d3 = null;
+}
 
 export default DHondtPriceBar;
 
