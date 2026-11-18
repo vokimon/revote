@@ -38,7 +38,6 @@ DHondtPriceBar.view = function(vn) {
 	}));
 };
 DHondtPriceBar.oninit = function(vn) {
-	vn.state.d3 = new DHondtPriceBarD3(vn.dom, getProps(vn))
 	Revote.subscribe(function() {
 		vn.state.d3?.updateData(vn.dom, getProps(vn));
 	})
@@ -52,12 +51,12 @@ DHondtPriceBar.onupdate = function(vn) {
 	vn.state.d3?.updateData(vn.dom, getProps(vn));
 };
 DHondtPriceBar.oncreate = function(vn) {
-	var poll = Revote.scenario();
 	var element = vn.dom
+	var state = vn.state.d3 = new DHondtPriceBarD3(element, getProps(vn))
+	var poll = Revote.scenario();
 	var bbox = element.getBoundingClientRect();
 	var height = element.scrollHeight - margin.top - margin.bottom;
 	var width = element.scrollWidth - margin.left -margin.right;
-	var state = vn.state.d3;
 
 	var svg = d3.select(element).select('svg');
 
@@ -190,6 +189,9 @@ DHondtPriceBar.oncreate = function(vn) {
 };
 
 class DHondtPriceBarD3 {
+	constructor(element, props) {
+	}
+
 	updateData(element, props) {
 		var state = this
 		var poll = Revote.scenario();
