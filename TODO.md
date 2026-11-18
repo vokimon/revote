@@ -4,7 +4,7 @@
 - [x] Stack: Migrate to ESM
 - [x] Stack: Migrate to vite
 - [x] Stack: Migrate to vitest
-- [ ] Stack: Separar d3 de mithril
+- [x] Stack: Separar d3 de mithril
 - [ ] Stack: Decouple revote from mithril (redraw as last subscriber)
 - [ ] Stack: Decouple hash management from revote (location.hash read/write, window.onhashchange, window/location shims + async import in tests)
 - [ ] Stack: Migrate to React/Mantine
@@ -15,9 +15,9 @@
   - [x] Extract d3 init into a function
   - [x] Add HemicycleD3 middle man (used in HemicycleMithril, delegates to the functions
   - [x] Inline extracted function into HemicycleD3
-- [ ] Hemicycle sector transitions
-  - [ ] Hemicycle: Fix: Continuity of non-vote option transitions
-  - [ ] Hemicycle: Sequence transitions, first size and then reordering
+- [x] DHondtPriceBar D3 extract
+- [x] Hemicycle: Fix: Continuity of non-vote option transitions
+- [ ] Hemicycle: Sequence transitions, first size and then reordering
 - [ ] Async loading stock scenarios
   - [ ] Navigate by scenario index (revote + chooser read the filename index)
   - [ ] Sort abstract scenarios (no province) last
