@@ -21,9 +21,10 @@ const DHondtPriceBar = {};
 DHondtPriceBar.view = function(vn) {
 	var props = getProps(vn)
 	var poll = props.poll;
-	var width = vn.dom?vn.dom.scrollWidth:500;
-	var height = vn.dom?vn.dom.scrollHeight:400;
-	var parentWidth = vn.dom?vn.dom.getParent().scrollWidth:400;
+	var element = vn.dom
+	var width = element?element.scrollWidth:500;
+	var height = element?element.scrollHeight:400;
+	var parentWidth = element?element.getParent().scrollWidth:400;
 	return m('.dhondtbars',m('svg', {
 		width: parentWidth,
 		height: this.margin.top + this.margin.bottom + this.barwidth*(poll?.options.length ?? 0),
@@ -50,12 +51,13 @@ DHondtPriceBar.onupdate = function(vn) {
 };
 DHondtPriceBar.oncreate = function(vn) {
 	var poll = Revote.scenario();
-	var bbox = vn.dom.getBoundingClientRect();
+	var element = vn.dom
+	var bbox = element.getBoundingClientRect();
 	var margin = this.margin;
-	var height = vn.dom.scrollHeight - margin.top - margin.bottom;
-	var width = vn.dom.scrollWidth - margin.left -margin.right;
+	var height = element.scrollHeight - margin.top - margin.bottom;
+	var width = element.scrollWidth - margin.left -margin.right;
 
-	var svg = d3.select(vn.dom).select('svg');
+	var svg = d3.select(element).select('svg');
 
 	var maxSeats = Math.max.apply(null, poll?.candidatures
 		.map(function(c) { return c.seats; })
@@ -187,8 +189,8 @@ DHondtPriceBar.oncreate = function(vn) {
 		var poll = Revote.scenario();
 		if (poll === undefined) return
 
-		var width = vn.dom.scrollWidth - margin.left -margin.right;
-		var height = vn.dom.scrollHeight - margin.top - margin.bottom;
+		var width = element.scrollWidth - margin.left -margin.right;
+		var height = element.scrollHeight - margin.top - margin.bottom;
 		var shownVotes = (poll?.census??1000000) / 2;
 		var maxSeats = Math.max.apply(null, poll.candidatures
 			.map(function(c) { return c.seats; })
