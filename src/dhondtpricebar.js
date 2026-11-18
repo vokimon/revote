@@ -40,16 +40,16 @@ DHondtPriceBar.view = function(vn) {
 DHondtPriceBar.oninit = function(vn) {
 	vn.state = new DHondtPriceBarD3(vn.dom, getProps(vn))
 	Revote.subscribe(function() {
-		vn.state.updateData(vn.dom, vn.state, getProps(vn));
+		vn.state.updateData(vn.dom, getProps(vn));
 	})
 	window.addEventListener('resize', function() {
 		//console.log("onresize");
-		vn.state.updateData(vn.dom, vn.state, getProps(vn));
+		vn.state.updateData(vn.dom, getProps(vn));
 	});
 };
 DHondtPriceBar.onupdate = function(vn) {
 	//console.log("updating");
-	vn.state.updateData(vn.dom, vn.state, getProps(vn));
+	vn.state.updateData(vn.dom, getProps(vn));
 };
 DHondtPriceBar.oncreate = function(vn) {
 	var poll = Revote.scenario();
@@ -186,11 +186,12 @@ DHondtPriceBar.oncreate = function(vn) {
 	}
 	state.thresholdLabel = voteLabel('threshold', _("Threshold: "), thresholdLabelOffset, threshold);
 	state.priceLabel = voteLabel('price', _("Seat price: "), priceLabelOffset, seatPrice);
-	vn.state.updateData(element, vn.state, getProps(vn));
+	vn.state.updateData(element, getProps(vn));
 };
 
 class DHondtPriceBarD3 {
-	updateData(element, state, props) {
+	updateData(element, props) {
+		var state = this
 		var poll = Revote.scenario();
 		if (poll === undefined) return
 
