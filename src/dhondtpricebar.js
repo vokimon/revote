@@ -23,19 +23,7 @@ var barwidth = 24;
 
 const DHondtPriceBar = {};
 DHondtPriceBar.view = function(vn) {
-	var props = getProps(vn)
-	var poll = props.poll;
-	var element = vn.dom
-	var width = element?element.scrollWidth:500;
-	var height = element?element.scrollHeight:400;
-	var parentWidth = element?element.getParent().scrollWidth:400;
-	return m('.dhondtbars',m('svg', {
-		width: parentWidth,
-		height: margin.top + margin.bottom + barwidth*(poll?.options.length ?? 0),
-		//height: parentHeight,
-		//'viewBox': '0 0 '+width+' '+height,
-		//'preserveAspectRatio': 'xMidYMid meet'
-	}));
+	return m('.dhondtbars');
 };
 DHondtPriceBar.oninit = function(vn) {
 	Revote.subscribe(function() {
@@ -51,19 +39,21 @@ DHondtPriceBar.onupdate = function(vn) {
 	vn.state.d3?.updateData(vn.dom, getProps(vn));
 };
 DHondtPriceBar.oncreate = function(vn) {
-	var element = vn.dom
-	vn.state.d3 = new DHondtPriceBarD3(element, getProps(vn))
+	vn.state.d3 = new DHondtPriceBarD3(vn.dom, getProps(vn))
 };
 
 class DHondtPriceBarD3 {
 	constructor(element, props) {
 		var state = this;
-		var poll = Revote.scenario();
+		var poll = props.poll;
 		var bbox = element.getBoundingClientRect();
 		var height = element.scrollHeight - margin.top - margin.bottom;
 		var width = element.scrollWidth - margin.left -margin.right;
+		var parentWidth = element.parentElement?.scrollWidth ?? 400;
 
-		var svg = d3.select(element).select('svg');
+		var svg = d3.select(element).append('svg')
+			.attr("width", parentWidth)
+			.attr("height", margin.top + margin.bottom + barwidth*(poll?.options.length ?? 0))
 
 		var maxSeats = Math.max.apply(null, poll?.candidatures
 			.map(function(c) { return c.seats; })
