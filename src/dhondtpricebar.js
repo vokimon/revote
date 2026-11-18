@@ -52,144 +52,145 @@ DHondtPriceBar.onupdate = function(vn) {
 };
 DHondtPriceBar.oncreate = function(vn) {
 	var element = vn.dom
-	var state = vn.state.d3 = new DHondtPriceBarD3(element, getProps(vn))
-	var poll = Revote.scenario();
-	var bbox = element.getBoundingClientRect();
-	var height = element.scrollHeight - margin.top - margin.bottom;
-	var width = element.scrollWidth - margin.left -margin.right;
-
-	var svg = d3.select(element).select('svg');
-
-	var maxSeats = Math.max.apply(null, poll?.candidatures
-		.map(function(c) { return c.seats; })
-	);
-	var shownVotes = (poll?.census??1000000) / 2;
-	var seatPrice = poll?.seatPrice??100000
-	var threshold = poll?.threshold ?? 0.03
-
-	state.chart = svg.append('g')
-		.attr('class', 'chart')
-		.attr('transform', 'translate('+margin.left+' '+margin.top+')')
-		;
-
-	state.optionsScale = d3.scaleBand()
-		.range([0, height])
-		.domain(poll?.options
-			//.sort(function(a,b) {return b.votes-a.votes;})
-			.map(function(o) {return o.id;}) ?? []
-		)
-		;
-	state.optionAxis = d3.axisLeft()
-		.scale(state.optionsScale)
-		.tickFormat(function(optionId) {
-			var option = Revote.optionById(optionId);
-			return Revote.shortName(option);
-		})
-		;
-	state.chart.append('g')
-		.attr('class', 'y axis')
-		.call(state.optionAxis)
-		;
-
-	state.voteScale = d3.scaleLinear()
-		.range([0, width])
-		.domain([0,shownVotes])
-		;
-	state.voteAxis = d3.axisBottom()
-		.scale(state.voteScale)
-		;
-	state.chart.append('g')
-		.attr('class', 'x axis')
-		.attr('transform', 'translate(0,'+height+')')
-		.call(state.voteAxis)
-		;
-
-	state.chart.append('g')
-		.attr('class', 'bars');
-
-	state.seatScale = d3.scaleLinear()
-		.range([0,width])
-		.domain([0,shownVotes/seatPrice])
-		;
-    state.seatGrid = d3.axisTop()
-        .scale(state.seatScale)
-		.tickValues(d3.range(1,maxSeats+3,1))
-        .tickSize(-height, 0, 0)
-        ;
-    state.chart.append("g")
-        .attr("class", "grid seats")
-        .attr("transform", "translate(0,0)")
-		.attr('stroke', 'green')
-        .call(state.seatGrid)
-        ;
-
-	state.votesGrid = d3.axisTop()
-		.scale(state.voteScale)
-		.tickSize(-height-margin.top/2, 0, 0)
-		;
-	state.chart.append("g")
-		.attr("class", "grid votes")
-        .attr("transform", "translate(0," + -margin.top/2 + ")")
-        .call(state.votesGrid)
-		;
-
-	state.thresholdLine = state.chart.append('line')
-		.attr('class', 'threshold')
-		.attr('y1',0)
-		.attr('y2',height)
-		.attr('x1',state.voteScale(threshold))
-		.attr('x2',state.voteScale(threshold))
-		;
-
-	function voteLabel(cssclass, label, yoffset, nvotes) {
-		var group = state.chart.append('g')
-			.attr('class', 'label '+cssclass)
-			.attr('transform','translate('
-				+state.voteScale(nvotes)+' '
-				+yoffset+') ')
-		group
-			.append('text')
-			.attr('class', 'shadow')
-			.attr('dx', 10)
-			.attr('dy', 0)
-			.text(label+votes(nvotes))
-			;
-		group
-			.append('text')
-			.attr('dx', 10)
-			.text(label+votes(nvotes))
-			;
-		group
-			.append('circle')
-			.attr('cx', 0)
-			.attr('cy', 20)
-			.attr('r', 2)
-			;
-		group
-			.append('line')
-			.attr('x1', 0)
-			.attr('x2', 30)
-			.attr('y1', 20)
-			.attr('y2', 5)
-			;
-
-		group.update = function(newnvotes) {
-			group
-				.transition()
-				.attr('transform','translate('+state.voteScale(newnvotes)+' '+yoffset+') ')
-				.selectAll('text')
-					.text(label+votes(newnvotes))
-				;
-		}
-		return group;
-	}
-	state.thresholdLabel = voteLabel('threshold', _("Threshold: "), thresholdLabelOffset, threshold);
-	state.priceLabel = voteLabel('price', _("Seat price: "), priceLabelOffset, seatPrice);
-	state.updateData(element, getProps(vn));
+	vn.state.d3 = new DHondtPriceBarD3(element, getProps(vn))
 };
 
 class DHondtPriceBarD3 {
 	constructor(element, props) {
+		var state = this;
+		var poll = Revote.scenario();
+		var bbox = element.getBoundingClientRect();
+		var height = element.scrollHeight - margin.top - margin.bottom;
+		var width = element.scrollWidth - margin.left -margin.right;
+
+		var svg = d3.select(element).select('svg');
+
+		var maxSeats = Math.max.apply(null, poll?.candidatures
+			.map(function(c) { return c.seats; })
+		);
+		var shownVotes = (poll?.census??1000000) / 2;
+		var seatPrice = poll?.seatPrice??100000
+		var threshold = poll?.threshold ?? 0.03
+
+		state.chart = svg.append('g')
+			.attr('class', 'chart')
+			.attr('transform', 'translate('+margin.left+' '+margin.top+')')
+			;
+
+		state.optionsScale = d3.scaleBand()
+			.range([0, height])
+			.domain(poll?.options
+				//.sort(function(a,b) {return b.votes-a.votes;})
+				.map(function(o) {return o.id;}) ?? []
+			)
+			;
+		state.optionAxis = d3.axisLeft()
+			.scale(state.optionsScale)
+			.tickFormat(function(optionId) {
+				var option = Revote.optionById(optionId);
+				return Revote.shortName(option);
+			})
+			;
+		state.chart.append('g')
+			.attr('class', 'y axis')
+			.call(state.optionAxis)
+			;
+
+		state.voteScale = d3.scaleLinear()
+			.range([0, width])
+			.domain([0,shownVotes])
+			;
+		state.voteAxis = d3.axisBottom()
+			.scale(state.voteScale)
+			;
+		state.chart.append('g')
+			.attr('class', 'x axis')
+			.attr('transform', 'translate(0,'+height+')')
+			.call(state.voteAxis)
+			;
+
+		state.chart.append('g')
+			.attr('class', 'bars');
+
+		state.seatScale = d3.scaleLinear()
+			.range([0,width])
+			.domain([0,shownVotes/seatPrice])
+			;
+		state.seatGrid = d3.axisTop()
+			.scale(state.seatScale)
+			.tickValues(d3.range(1,maxSeats+3,1))
+			.tickSize(-height, 0, 0)
+			;
+		state.chart.append("g")
+			.attr("class", "grid seats")
+			.attr("transform", "translate(0,0)")
+			.attr('stroke', 'green')
+			.call(state.seatGrid)
+			;
+
+		state.votesGrid = d3.axisTop()
+			.scale(state.voteScale)
+			.tickSize(-height-margin.top/2, 0, 0)
+			;
+		state.chart.append("g")
+			.attr("class", "grid votes")
+			.attr("transform", "translate(0," + -margin.top/2 + ")")
+			.call(state.votesGrid)
+			;
+
+		state.thresholdLine = state.chart.append('line')
+			.attr('class', 'threshold')
+			.attr('y1',0)
+			.attr('y2',height)
+			.attr('x1',state.voteScale(threshold))
+			.attr('x2',state.voteScale(threshold))
+			;
+
+		function voteLabel(cssclass, label, yoffset, nvotes) {
+			var group = state.chart.append('g')
+				.attr('class', 'label '+cssclass)
+				.attr('transform','translate('
+					+state.voteScale(nvotes)+' '
+					+yoffset+') ')
+			group
+				.append('text')
+				.attr('class', 'shadow')
+				.attr('dx', 10)
+				.attr('dy', 0)
+				.text(label+votes(nvotes))
+				;
+			group
+				.append('text')
+				.attr('dx', 10)
+				.text(label+votes(nvotes))
+				;
+			group
+				.append('circle')
+				.attr('cx', 0)
+				.attr('cy', 20)
+				.attr('r', 2)
+				;
+			group
+				.append('line')
+				.attr('x1', 0)
+				.attr('x2', 30)
+				.attr('y1', 20)
+				.attr('y2', 5)
+				;
+
+			group.update = function(newnvotes) {
+				group
+					.transition()
+					.attr('transform','translate('+state.voteScale(newnvotes)+' '+yoffset+') ')
+					.selectAll('text')
+						.text(label+votes(newnvotes))
+					;
+			}
+			return group;
+		}
+		state.thresholdLabel = voteLabel('threshold', _("Threshold: "), thresholdLabelOffset, threshold);
+		state.priceLabel = voteLabel('price', _("Seat price: "), priceLabelOffset, seatPrice);
+		state.updateData(element, props);
 	}
 
 	updateData(element, props) {
