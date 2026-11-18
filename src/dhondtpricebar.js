@@ -38,18 +38,18 @@ DHondtPriceBar.view = function(vn) {
 	}));
 };
 DHondtPriceBar.oninit = function(vn) {
-	vn.state = new DHondtPriceBarD3(vn.dom, getProps(vn))
+	vn.state.d3 = new DHondtPriceBarD3(vn.dom, getProps(vn))
 	Revote.subscribe(function() {
-		vn.state.updateData(vn.dom, getProps(vn));
+		vn.state.d3?.updateData(vn.dom, getProps(vn));
 	})
 	window.addEventListener('resize', function() {
 		//console.log("onresize");
-		vn.state.updateData(vn.dom, getProps(vn));
+		vn.state.d3?.updateData(vn.dom, getProps(vn));
 	});
 };
 DHondtPriceBar.onupdate = function(vn) {
 	//console.log("updating");
-	vn.state.updateData(vn.dom, getProps(vn));
+	vn.state.d3?.updateData(vn.dom, getProps(vn));
 };
 DHondtPriceBar.oncreate = function(vn) {
 	var poll = Revote.scenario();
@@ -57,7 +57,7 @@ DHondtPriceBar.oncreate = function(vn) {
 	var bbox = element.getBoundingClientRect();
 	var height = element.scrollHeight - margin.top - margin.bottom;
 	var width = element.scrollWidth - margin.left -margin.right;
-	var state = vn.state;
+	var state = vn.state.d3;
 
 	var svg = d3.select(element).select('svg');
 
@@ -186,7 +186,7 @@ DHondtPriceBar.oncreate = function(vn) {
 	}
 	state.thresholdLabel = voteLabel('threshold', _("Threshold: "), thresholdLabelOffset, threshold);
 	state.priceLabel = voteLabel('price', _("Seat price: "), priceLabelOffset, seatPrice);
-	vn.state.updateData(element, getProps(vn));
+	state.updateData(element, getProps(vn));
 };
 
 class DHondtPriceBarD3 {
