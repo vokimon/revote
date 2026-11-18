@@ -10,6 +10,12 @@ var priceLabelOffset = 250;
 
 var votes = function(v) { return d3.format(',.0f')(v).replace(/,/gi,'.');};
 
+// TODO: left should be computed from axis width
+var margin = { left: 70, top: 48, bottom: 24, right: 24 };
+var barwidth = 24;
+
+const DHondtPriceBar = {};
+
 function getProps(vn) {
 	return {
 		...vn.attrs,
@@ -17,16 +23,11 @@ function getProps(vn) {
 	};
 }
 
-// TODO: left should be computed from axis width
-var margin = { left: 70, top: 48, bottom: 24, right: 24 };
-var barwidth = 24;
-
-const DHondtPriceBar = {};
 DHondtPriceBar.view = function(vn) {
 	return m('.dhondtbars');
 };
 DHondtPriceBar.oninit = function(vn) {
-	Revote.subscribe(function() {
+	vn.state.unsubscribe = Revote.subscribe(function() {
 		vn.state.d3?.update(vn.dom, getProps(vn));
 	})
 	window.addEventListener('resize', function() {
@@ -41,6 +42,11 @@ DHondtPriceBar.onupdate = function(vn) {
 DHondtPriceBar.oncreate = function(vn) {
 	vn.state.d3 = new DHondtPriceBarD3(vn.dom, getProps(vn))
 };
+DHondtPriceBar.onremove = function(vn) {
+	vn.state.unsubscribe?.();
+	vn.state.d3?.destroy();
+	vn.state.d3 = null;
+}
 
 class DHondtPriceBarD3 {
 	constructor(element, props) {
