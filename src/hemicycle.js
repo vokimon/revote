@@ -199,19 +199,15 @@ Hemicycle.view = function(vn) {
 	return m('.hemicycle');
 };
 Hemicycle.oninit = function(vn) {
-	vn.state.update = function() {
-		var props = getProps(vn);
-		if (!props.options.length) return // Transient
-		vn.state.hemicycle?.update(props);
-	}
-	vn.state.unsubscribe = Revote.subscribe(vn.state.update);
+	vn.state.unsubscribe = Revote.subscribe(
+		() => vn.state.hemicycle?.update(getProps(vn))
+	);
 };
 Hemicycle.onupdate = function(vn) {
-	vn.state.update()
+	vn.state.hemicycle?.update(getProps(vn))
 };
 Hemicycle.oncreate = function(vn) {
-	var props = getProps(vn);
-	vn.state.hemicycle = new HemicycleD3(vn.dom, props);
+	vn.state.hemicycle = new HemicycleD3(vn.dom, getProps(vn));
 };
 Hemicycle.onremove = function(vn) {
 	vn.state.unsubscribe?.();
