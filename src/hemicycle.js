@@ -16,7 +16,6 @@ class HemicycleD3 {
 
 		var bbox = {width: WIDTH, height: HEIGHT};
 		var r = Math.min(bbox.width/2, bbox.height);
-		this.currentOrder = [];
 
 		this.svg = d3.select(element)
 			.append('svg')
@@ -39,145 +38,187 @@ class HemicycleD3 {
 			.attr('font-size', '120%')
 			.text(props.label)
 			;
+		this.previousOptions = []
+		this.currentSectors = new Map();
+		this.duration = 750;
+		this.minVisualAngle = 0.005;
+		this.startAngle = -Math.PI / 2;
+		this.endAngle = Math.PI / 2;
+		this.labelVisibilityThreshold = 0.02
 		this.update(props)
 	}
 
 	update(props) {
-		//console.log('updateSizes', props.label);
-		const TRANSITION_DURATION = 1000;
-		const MIN_LABEL_ANGLE = 2 * Math.PI / 180;
-		var options = props.options;
+		const { options } = props;
 		if (!options.length) return;
-		var arcs = this.arcs
+		var value  = option => option[props.attribute || 'seats'] || 0
+		var identity = option => Revote.optionIdentity(option);
+		var color = option => Revote.color(option.id)
+		var label = option => option.nocandidature ? option.name : option.id
 
-		var identity = d => Revote.optionIdentity(d);
-		var sectorIdentity = s => identity(s.data)
-		var value = d => {
-			if (!props.shownovote && d.nocandidature)
-				return 0;
-			return d[props.attribute || 'seats'] || 0;
-		};
+		const newIndices = new Map(
+			options.map((option, i) => [identity(option), i])
+		);
+		const oldById = new Map(
+			this.previousOptions.map(d => [identity(d), d])
+		);
 
-		function selectOrigin(d,i) {
-			if (!props.onoptionclicked) return
-			props.onoptionclicked(i);
-			d3.event.preventDefault();
+		var title = option => {
+			let id = identity(option)
+			let index = newIndices.get(id)
+			if (index === undefined) return
+			const title = Revote.optionDescription(index)
+			return title
 		}
-		function selectTarget(d,i) {
-			if (!props.onoptioncontext) return
-			props.onoptioncontext(i);
-			d3.event.preventDefault();
-		}
 
-		var pie = d3.pie()
-			.sort(null)
-			.startAngle(-Math.PI/2)
-			.endAngle(Math.PI/2)
-			.value(value)
-			(options)
-			;
-		var sectors = this.chart.selectAll('g.sector')
-			.data(pie, sectorIdentity)
-			;
-		sectors.select('path.sector-shape')
-			.on('click', selectOrigin)
-			.on('contextmenu', selectTarget)
-			;
-		sectors.select('path.sector-shape').select('title')
-			.text(function(d,i) {
-				return Revote.optionDescription(i);
-			})
-			;
-		sectors.select('path.sector-shape')
-			//.each(function(d) { console.log('updating:', d.data.id); })
-			.transition()
-				.duration(TRANSITION_DURATION)
-				.attrTween('d', function(target) {
-					const interpolate = d3.interpolate(
-						this._current,
-						target
-					);
-					return t => {
-						this._current = interpolate(t);
-						return arcs(this._current);
-					};
-				})
-				.attr('fill', function(d,i) {
-					return Revote.color(d.data.id);
-				})
-			;
-		sectors
-			.enter()
-			//.each(function(d) { console.log('adding:', d.data.id); })
-			.append('g')
-				.classed('sector', true)
-				.on('click', selectOrigin)
-				.on('contextmenu', selectTarget)
-			.append('path')
-				.classed('sector-shape', true)
-				.attr('d', arcs)
-				.each(function(d) {
-					this._current = d;
-				})
-				.attr('stroke', 'white')
-				.attr('fill', function(d,i) {
-					return Revote.color(d.data.id);
-				})
-			.append('title')
-				.text(function(d,i) {
-					return Revote.optionDescription(i);
-				})
-			;
-		sectors.exit()
-			//.each(function(d) { console.log('removing:', d.data.id); })
-			.remove();
+		const newById = new Map(
+			options.map(d => [identity(d), d])
+		);
 
-		this.currentOrder = options.map(identity);
+		// Preserve the previous order and append incoming options.
+		const items = [
+			...this.previousOptions.map(option => {
+				const id = identity(option);
+				const next = newById.get(id);
 
-		var labels = this.chart.selectAll('text.sectorlabel')
-			.data(pie, sectorIdentity)
-			;
+				return {
+					id,
+					option: next ?? option,
+					fromValue: value(option),
+					toValue: next ? value(next) : 0
+				};
+			}),
+			...options
+				.filter(option => !oldById.has(identity(option)))
+				.filter(option => (props.shownovote || !option.nocandidature))
+				.map(option => ({
+					id: identity(option),
+					option,
+					fromValue: 0,
+					toValue: value(option)
+				}))
+		];
 
-		function placeLabel(sectorlabel, d) {
-			sectorlabel
-				.attr('transform', function(d) {
-					return 'translate('+arcs.centroid(d)+')';
-				})
-				.attr('visibility', function(d,i) {
-					return d.endAngle-d.startAngle<MIN_LABEL_ANGLE?'hidden':'';
-				})
-				.text(function(d,i) {
-					return (
-						d.data.nocandidature===true?d.data.name:d.data.id)+
-						"\n"+percent((d.endAngle-d.startAngle),Math.PI);
-				})
-			;
-		}
-		labels.select('title')
-			.text(function(d,i) {
-				return Revote.optionDescription(i);
-			})
-			;
-		labels
-			.transition()
-				.duration(TRANSITION_DURATION)
-				.call(placeLabel)
-			;
-		labels.enter()
-			.append("text")
-				.attr("class", 'sectorlabel')
+		// Calculate target angles.
+		const total = d3.sum(items, d => d.toValue);
+		let angle = this.startAngle;
+
+		const targets = items.map(d => {
+			const size = total
+				? (this.endAngle - this.startAngle) * d.toValue / total
+				: 0;
+
+			const result = {
+				startAngle: angle,
+				endAngle: angle + size
+			};
+
+			angle += size;
+			return result;
+		});
+
+		// Read current geometry by identity.
+		const from = items.map(d =>
+			this.currentSectors.get(d.id) ?? {
+				startAngle: this.endAngle,
+				endAngle: this.endAngle
+			}
+		);
+
+		// Update sector paths.
+		const sectors = this.chart
+			.selectAll('.sector')
+			.data(items, d => d.id)
+			.join('path')
+				.attr('class', 'sector');
+
+		const labels = this.chart
+			.selectAll('.sectorlabel')
+			.data(items, d => d.id)
+			.join('text')
+				.attr('class', 'sectorlabel')
 				.attr('text-anchor', 'middle')
-				.call(placeLabel)
+				.attr('dominant-baseline', 'auto')
 				.attr("fill", "white")
 				.attr("stroke", "#777")
 				.attr('font-weight', 'bold')
 				.attr('font-size', '160%')
-			.append('title')
-				.text(function(d,i) {
-					return Revote.optionDescription(i);
+				.style('pointer-events', 'none')
+				.text(d => {
+					const percentage = total > 0 ? d.toValue / total : 0;
+					const name = label(d.option)
+					return `${name}\n${percent(percentage * Math.PI, Math.PI)}`;
+				});
+
+		sectors.attr('fill', d => color(d.option));
+		sectors.each((d, i, nodes) => {
+			const interpolateStart = d3.interpolateNumber(
+				from[i].startAngle,
+				targets[i].startAngle
+			);
+
+			const interpolateEnd = d3.interpolateNumber(
+				from[i].endAngle,
+				targets[i].endAngle
+			);
+
+			d3.select(nodes[i])
+				.interrupt()
+				.transition()
+				.duration(this.duration)
+				.attrTween('d', () => t => {
+					const a = interpolateStart(t);
+					const b = interpolateEnd(t);
+					const midAngle = (a + b) / 2;
+
+					const centroid = this.arcs.centroid({
+						...d,
+						startAngle: a,
+						endAngle: b
+					});
+					const showLabel = total > 0 &&
+						d.toValue / total >= this.labelVisibilityThreshold
+					labels
+						.filter(label => label.id === d.id)
+						.style('display', showLabel ? null : 'none')
+						.attr('dx', centroid[0] * 1)
+						.attr('dy', centroid[1] * 1.2)
+					this.currentSectors.set(d.id, {
+						startAngle: a,
+						endAngle: b
+					});
+
+					return this.arcs({
+						...d,
+						startAngle: a,
+						endAngle: Math.max(
+							b,
+							a + this.minVisualAngle
+						)
+					});
 				})
-			;
-		labels.exit().remove();
+		});
+		sectors.each(function(d) {
+			d3.select(this)
+				.selectAll('title')
+				.data([d])
+				.join('title')
+				.text(d => title(d.option));
+		});
+		sectors
+			.on('click', (d) => {
+				const i = newIndices.get(identity(d.option));
+				if (i !== undefined) props.onoptionclicked?.(i);
+			})
+			.on('contextmenu', (d) => {
+				const i = newIndices.get(identity(d.option));
+				if (i !== undefined) {
+					event.preventDefault();
+					props.onoptioncontext?.(i);
+				}
+			});
+
+		this.previousOptions = items.map(d=>d.option);
 	}
 
 	destroy() {
