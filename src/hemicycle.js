@@ -51,25 +51,25 @@ class HemicycleD3 {
 	update(props) {
 		const { options } = props;
 		if (!options.length) return;
-		var value  = option => option[props.attribute || 'seats'] || 0
+		// TODO: Receive those functions as options
 		var identity = option => Revote.optionIdentity(option);
+		var value  = option => option[props.attribute || 'seats'] || 0
 		var color = option => Revote.color(option.id)
 		var label = option => option.nocandidature ? option.name : option.id
-
 		const newIndices = new Map(
 			options.map((option, i) => [identity(option), i])
 		);
-		const oldById = new Map(
-			this.previousOptions.map(d => [identity(d), d])
-		);
-
 		var title = option => {
 			let id = identity(option)
 			let index = newIndices.get(id)
-			if (index === undefined) return
-			const title = Revote.optionDescription(index)
+			if (index === undefined) return // TODO:
+			const title = Revote.optionDescription(index) // TODO: Id should suffice
 			return title
 		}
+
+		const oldById = new Map(
+			this.previousOptions.map(d => [identity(d), d])
+		);
 
 		const newById = new Map(
 			options.map(d => [identity(d), d])
