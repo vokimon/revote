@@ -85,7 +85,9 @@ class HemicycleD3 {
 					id,
 					option: next ?? option,
 					fromValue: value(option),
-					toValue: next ? value(next) : 0
+					toValue: next ? value(next) : 0,
+					exiting: !next,
+					entering: false,
 				};
 			}),
 			...options
@@ -95,7 +97,9 @@ class HemicycleD3 {
 					id: identity(option),
 					option,
 					fromValue: 0,
-					toValue: value(option)
+					toValue: value(option),
+					exiting: false,
+					entering: true,
 				}))
 		];
 
