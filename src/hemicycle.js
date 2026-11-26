@@ -128,12 +128,6 @@ class HemicycleD3 {
 		const total = d3.sum(visibleOptions, o => value(o))
 
 		// Read current geometry by identity.
-		const from = items.map(d =>
-			this.currentSectors.get(d.id) ?? {
-				startAngle: this.endAngle,
-				endAngle: this.endAngle
-			}
-		);
 		const fromById = new Map(items.map(d =>
 			[
 				d.id,
