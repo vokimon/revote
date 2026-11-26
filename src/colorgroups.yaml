@@ -4,6 +4,8 @@ lightgrey:
 - blankvotes
 '#f44':
 - nullvotes
+silver:
+- uncounted
 navy:
 - PDPC
 - CiU
@@ -16,11 +18,13 @@ darkcyan:
 - AP-PDP
 - AP-PDP-PL
 - AP-PDP-UL
-gold:
+sandybrown:
 - EC-FED
 - ERC
 - ERC-CAT SI
 - ESQUERRA
+- ERFN
+- ERC-RI.cat
 orange:
 - C's
 orangered:
