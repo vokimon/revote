@@ -107,7 +107,7 @@ class HemicycleD3 {
 		const total = d3.sum(items, d => d.toValue);
 		let angle = this.startAngle;
 
-		const targets = items.map(d => {
+		const resizeTargets = items.map(d => {
 			const size = total
 				? (this.endAngle - this.startAngle) * d.toValue / total
 				: 0;
@@ -158,12 +158,12 @@ class HemicycleD3 {
 		sectors.each((d, i, nodes) => {
 			const interpolateStart = d3.interpolateNumber(
 				from[i].startAngle,
-				targets[i].startAngle
+				resizeTargets[i].startAngle
 			);
 
 			const interpolateEnd = d3.interpolateNumber(
 				from[i].endAngle,
-				targets[i].endAngle
+				resizeTargets[i].endAngle
 			);
 
 			d3.select(nodes[i])
