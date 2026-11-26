@@ -76,7 +76,7 @@ class HemicycleD3 {
 		);
 
 		// Preserve the previous order and append incoming options.
-		const items = [
+		const sectorData = [
 			...this.previousOptions.map(option => {
 				const id = identity(option);
 				const next = newById.get(id);
@@ -124,11 +124,11 @@ class HemicycleD3 {
 			return [map, total]
 		};
 		const visibleOptions = options.filter(option => (props.shownovote || !option.nocandidature))
-		const [resizeTargetsById, oldTotal] = calculateTargets(items, d => d.toValue)
+		const [resizeTargetsById, oldTotal] = calculateTargets(sectorData, d => d.toValue)
 		const total = d3.sum(visibleOptions, o => value(o))
 
 		// Read current geometry by identity.
-		const fromById = new Map(items.map(d =>
+		const fromById = new Map(sectorData.map(d =>
 			[
 				d.id,
 				this.currentSectors.get(d.id) ?? {
@@ -141,13 +141,13 @@ class HemicycleD3 {
 		// Update sector paths.
 		const sectors = this.chart
 			.selectAll('.sector')
-			.data(items, d => d.id)
+			.data(sectorData, d => d.id)
 			.join('path')
 				.attr('class', 'sector');
 
 		const labels = this.chart
 			.selectAll('.sectorlabel')
-			.data(items, d => d.id)
+			.data(sectorData, d => d.id)
 			.join('text')
 				.attr('class', 'sectorlabel')
 				.attr('text-anchor', 'middle')
@@ -245,7 +245,7 @@ class HemicycleD3 {
 				}
 			});
 
-		this.previousOptions = items.map(d=>d.option);
+		this.previousOptions = sectorData.map(d=>d.option);
 	}
 
 	destroy() {
