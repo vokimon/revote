@@ -103,23 +103,29 @@ class HemicycleD3 {
 				}))
 		];
 
-		// Calculate target angles.
-		const total = d3.sum(items, d => d.toValue);
-		let angle = this.startAngle;
+		const calculateTargets = (items, getValue) => {
+			const total = d3.sum(items, d => getValue(d));
+			let angle = this.startAngle;
 
-		const resizeTargets = items.map(d => {
-			const size = total
-				? (this.endAngle - this.startAngle) * d.toValue / total
-				: 0;
+			const targets = items.map(d => {
+				const size = total
+					? (this.endAngle - this.startAngle) * getValue(d) / total
+					: 0;
 
-			const result = {
-				startAngle: angle,
-				endAngle: angle + size
-			};
+				const result = {
+					startAngle: angle,
+					endAngle: angle + size
+				};
 
-			angle += size;
-			return result;
-		});
+				angle += size;
+				return result;
+			});
+			const map = new Map(items.map((d, i) => [d.id, targets[i]]))
+			return [map, total]
+		};
+		const visibleOptions = options.filter(option => (props.shownovote || !option.nocandidature))
+		const [resizeTargetsById, oldTotal] = calculateTargets(items, d => d.toValue)
+		const total = d3.sum(visibleOptions, o => value(o))
 
 		// Read current geometry by identity.
 		const from = items.map(d =>
@@ -128,6 +134,15 @@ class HemicycleD3 {
 				endAngle: this.endAngle
 			}
 		);
+		const fromById = new Map(items.map(d =>
+			[
+				d.id,
+				this.currentSectors.get(d.id) ?? {
+					startAngle: this.endAngle,
+					endAngle: this.endAngle
+				},
+			]
+		))
 
 		// Update sector paths.
 		const sectors = this.chart
@@ -156,14 +171,15 @@ class HemicycleD3 {
 
 		sectors.attr('fill', d => color(d.option));
 		sectors.each((d, i, nodes) => {
+			const optionId = d.id
 			const interpolateStart = d3.interpolateNumber(
-				from[i].startAngle,
-				resizeTargets[i].startAngle
+				fromById.get(optionId).startAngle,
+				resizeTargetsById.get(optionId).startAngle,
 			);
 
 			const interpolateEnd = d3.interpolateNumber(
-				from[i].endAngle,
-				resizeTargets[i].endAngle
+				fromById.get(optionId).endAngle,
+				resizeTargetsById.get(optionId).endAngle
 			);
 
 			d3.select(nodes[i])
