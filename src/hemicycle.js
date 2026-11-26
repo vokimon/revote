@@ -164,54 +164,67 @@ class HemicycleD3 {
 				});
 
 		sectors.attr('fill', d => color(d.option));
-		sectors.each((d, i, nodes) => {
-			const optionId = d.id
-			const interpolateStart = d3.interpolateNumber(
-				fromById.get(optionId).startAngle,
-				resizeTargetsById.get(optionId).startAngle,
-			);
 
-			const interpolateEnd = d3.interpolateNumber(
-				fromById.get(optionId).endAngle,
-				resizeTargetsById.get(optionId).endAngle
-			);
+		const animateSectors = (target) => {
+			const transitions = []
+			sectors.each((d, i, nodes) => {
+				const optionId = d.id
+				const interpolateStart = d3.interpolateNumber(
+					fromById.get(optionId).startAngle,
+					target.get(optionId).startAngle,
+				);
 
-			d3.select(nodes[i])
-				.interrupt()
-				.transition()
-				.duration(this.duration)
-				.attrTween('d', () => t => {
-					const a = interpolateStart(t);
-					const b = interpolateEnd(t);
-					const midAngle = (a + b) / 2;
+				const interpolateEnd = d3.interpolateNumber(
+					fromById.get(optionId).endAngle,
+					target.get(optionId).endAngle
+				);
 
-					const centroid = this.arcs.centroid({
-						...d,
-						startAngle: a,
-						endAngle: b
-					});
-					const showLabel = total > 0 &&
-						d.toValue / total >= this.labelVisibilityThreshold
-					labels
-						.filter(label => label.id === d.id)
-						.style('display', showLabel ? null : 'none')
-						.attr('dx', centroid[0] * 1)
-						.attr('dy', centroid[1] * 1.2)
-					this.currentSectors.set(d.id, {
-						startAngle: a,
-						endAngle: b
-					});
+				const resizeTransition = d3.select(nodes[i])
+					.interrupt()
+					.transition()
+					.duration(this.duration)
+				transitions.push(
+					resizeTransition
+						.end()
+						.catch(error => error) // Interrupted animations throw
+				)
+				resizeTransition
+					.attrTween('d', () => t => {
+						const a = interpolateStart(t);
+						const b = interpolateEnd(t);
+						const midAngle = (a + b) / 2;
 
-					return this.arcs({
-						...d,
-						startAngle: a,
-						endAngle: Math.max(
-							b,
-							a + this.minVisualAngle
-						)
-					});
-				})
-		});
+						const centroid = this.arcs.centroid({
+							...d,
+							startAngle: a,
+							endAngle: b
+						});
+						const showLabel = total > 0 &&
+							d.toValue / total >= this.labelVisibilityThreshold
+						labels
+							.filter(label => label.id === d.id)
+							.style('display', showLabel ? null : 'none')
+							.attr('dx', centroid[0] * 1)
+							.attr('dy', centroid[1] * 1.2)
+						this.currentSectors.set(d.id, {
+							startAngle: a,
+							endAngle: b
+						});
+
+						return this.arcs({
+							...d,
+							startAngle: a,
+							endAngle: Math.max(
+								b,
+								a + this.minVisualAngle
+							)
+						});
+					})
+			});
+			return transitions
+		};
+
+		const transitions = animateSectors(resizeTargetsById);
 		sectors.each(function(d) {
 			d3.select(this)
 				.selectAll('title')
