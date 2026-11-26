@@ -23,7 +23,7 @@ class DHondtPriceBarD3 {
 		var width = element.scrollWidth - margin.left -margin.right;
 		var parentWidth = element.parentElement?.scrollWidth ?? 400;
 
-		var svg = d3.select(element).append('svg')
+		var svg = this.svg = d3.select(element).append('svg')
 			.attr("width", parentWidth)
 			.attr("height", margin.top + margin.bottom + barwidth*(poll?.options.length ?? 0))
 
@@ -304,6 +304,11 @@ class DHondtPriceBarD3 {
 
 		state.thresholdLabel.update(poll.threshold);
 		state.priceLabel.update(poll.seatPrice);
+	}
+
+	destroy() {
+		this.svg.interrupt();
+		this.svg.remove();
 	}
 };
 
