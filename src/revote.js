@@ -282,15 +282,57 @@ Revote.seatDescription = function(optionIdx, seat) {
 Revote.scenarios = [];
 Revote.stockScenarios = [];
 
+export const ALL_PROVINCES = '@all';
+export const NO_PROVINCE = '@none';
+
+function provinceOf(scenario) {
+	return scenario.province ?? NO_PROVINCE;
+}
+
+Revote.provinceFilter = ALL_PROVINCES;
+
+Revote.provinces = function() {
+	return [...new Set(
+		Revote.scenarios
+			.filter(scenario => scenario.province != null)
+			.map(scenario => scenario.province)
+	)];
+};
+
+Revote.filteredScenarioIndexes = function() {
+	return Revote.scenarios
+		.map((scenario, index) => [scenario, index])
+		.filter(([scenario]) =>
+			Revote.provinceFilter === ALL_PROVINCES ||
+			provinceOf(scenario) === Revote.provinceFilter)
+		.map(([, index]) => index);
+};
+
+Revote.setProvinceFilter = function(filter) {
+	Revote.provinceFilter = filter;
+	var indexes = Revote.filteredScenarioIndexes();
+	if (indexes.indexOf(Number(Revote._scenarioIndex)) === -1)
+		Revote.setScenario(indexes[0]);
+};
+
+function stepScenario(delta) {
+	var indexes = Revote.filteredScenarioIndexes();
+	var position = indexes.indexOf(Number(Revote._scenarioIndex));
+	return indexes[(position + delta + indexes.length) % indexes.length];
+}
+
 Revote.nextScenario = function() {
-	Revote.setScenario(Revote._scenarioIndex + 1)
+	Revote.setScenario(stepScenario(1))
 }
 Revote.prevScenario = function() {
-	Revote.setScenario(Revote._scenarioIndex - 1)
+	Revote.setScenario(stepScenario(-1))
 }
 Revote.setScenario = function(index) {
 	if (index < 0) index = Revote.scenarios.length - 1
 	if (index >= Revote.scenarios.length) index = 0
+	if (Revote.provinceFilter !== ALL_PROVINCES &&
+		provinceOf(Revote.scenarios[index]) !== Revote.provinceFilter)
+		Revote.provinceFilter = ALL_PROVINCES;
 	Revote._scenarioIndex = index
 	let scenario = Revote.scenarios[Revote._scenarioIndex]
 	var name = scenario.id

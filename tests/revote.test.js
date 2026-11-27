@@ -8,11 +8,19 @@ globalThis.location = globalThis.window.location;
 vi.mock('mithril', () => ({
     default: { redraw: () => {} },
 }));
-const { default: Revote } = await import('../src/revote.js') // Async for the window hack to work
+const { default: Revote, ALL_PROVINCES, NO_PROVINCE } = await import('../src/revote.js') // Async for the window hack to work
 
 const pristine = structuredClone(pristineData);
 
+let pendingTasks = 0;
+tasks.subscribe(
+	() => pendingTasks++,
+	() => pendingTasks--,
+);
+
 function flushLoad() {
+	// Only wait for a task that is already running
+	if (pendingTasks === 0) return Promise.resolve();
 	return new Promise(resolve => {
 		const unsubscribe = tasks.subscribe(null, () => {
 			unsubscribe();
@@ -30,6 +38,7 @@ function injectShallowScenarios(...scenarioDatas) {
 		});
 	}
 	Revote._scenarioIndex = undefined;
+	Revote.provinceFilter = ALL_PROVINCES;
 }
 
 async function injectPoll(scenarioData) {
@@ -162,6 +171,78 @@ describe("Revote", () =>{
                 id: 'abstention',
                 nocandidature: true
             })).toBe('nonvote:abstention');
+        });
+    });
+
+    describe('province filter', () => {
+        const shallowFiles = [
+            '2011-11-20-Barcelona-congreso.yaml',
+            '2023-07-23-Cantabria-congreso.yaml',
+            '2010-11-28-Barcelona-parlament.yaml',
+            'theory-minprice.yaml',
+        ];
+
+        function injectShallowProvinces() {
+            injectShallowScenarios(...shallowFiles.map(filename => ({ filename })));
+        }
+
+        async function injectLoadableProvinces() {
+            injectShallowScenarios(...shallowFiles.slice(0, 3).map(
+                filename => ({ ...structuredClone(pristine), filename })
+            ));
+            Revote.scenarioIndex(1); // Cantabria
+            await flushLoad();
+        }
+
+        test('provinces skips theoretical scenarios and repeats no province', () => {
+            injectShallowProvinces();
+            expect(Revote.provinces()).toEqual(['Barcelona', 'Cantabria']);
+        });
+
+        test('filteredScenarioIndexes returns all indexes when filter is all provinces', () => {
+            injectShallowProvinces();
+            expect(Revote.filteredScenarioIndexes()).toEqual([0, 1, 2, 3]);
+        });
+
+        test('filteredScenarioIndexes keeps only indexes of the selected province', () => {
+            injectShallowProvinces();
+            Revote.provinceFilter = 'Barcelona';
+            expect(Revote.filteredScenarioIndexes()).toEqual([0, 2]);
+        });
+
+        test('filteredScenarioIndexes keeps theoretical scenarios under their own filter', () => {
+            injectShallowProvinces();
+            Revote.provinceFilter = NO_PROVINCE;
+            expect(Revote.filteredScenarioIndexes()).toEqual([3]);
+        });
+
+        test('setProvinceFilter jumps to the first scenario of that province', async () => {
+            await injectLoadableProvinces();
+            Revote.setProvinceFilter('Barcelona');
+            await flushLoad();
+            expect(Revote.provinceFilter).toBe('Barcelona');
+            expect(Revote.scenarioIndex()).toBe(0);
+        });
+
+        test('nextScenario wraps inside the province filter', async () => {
+            await injectLoadableProvinces();
+            Revote.setProvinceFilter('Barcelona');
+            await flushLoad();
+            Revote.nextScenario();
+            await flushLoad();
+            expect(Revote.scenarioIndex()).toBe(2);
+            Revote.nextScenario();
+            await flushLoad();
+            expect(Revote.scenarioIndex()).toBe(0);
+        });
+
+        test('prevScenario wraps inside the province filter', async () => {
+            await injectLoadableProvinces();
+            Revote.setProvinceFilter('Barcelona');
+            await flushLoad();
+            Revote.prevScenario();
+            await flushLoad();
+            expect(Revote.scenarioIndex()).toBe(2);
         });
     });
 });
