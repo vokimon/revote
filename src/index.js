@@ -41,6 +41,16 @@ var App = {
 			TransferWidget.to=optionIdx;
 			m.redraw();
 		};
+		const hemicycleOptions = {
+			options: Revote.scenario()?.options ?? [],
+			identity: option => Revote.optionIdentity(option),
+			color: option => Revote.color(option.id),
+			label: option => option.nocandidature ? option.name : option.id,
+			title: option => Revote.optionDescription(option),
+			onoptionclicked: selectOrigin,
+			onoptioncontext: selectTarget,
+		}
+
 		return m('.app.mdc-typography', [
 			m('.topbar', [
 				m('h1',_("reVote"),m('span.subtitle',
@@ -49,21 +59,17 @@ var App = {
 			m(ScenaryChooser),
 			m('.appbody', [
 				m('.hemicycles', [
-					m(Hemicycle, { attribute: 'votes', shownovote: true, label: _("Electoral Choice"),
-						onoptionclicked: selectOrigin,
-						onoptioncontext: selectTarget,
+					m(Hemicycle, { attribute: 'votes', shownovote: true, caption: _("Electoral Choice"),
+						...hemicycleOptions,
 					}),
-					m(Hemicycle, { attribute: 'votes', label: _("Just Candidatures"),
-						onoptionclicked: selectOrigin,
-						onoptioncontext: selectTarget,
+					m(Hemicycle, { attribute: 'votes', caption: _("Just Candidatures"),
+						...hemicycleOptions,
 					}),
-					m(Hemicycle, { attribute: 'hamiltonseats', label: _("Hamilton Method"),
-						onoptionclicked: selectOrigin,
-						onoptioncontext: selectTarget,
+					m(Hemicycle, { attribute: 'hamiltonseats', caption: _("Hamilton Method"),
+						...hemicycleOptions,
 					}),
-					m(Hemicycle, { attribute: 'seats', label: _("D'Hondt Method"),
-						onoptionclicked: selectOrigin,
-						onoptioncontext: selectTarget,
+					m(Hemicycle, { attribute: 'seats', caption: _("D'Hondt Method"),
+						...hemicycleOptions,
 					}),
 				]),
 				m('.leftpane', [

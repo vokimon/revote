@@ -225,8 +225,11 @@ Revote.shortName = function(option) {
 }
 
 Revote.optionDescription = function(i) {
-	var poll = Revote.scenario();
-	var c = poll.options[i];
+	var c = i;
+	if (Number.isInteger(i)) {
+		var poll = Revote.scenario();
+		var c = poll.options[i];
+	}
 	return Revote.shortName(c)
 		+ (c.name !== Revote.shortName(c)?
 			' (' + c.name + ')':'')

@@ -6,6 +6,23 @@ import Revote from './revote.js';
 
 var percent = function(some, all) { return d3.format('.2%')(some/all);};
 
+function repeated(array, attrib = d=>d) {
+	const seen = new Set();
+	const repeated = new Set();
+
+	array.forEach(obj => {
+      let val = attrib(obj)
+	  if (seen.has(val)) {
+		repeated.add(val)
+	  } else {
+		seen.add(val)
+	  }
+	})
+
+	return [...repeated]
+}
+
+
 class HemicycleD3 {
 	constructor(element, props) {
 		const WIDTH = 600;
@@ -36,107 +53,123 @@ class HemicycleD3 {
 			.attr('text-anchor', 'middle')
 			.attr('font-weight', 'bold')
 			.attr('font-size', '120%')
-			.text(props.label)
+			.text(props.caption)
 			;
 		this.previousOptions = []
-		this.currentSectors = new Map();
-		this.duration = 750;
-		this.minVisualAngle = 0.005;
+		this.duration = 1000;
+		this.minVisualAngle = 0.0005;
 		this.startAngle = -Math.PI / 2;
 		this.endAngle = Math.PI / 2;
 		this.labelVisibilityThreshold = 0.02
 		this.update(props)
+		this.updateNumber = 0
 	}
 
 	update(props) {
-		const { options } = props;
-		if (!options.length) return;
-		// TODO: Receive those functions as options
-		var identity = option => Revote.optionIdentity(option);
-		var value  = option => option[props.attribute || 'seats'] || 0
-		var color = option => Revote.color(option.id)
-		var label = option => option.nocandidature ? option.name : option.id
-		const newIndices = new Map(
-			options.map((option, i) => [identity(option), i])
-		);
-		var title = option => {
-			let id = identity(option)
-			let index = newIndices.get(id)
-			if (index === undefined) return // TODO:
-			const title = Revote.optionDescription(index) // TODO: Id should suffice
-			return title
-		}
+		const {
+				options,
+				identity,
+				color,
+				label,
+				title,
+				reorder = true,
+		} = props;
 
-		const oldById = new Map(
-			this.previousOptions.map(d => [identity(d), d])
+		// Do not proceed on empty options or no changes
+		if (!options.length) return;
+		if (JSON.stringify(options) == this.previousOptions) return
+
+		this.previousOptions = JSON.stringify(options)
+		var currentUpdate = ++this.updateNumber
+
+		var value  = option => option[props.attribute || 'seats'] || 0
+		const hostIndexes = new Map(
+			// It is important to keep the original order
+			// This caller uses that index not the id to refer items.
+			options.map((option, i) => [identity(option), i])
 		);
 
 		const newById = new Map(
 			options.map(d => [identity(d), d])
 		);
 
-		// Preserve the previous order and append incoming options.
-		const sectorData = [
-			...this.previousOptions.map(option => {
-				const id = identity(option);
-				const next = newById.get(id);
+		const targetOptions = options.filter(option => (props.shownovote || !option.nocandidature))
+
+		// Preserve the previous order
+		const preservedData = this.chart
+			.selectAll('.sector')
+			.data()
+			.sort((da,db) => da.current[0] > db.current[0])
+			.map(d => {
+				const id = identity(d.option);
+				const newOptionVersion = newById.get(id);
 
 				return {
 					id,
-					option: next ?? option,
-					fromValue: value(option),
-					toValue: next ? value(next) : 0,
-					exiting: !next,
-					entering: false,
+					option: newOptionVersion ?? d.option,
+					fromValue: value(newOptionVersion ?? d.option),
+					toValue: newOptionVersion!==undefined ? value(newOptionVersion) : 0,
+					current: d.current,
 				};
-			}),
-			...options
-				.filter(option => !oldById.has(identity(option)))
-				.filter(option => (props.shownovote || !option.nocandidature))
-				.map(option => ({
-					id: identity(option),
-					option,
-					fromValue: 0,
-					toValue: value(option),
-					exiting: false,
-					entering: true,
-				}))
-		];
+			})
+		const firstNonVoteAngle = preservedData
+			.filter((d) => d.option.nocandidature)
+			.reduce(
+				(max, d) => Math.min(max, d.current[0]), 
+				this.endAngle,
+			)
+		// and append incoming options.
+		const preservedIds = new Set(preservedData.map(d => d.id))
+		const enterData = targetOptions
+			.filter(option => !preservedIds.has(identity(option)))
+			.map(option => ({
+				id: identity(option),
+				option,
+				fromValue: 0,
+				toValue: value(option),
+				current: [firstNonVoteAngle, firstNonVoteAngle],
+			}))
 
-		const calculateTargets = (items, getValue) => {
+		const sectorData = [
+			...preservedData.filter(d=>!d.option.nocandidature),
+			...enterData.filter(d=>!d.option.nocandidature),
+			...enterData.filter(d=>d.option.nocandidature),
+			...preservedData.filter(d=>d.option.nocandidature),
+		]
+		const sectorDataById = new Map(
+			sectorData.map(d => [d.id, d])
+		)
+		const repeatedIds = repeated(sectorData, d=>d.id)
+		repeatedIds.length && console.log({repeatedIds})
+
+		const calculateTargets = (items, getId, getValue, targetAttribute) => {
 			const total = d3.sum(items, d => getValue(d));
 			let angle = this.startAngle;
 
-			const targets = items.map(d => {
+			items.forEach(d => {
+				const id = getId(d)
+				const datum = sectorDataById.get(id)
+				if (datum === undefined) return
 				const size = total
-					? (this.endAngle - this.startAngle) * getValue(d) / total
+					? Math.PI * getValue(d) / total
 					: 0;
-
-				const result = {
-					startAngle: angle,
-					endAngle: angle + size
-				};
-
+				datum[targetAttribute] = [angle, angle+size]
 				angle += size;
-				return result;
 			});
-			const map = new Map(items.map((d, i) => [d.id, targets[i]]))
-			return [map, total]
+			return total
 		};
-		const visibleOptions = options.filter(option => (props.shownovote || !option.nocandidature))
-		const [resizeTargetsById, oldTotal] = calculateTargets(sectorData, d => d.toValue)
-		const total = d3.sum(visibleOptions, o => value(o))
-
-		// Read current geometry by identity.
-		const fromById = new Map(sectorData.map(d =>
-			[
-				d.id,
-				this.currentSectors.get(d.id) ?? {
-					startAngle: this.endAngle,
-					endAngle: this.endAngle
-				},
-			]
-		))
+		calculateTargets(
+			sectorData,
+			d => d.id,
+			d => d.toValue,
+			"resized",
+		)
+		const total = calculateTargets(
+			targetOptions,
+			d => identity(d),
+			d => value(d),
+			"reordered"
+		)
 
 		// Update sector paths.
 		const sectors = this.chart
@@ -165,66 +198,6 @@ class HemicycleD3 {
 
 		sectors.attr('fill', d => color(d.option));
 
-		const animateSectors = (target) => {
-			const transitions = []
-			sectors.each((d, i, nodes) => {
-				const optionId = d.id
-				const interpolateStart = d3.interpolateNumber(
-					fromById.get(optionId).startAngle,
-					target.get(optionId).startAngle,
-				);
-
-				const interpolateEnd = d3.interpolateNumber(
-					fromById.get(optionId).endAngle,
-					target.get(optionId).endAngle
-				);
-
-				const resizeTransition = d3.select(nodes[i])
-					.interrupt()
-					.transition()
-					.duration(this.duration)
-				transitions.push(
-					resizeTransition
-						.end()
-						.catch(error => error) // Interrupted animations throw
-				)
-				resizeTransition
-					.attrTween('d', () => t => {
-						const a = interpolateStart(t);
-						const b = interpolateEnd(t);
-						const midAngle = (a + b) / 2;
-
-						const centroid = this.arcs.centroid({
-							...d,
-							startAngle: a,
-							endAngle: b
-						});
-						const showLabel = total > 0 &&
-							d.toValue / total >= this.labelVisibilityThreshold
-						labels
-							.filter(label => label.id === d.id)
-							.style('display', showLabel ? null : 'none')
-							.attr('dx', centroid[0] * 1)
-							.attr('dy', centroid[1] * 1.2)
-						this.currentSectors.set(d.id, {
-							startAngle: a,
-							endAngle: b
-						});
-
-						return this.arcs({
-							...d,
-							startAngle: a,
-							endAngle: Math.max(
-								b,
-								a + this.minVisualAngle
-							)
-						});
-					})
-			});
-			return transitions
-		};
-
-		const transitions = animateSectors(resizeTargetsById);
 		sectors.each(function(d) {
 			d3.select(this)
 				.selectAll('title')
@@ -234,18 +207,93 @@ class HemicycleD3 {
 		});
 		sectors
 			.on('click', (d) => {
-				const i = newIndices.get(identity(d.option));
+				const i = hostIndexes.get(identity(d.option));
 				if (i !== undefined) props.onoptionclicked?.(i);
 			})
 			.on('contextmenu', (d) => {
-				const i = newIndices.get(identity(d.option));
+				const i = hostIndexes.get(identity(d.option));
 				if (i !== undefined) {
 					event.preventDefault();
 					props.onoptioncontext?.(i);
 				}
 			});
 
-		this.previousOptions = sectorData.map(d=>d.option);
+		const animateSectors = (targetAttribute) => {
+			const sectors = this.chart
+				.selectAll('.sector')
+			const transitions = []
+			sectors.each((d, i, nodes) => {
+				const [initialStart, initialEnd] = d.current
+				const [targetStart, targetEnd] = d[targetAttribute] ?? [this.startAngle, this.startAngle]
+				const interpolateStart = d3.interpolateNumber(
+					initialStart,
+					targetStart,
+				);
+				const interpolateEnd = d3.interpolateNumber(
+					initialEnd,
+					targetEnd,
+				);
+
+				const transition = d3.select(nodes[i])
+					.interrupt()
+					.transition()
+					.duration(this.duration)
+				transitions.push(
+					transition
+						.end()
+				)
+				transition
+					.attrTween('d', () => t => {
+						const start = interpolateStart(t);
+						const end = interpolateEnd(t);
+						const midAngle = (start + end) / 2;
+
+						const centroid = this.arcs.centroid({
+							...d,
+							startAngle: start,
+							endAngle: end
+						});
+						const showLabel = total > 0 &&
+							d.toValue / total >= this.labelVisibilityThreshold
+						labels
+							.filter(label => label.id === d.id)
+							.style('display', showLabel ? null : 'none')
+							.attr('dx', centroid[0] * 1)
+							.attr('dy', centroid[1] * 1.2)
+
+						d.current = [start, end]
+
+						return this.arcs({
+							...d,
+							startAngle: start,
+							endAngle: Math.max(
+								end,
+								start,// + this.minVisualAngle
+							)
+						});
+					})
+			});
+			return Promise.all(transitions)
+		};
+
+		const transitions = animateSectors("resized").then(()=>{
+			if (!reorder) return;
+			if (this.updateNumber != currentUpdate) return
+			sectors
+				.filter(d => d.reordered === undefined)
+				.remove();
+			labels
+				.filter(d => d.reordered === undefined)
+				.remove();
+			const exiting = sectorData.filter(d => d.reordered === undefined);
+
+			animateSectors("reordered")
+				.catch((e)=>{
+					console.log(`Interrumpted Reorder`, e)
+				})
+		}).catch((e)=>{
+			console.log(`Interrumpted Resize`, e)
+		})
 	}
 
 	destroy() {
