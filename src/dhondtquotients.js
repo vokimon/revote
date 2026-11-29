@@ -21,6 +21,7 @@ var votes = function(v) { return d3.format(',.0f')(v).replace(/,/gi,'.');};
 var DHondtQuotients = {};
 DHondtQuotients.view = function(vn) {
 	var poll = Revote.scenario();
+	if (!poll) return
 	const ndivisors = Math.max.apply(null, poll.options
 		.filter(function(v) { return v.seats!==undefined; })
 		.map(function(v) { return v.seats; })
