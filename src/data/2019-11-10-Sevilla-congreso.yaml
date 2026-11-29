@@ -1,0 +1,65 @@
+name: congresoSevilla-2019-11-10
+call: congreso
+circumscription: Sevilla
+date: '2019-11-10'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1547744
+participation: 1071247
+abstention: 476497
+nullvotes: 17729
+blankvotes: 13793
+candidatures:
+- id: PSOE
+  votes: 380385
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: VOX
+  votes: 188813
+  name: VOX
+  seats: 2
+- id: PP
+  votes: 188166
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS-IU
+  votes: 153435
+  name: UNIDAS PODEMOS
+  seats: 2
+- id: Cs
+  votes: 83575
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: MÁS PAÍS-EQUO
+  votes: 22388
+  name: MÁS PAÍS-EQUO
+  seats: 0
+- id: PACMA
+  votes: 12035
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: AxSÍ
+  votes: 5183
+  name: ANDALUCÍA POR SÍ
+  seats: 0
+- id: PCOE
+  votes: 1495
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 1456
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 1402
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCPE
+  votes: 842
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCTE
+  votes: 550
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

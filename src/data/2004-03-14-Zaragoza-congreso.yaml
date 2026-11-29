@@ -1,0 +1,81 @@
+name: congresoZaragoza-2004-03-14
+call: congreso
+circumscription: Zaragoza
+date: '2004-03-14'
+real: true
+seats: 7
+threshold_percent: 3
+census: 726811
+participation: 561450
+abstention: 165361
+nullvotes: 3118
+blankvotes: 11703
+candidatures:
+- id: PSOE
+  votes: 224776
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 198480
+  name: PARTIDO POPULAR
+  seats: 3
+- id: CHA
+  votes: 81160
+  name: CHUNTA ARAGONESISTA
+  seats: 1
+- id: PAR
+  votes: 22758
+  name: PARTIDO ARAGONES
+  seats: 0
+- id: IU
+  votes: 15672
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CENB
+  votes: 789
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PFyV
+  votes: 598
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: CDS
+  votes: 577
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: DN
+  votes: 326
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: IR
+  votes: 257
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PH
+  votes: 254
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PCPE
+  votes: 248
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 208
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 195
+  name: LA FALANGE
+  seats: 0
+- id: FA
+  votes: 136
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: PC
+  votes: 99
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: MSR
+  votes: 96
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

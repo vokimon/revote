@@ -1,0 +1,69 @@
+name: congresoLeón-1986-06-22
+call: congreso
+circumscription: León
+date: '1986-06-22'
+real: true
+seats: 5
+threshold_percent: 3
+census: 429080
+participation: 293856
+abstention: 135224
+nullvotes: 5305
+blankvotes: 2407
+candidatures:
+- id: PSOE
+  votes: 130432
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP-PL
+  votes: 98802
+  name: COALICION POPULAR
+  seats: 2
+- id: CDS
+  votes: 35709
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 7510
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 3417
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 2373
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: CL
+  votes: 1922
+  name: COALICION CONVERGENCIA LEONESISTA
+  seats: 0
+- id: PST
+  votes: 1441
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PREPAL
+  votes: 1371
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: UCE
+  votes: 1083
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 753
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UPR
+  votes: 596
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: CUN
+  votes: 378
+  name: COALICION DE UNIDAD NACIONAL
+  seats: 0
+- id: PCC
+  votes: 357
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

@@ -1,0 +1,65 @@
+name: congresoZaragoza-2011-11-20
+call: congreso
+circumscription: Zaragoza
+date: '2011-11-20'
+real: true
+seats: 7
+threshold_percent: 3
+census: 730496
+participation: 521455
+abstention: 209041
+nullvotes: 7562
+blankvotes: 9951
+candidatures:
+- id: PP
+  votes: 241074
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 158167
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU-LV
+  votes: 58904
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 1
+- id: UPyD
+  votes: 32968
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 3858
+  name: EQUO
+  seats: 0
+- id: Eb
+  votes: 2640
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PACMA
+  votes: 2586
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 1055
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 939
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: DeC
+  votes: 508
+  name: DEMOS EL CAMBIO
+  seats: 0
+- id: PH
+  votes: 463
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: P-LIB
+  votes: 410
+  name: PARTIDO DE LA LIBERTAD INDIVIDUAL
+  seats: 0
+- id: UCE
+  votes: 370
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

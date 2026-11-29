@@ -1,0 +1,49 @@
+name: congresoZaragoza-1996-03-03
+call: congreso
+circumscription: Zaragoza
+date: '1996-03-03'
+real: true
+seats: 7
+threshold_percent: 3
+census: 708732
+participation: 549031
+abstention: 159701
+nullvotes: 2433
+blankvotes: 6221
+candidatures:
+- id: PP
+  votes: 263868
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 174567
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: IU
+  votes: 55019
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CHA
+  votes: 43477
+  name: CHUNTA ARAGONESISTA
+  seats: 0
+- id: SOS
+  votes: 2026
+  name: SOS NATURALEZA
+  seats: 0
+- id: PRT
+  votes: 449
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 407
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PH
+  votes: 299
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: DSA
+  votes: 265
+  name: DINAMICA SOCIAL ARAGONESA
+  seats: 0

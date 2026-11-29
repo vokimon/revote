@@ -1,0 +1,93 @@
+name: congresoAlmería-2008-03-09
+call: congreso
+circumscription: Almería
+date: '2008-03-09'
+real: true
+seats: 6
+threshold_percent: 3
+census: 449915
+participation: 327332
+abstention: 122583
+nullvotes: 1486
+blankvotes: 2528
+candidatures:
+- id: P.P.
+  votes: 162531
+  name: PARTIDO POPULAR
+  seats: 3
+- id: P.S.O.E.
+  votes: 136887
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: I.U.
+  votes: 8755
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PdeAL
+  votes: 8451
+  name: PARTIDO DE ALMERIA
+  seats: 0
+- id: UPyD
+  votes: 1820
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: CA
+  votes: 1772
+  name: COALICION ANDALUCISTA
+  seats: 0
+- id: VERDES
+  votes: 840
+  name: LOS VERDES
+  seats: 0
+- id: PACMA
+  votes: 436
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.S.D.
+  votes: 354
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: P.C.P.E.
+  votes: 290
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: C's
+  votes: 211
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PUM+J
+  votes: 188
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: FE de las JONS
+  votes: 159
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 126
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: C.D.S.
+  votes: 114
+  name: CENTRO DEMOCRATICO SOCIAL
+  seats: 0
+- id: D.N.
+  votes: 105
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PFyV
+  votes: 102
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: E-2000
+  votes: 91
+  name: ESPAÑA 2000
+  seats: 0
+- id: A.u.N.
+  votes: 44
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: AES
+  votes: 42
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

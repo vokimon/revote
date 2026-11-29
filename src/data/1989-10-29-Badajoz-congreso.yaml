@@ -1,0 +1,69 @@
+name: congresoBadajoz-1989-10-29
+call: congreso
+circumscription: Badajoz
+date: '1989-10-29'
+real: true
+seats: 6
+threshold_percent: 3
+census: 493404
+participation: 375639
+abstention: 117765
+nullvotes: 2347
+blankvotes: 1799
+candidatures:
+- id: PSOE
+  votes: 204473
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 87831
+  name: PARTIDO POPULAR
+  seats: 2
+- id: CDS
+  votes: 37215
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 29940
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EX.U.
+  votes: 3406
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 2501
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LVE
+  votes: 1220
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: VERDE
+  votes: 1211
+  name: VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO
+  seats: 0
+- id: PCPE
+  votes: 1162
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PTE-UC
+  votes: 906
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PST
+  votes: 744
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FE-JONS
+  votes: 541
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 188
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AR
+  votes: 155
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0

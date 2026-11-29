@@ -1,0 +1,69 @@
+name: congresoTarragona-2023-07-23
+call: congreso
+circumscription: Tarragona
+date: '2023-07-23'
+real: true
+seats: 6
+threshold_percent: 3
+census: 596689
+participation: 372426
+abstention: 224263
+nullvotes: 4402
+blankvotes: 3168
+candidatures:
+- id: PSOE
+  votes: 121126
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: ERC
+  votes: 55461
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 1
+- id: PP
+  votes: 51061
+  name: PARTIDO POPULAR
+  seats: 1
+- id: SUMAR
+  votes: 41719
+  name: SUMAR
+  seats: 1
+- id: JxCAT - JUNTS
+  votes: 40791
+  name: JUNTS PER CATALUNYA - JUNTS
+  seats: 1
+- id: VOX
+  votes: 38039
+  name: VOX
+  seats: 0
+- id: CUP-PR
+  votes: 8700
+  name: CANDIDATURA D'UNITAT POPULAR-PER LA RUPTURA
+  seats: 0
+- id: PACMA
+  votes: 3797
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: PDeCAT-E-CiU
+  votes: 2311
+  name: PARTIT DEMÒCRATA EUROPEU CATALÀ-ESPAI CIU
+  seats: 0
+- id: FO
+  votes: 661
+  name: FRENTE OBRERO
+  seats: 0
+- id: PCTE
+  votes: 405
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO
+  votes: 267
+  name: RECORTES CERO
+  seats: 0
+- id: EVC
+  votes: 265
+  name: ENTRE VEÏNS CATALUNYA
+  seats: 0
+- id: UNIDOS SI
+  votes: 253
+  name: UNIDOS POR LA SOLIDARIDAD INTERNACIONAL
+  seats: 0

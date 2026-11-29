@@ -1,0 +1,69 @@
+name: congresoCantabria-2004-03-14
+call: congreso
+circumscription: Cantabria
+date: '2004-03-14'
+real: true
+seats: 5
+threshold_percent: 3
+census: 479189
+participation: 370070
+abstention: 109119
+nullvotes: 3244
+blankvotes: 8267
+candidatures:
+- id: PP
+  votes: 190383
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 149906
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 12146
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CNC
+  votes: 1431
+  name: CONCEJU NACIONALIEGU CANTABRU
+  seats: 0
+- id: CENB
+  votes: 1326
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 896
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PH
+  votes: 694
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: MSR
+  votes: 500
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: PCPE
+  votes: 431
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 209
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: DN
+  votes: 204
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE
+  votes: 167
+  name: LA FALANGE
+  seats: 0
+- id: FA
+  votes: 140
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: PC
+  votes: 126
+  name: PARTIDO CARLISTA
+  seats: 0

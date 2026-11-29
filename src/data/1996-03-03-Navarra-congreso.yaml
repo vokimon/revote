@@ -1,0 +1,53 @@
+name: congresoNavarra-1996-03-03
+call: congreso
+circumscription: Navarra
+date: '1996-03-03'
+real: true
+seats: 5
+threshold_percent: 3
+census: 444094
+participation: 326201
+abstention: 117893
+nullvotes: 2015
+blankvotes: 5480
+candidatures:
+- id: PP
+  votes: 120335
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 98102
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 40354
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: HB
+  votes: 26451
+  name: HERRI BATASUNA
+  seats: 0
+- id: CDN
+  votes: 17020
+  name: CONVERGENCIA DEMOCRATAS DE NAVARRA
+  seats: 0
+- id: EA
+  votes: 12233
+  name: EUSKO ALKARTASUNA
+  seats: 0
+- id: EAJ-PNV
+  votes: 3158
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 0
+- id: PRT
+  votes: 501
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: UC
+  votes: 356
+  name: UNION CENTRISTA
+  seats: 0
+- id: FEA
+  votes: 196
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0

@@ -1,0 +1,85 @@
+name: congresoMurcia-2004-03-14
+call: congreso
+circumscription: Murcia
+date: '2004-03-14'
+real: true
+seats: 9
+threshold_percent: 3
+census: 941145
+participation: 725266
+abstention: 215879
+nullvotes: 4491
+blankvotes: 10331
+candidatures:
+- id: PP
+  votes: 413902
+  name: PARTIDO POPULAR
+  seats: 6
+- id: PSOE
+  votes: 252246
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: IU
+  votes: 30787
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LVRM
+  votes: 7074
+  name: LOS VERDES
+  seats: 0
+- id: CDS
+  votes: 1153
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: CENB
+  votes: 957
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PFyV
+  votes: 657
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: IR
+  votes: 521
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PADE
+  votes: 426
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: PCPE
+  votes: 419
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PNT
+  votes: 379
+  name: PARTIDO NACIONAL DE LOS TRABAJADORES
+  seats: 0
+- id: FA
+  votes: 361
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: FE de las JONS
+  votes: 353
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: CCSE
+  votes: 308
+  name: CONVERGENCIA CIUDADANA DEL SURESTE
+  seats: 0
+- id: DN
+  votes: 258
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PDN
+  votes: 232
+  name: PARTIDO DEMOCRATA NACIONAL DE ESPAÑA
+  seats: 0
+- id: FE
+  votes: 228
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 183
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

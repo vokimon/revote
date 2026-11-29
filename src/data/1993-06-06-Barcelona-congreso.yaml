@@ -1,7 +1,7 @@
-name: congresoBarcelona-1993-06
+name: congresoBarcelona-1993-06-06
 call: congreso
 circumscription: Barcelona
-date: 1993-06
+date: '1993-06-06'
 real: true
 seats: 32
 threshold_percent: 3
@@ -11,9 +11,9 @@ abstention: 909910
 nullvotes: 10291
 blankvotes: 18229
 candidatures:
-- id: PSC-PSOE
+- id: PSOE
   votes: 1030053
-  name: PARTIT DELS SOCIALISTES DE CATALUNYA
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
   seats: 12
 - id: CIU
   votes: 851105
@@ -23,17 +23,17 @@ candidatures:
   votes: 480204
   name: PARTIDO POPULAR
   seats: 6
-- id: IC
+- id: IU
   votes: 240019
-  name: INICIATIVA PER CATALUNYA
+  name: IZQUIERDA UNIDA
   seats: 3
 - id: ERC
   votes: 122530
   name: ESQUERRA REPUBLICANA DE CATALUNYA
   seats: 1
-- id: EV-CEC
+- id: VERDES
   votes: 30188
-  name: ELS VERDS-CONFEDERACIO ECOLOGISTA DE CATALUNYA
+  name: LOS VERDES
   seats: 0
 - id: CDS
   votes: 22446
@@ -49,9 +49,9 @@ candidatures:
   seats: 0
 - id: PST
   votes: 6813
-  name: PARTIT SOCIALISTA DELS TREBALLADORS
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
   seats: 0
-- id: ADE
+- id: ARM-ADE
   votes: 4958
   name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
   seats: 0
@@ -82,8 +82,4 @@ candidatures:
 - id: UDLA
   votes: 594
   name: UNION DE AUTONOMIAS
-  seats: 0
-- id: UCE
-  votes: 0
-  name: UNIFICACION COMUNISTA DE ESPAÑA
   seats: 0

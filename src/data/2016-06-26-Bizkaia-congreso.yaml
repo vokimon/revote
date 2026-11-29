@@ -1,0 +1,61 @@
+name: congresoBizkaia-2016-06-26
+call: congreso
+circumscription: Bizkaia
+date: '2016-06-26'
+real: true
+seats: 8
+threshold_percent: 3
+census: 948080
+participation: 625444
+abstention: 322636
+nullvotes: 4225
+blankvotes: 3907
+candidatures:
+- id: PODEMOS-IU-EQUO
+  votes: 179347
+  name: UNIDOS PODEMOS
+  seats: 3
+- id: EAJ-PNV
+  votes: 175296
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 2
+- id: PSOE
+  votes: 86425
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 78965
+  name: PARTIDO POPULAR
+  seats: 1
+- id: EH Bildu
+  votes: 67653
+  name: EUSKAL HERRIA BILDU
+  seats: 1
+- id: C's
+  votes: 20685
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 4865
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1176
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: EB
+  votes: 1026
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: UPyD
+  votes: 766
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 641
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 467
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

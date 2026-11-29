@@ -1,0 +1,77 @@
+name: congresoCantabria-1993-06-06
+call: congreso
+circumscription: Cantabria
+date: '1993-06-06'
+real: true
+seats: 5
+threshold_percent: 3
+census: 420376
+participation: 332019
+abstention: 88357
+nullvotes: 2675
+blankvotes: 4252
+candidatures:
+- id: PSOE
+  votes: 122418
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 121967
+  name: PARTIDO POPULAR
+  seats: 2
+- id: UPCA
+  votes: 27005
+  name: UNION PARA EL PROGRESO DE CANTABRIA
+  seats: 0
+- id: IU
+  votes: 24453
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PRC
+  votes: 18608
+  name: PARTIDO REGIONALISTA DE CANTABRIA
+  seats: 0
+- id: CDS
+  votes: 5081
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 1777
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 855
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 729
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: ARM-ADE
+  votes: 557
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PCPE
+  votes: 537
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PNC
+  votes: 383
+  name: PARTIDO NACIONALISTA CANTABRO
+  seats: 0
+- id: PH
+  votes: 239
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 184
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: ARDE
+  votes: 152
+  name: A.R.D.E. FEDERACION REPUBLICANA
+  seats: 0
+- id: NPS
+  votes: 147
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

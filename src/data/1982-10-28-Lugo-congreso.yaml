@@ -1,0 +1,57 @@
+name: congresoLugo-1982-10-28
+call: congreso
+circumscription: Lugo
+date: '1982-10-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 319960
+participation: 194640
+abstention: 125320
+nullvotes: 3057
+blankvotes: 1196
+candidatures:
+- id: AP-PDP
+  votes: 88462
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 3
+- id: PSOE
+  votes: 53263
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: UCD
+  votes: 34567
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: B-PSG
+  votes: 5885
+  name: BLOQUE PSG
+  seats: 0
+- id: CDS
+  votes: 3876
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 1391
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 1026
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: EG
+  votes: 948
+  name: ESQUERDA GALEGA
+  seats: 0
+- id: SE
+  votes: 500
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: UCE
+  votes: 256
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 213
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0

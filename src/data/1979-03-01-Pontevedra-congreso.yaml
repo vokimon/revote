@@ -1,0 +1,65 @@
+name: congresoPontevedra-1979-03-01
+call: congreso
+circumscription: Pontevedra
+date: '1979-03-01'
+real: true
+seats: 8
+threshold_percent: 3
+census: 617127
+participation: 296770
+abstention: 320357
+nullvotes: 5588
+blankvotes: 884
+candidatures:
+- id: UCD
+  votes: 137769
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 5
+- id: PSOE
+  votes: 49213
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CD
+  votes: 37046
+  name: COALICION DEMOCRATICA
+  seats: 1
+- id: PG-POG-PSG
+  votes: 21160
+  name: UNIDADE GALEGA
+  seats: 0
+- id: BNPG
+  votes: 17909
+  name: BLOQUE NACIONAL POPULAR GALLEGO
+  seats: 0
+- id: PCE
+  votes: 16111
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 2733
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 2637
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: MC-OIC
+  votes: 1693
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: LCR
+  votes: 1099
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: ORT
+  votes: 1081
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: IR
+  votes: 970
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PCARL
+  votes: 877
+  name: PARTIDO CARLISTA
+  seats: 0

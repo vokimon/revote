@@ -1,0 +1,65 @@
+name: congresoNavarra-1979-03-01
+call: congreso
+circumscription: Navarra
+date: '1979-03-01'
+real: true
+seats: 5
+threshold_percent: 3
+census: 363713
+participation: 257005
+abstention: 106708
+nullvotes: 4013
+blankvotes: 821
+candidatures:
+- id: UCD
+  votes: 83302
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 55399
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: UPN
+  votes: 28248
+  name: UNION DEL PUEBLO NAVARRO
+  seats: 1
+- id: HB
+  votes: 22425
+  name: HERRI BATASUNA
+  seats: 0
+- id: PNV
+  votes: 21305
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 0
+- id: PCARL
+  votes: 19522
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: UNAI
+  votes: 10970
+  name: UNION NAVARRA DE IZQUIERDA
+  seats: 0
+- id: PCE
+  votes: 5619
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: MC-OIC
+  votes: 2962
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: LCR
+  votes: 1040
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: LC
+  votes: 660
+  name: LIGA COMUNISTA
+  seats: 0
+- id: IR
+  votes: 514
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PPROV
+  votes: 205
+  name: PARTIDO PROVERISTA
+  seats: 0

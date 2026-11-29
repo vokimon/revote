@@ -1,0 +1,69 @@
+name: congresoGipuzkoa-1982-10-28
+call: congreso
+circumscription: Gipuzkoa
+date: '1982-10-28'
+real: true
+seats: 7
+threshold_percent: 3
+census: 500820
+participation: 391237
+abstention: 109583
+nullvotes: 6577
+blankvotes: 1657
+candidatures:
+- id: EAJ-PNV
+  votes: 125389
+  name: PARTIDO NACIONALISTA VASCO-EUZKO ALDERDI JELTZALEA
+  seats: 3
+- id: PSOE
+  votes: 99972
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: HB
+  votes: 74217
+  name: AGRUPACION ELECTORES HERRI BATASUNA
+  seats: 1
+- id: EE
+  votes: 38156
+  name: EUSKADIKO EZKERRA - IZQUIERDA PARA EL SOCIALISMO
+  seats: 1
+- id: AP-PDP
+  votes: 31308
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 0
+- id: CDS
+  votes: 6407
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 4844
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 1142
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 435
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: CUC
+  votes: 389
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: PCE (M-L)
+  votes: 281
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: UCE
+  votes: 206
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: LC (COSI)
+  votes: 183
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0
+- id: LCR-MC
+  votes: 74
+  name: COALICION ELECTORAL IZQUIERDA COMUNISTA
+  seats: 0

@@ -1,0 +1,73 @@
+name: congresoLugo-1993-06-06
+call: congreso
+circumscription: Lugo
+date: '1993-06-06'
+real: true
+seats: 5
+threshold_percent: 3
+census: 325674
+participation: 227523
+abstention: 98151
+nullvotes: 1628
+blankvotes: 1766
+candidatures:
+- id: PP
+  votes: 120130
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 72745
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: BNG
+  votes: 16226
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 6155
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CNG
+  votes: 3306
+  name: CONVERXENCIA NACIONALISTA GALEGA
+  seats: 0
+- id: CDS
+  votes: 2842
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 937
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 508
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 310
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PCPE
+  votes: 250
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AG
+  votes: 248
+  name: ALTERNATIVA GALEGA
+  seats: 0
+- id: NPS
+  votes: 159
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PB
+  votes: 108
+  name: PARTIDO DE EL BIERZO
+  seats: 0
+- id: PH
+  votes: 107
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 98
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0

@@ -1,0 +1,73 @@
+name: congresoSoria-1993-06-06
+call: congreso
+circumscription: Soria
+date: '1993-06-06'
+real: true
+seats: 3
+threshold_percent: 3
+census: 79143
+participation: 58999
+abstention: 20144
+nullvotes: 578
+blankvotes: 844
+candidatures:
+- id: PP
+  votes: 29627
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 21498
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 3280
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 2151
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 305
+  name: LOS VERDES
+  seats: 0
+- id: ARM-ADE
+  votes: 199
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: LE
+  votes: 128
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: US
+  votes: 98
+  name: UNION PROGRESISTA SORIANA
+  seats: 0
+- id: PANCAL
+  votes: 70
+  name: PARTIDO NACIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: UC
+  votes: 64
+  name: UNION CASTELLANISTA
+  seats: 0
+- id: URCL
+  votes: 46
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: PLN
+  votes: 35
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: NPS
+  votes: 33
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: TC-PNC
+  votes: 31
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PH
+  votes: 12
+  name: PARTIDO HUMANISTA
+  seats: 0

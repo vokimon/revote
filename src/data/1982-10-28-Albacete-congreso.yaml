@@ -1,0 +1,65 @@
+name: congresoAlbacete-1982-10-28
+call: congreso
+circumscription: Albacete
+date: '1982-10-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 240155
+participation: 196992
+abstention: 43163
+nullvotes: 4110
+blankvotes: 861
+candidatures:
+- id: PSOE
+  votes: 103328
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP
+  votes: 55666
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: UCD
+  votes: 16755
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PCE
+  votes: 8874
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CDS
+  votes: 3846
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: FN
+  votes: 1388
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PST
+  votes: 855
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: SE
+  votes: 457
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: FE-JONS
+  votes: 240
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: CUC
+  votes: 193
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: PCE (M-L)
+  votes: 149
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: MFE
+  votes: 141
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: UCE
+  votes: 129
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0

@@ -1,0 +1,73 @@
+name: congresoCantabria-1979-03-01
+call: congreso
+circumscription: Cantabria
+date: '1979-03-01'
+real: true
+seats: 5
+threshold_percent: 3
+census: 375666
+participation: 264658
+abstention: 111008
+nullvotes: 5351
+blankvotes: 1175
+candidatures:
+- id: UCD
+  votes: 108552
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 78512
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CD
+  votes: 26707
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PCE
+  votes: 17140
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 10106
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 4014
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: PSOE-H
+  votes: 3735
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: ORT
+  votes: 3267
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: FJONSA
+  votes: 1387
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: PCARL
+  votes: 1013
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: MC-OIC
+  votes: 872
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 772
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: LCR
+  votes: 752
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: FE-UF
+  votes: 660
+  name: FALANGE ESPAÑOLA - UNIDAD FALANGISTA
+  seats: 0
+- id: IR
+  votes: 643
+  name: IZQUIERDA REPUBLICANA
+  seats: 0

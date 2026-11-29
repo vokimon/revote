@@ -1,0 +1,77 @@
+name: congresoAsturias-2011-11-20
+call: congreso
+circumscription: Asturias
+date: '2011-11-20'
+real: true
+seats: 8
+threshold_percent: 3
+census: 989045
+participation: 638629
+abstention: 350416
+nullvotes: 6193
+blankvotes: 8392
+candidatures:
+- id: PP
+  votes: 223906
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 185526
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: FAC
+  votes: 92828
+  name: FORO DE CIUDADANOS
+  seats: 1
+- id: IU-LV
+  votes: 83755
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 1
+- id: UPyD
+  votes: 24721
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 4033
+  name: EQUO
+  seats: 0
+- id: Eb
+  votes: 2532
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PACMA
+  votes: 2125
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 1202
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: ANDECHA
+  votes: 1087
+  name: ANDECHA ASTUR
+  seats: 0
+- id: HARTOS.ORG
+  votes: 867
+  name: HARTOS.ORG
+  seats: 0
+- id: PUM+J
+  votes: 383
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PDYC
+  votes: 304
+  name: PARTIDO DEMOCRATICO Y CONSTITUCIONAL
+  seats: 0
+- id: PH
+  votes: 284
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: SAIn
+  votes: 282
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: UCE
+  votes: 209
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

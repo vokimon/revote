@@ -1,0 +1,61 @@
+name: congresoHuesca-2019-04-28
+call: congreso
+circumscription: Huesca
+date: '2019-04-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 172644
+participation: 126720
+abstention: 45924
+nullvotes: 1406
+blankvotes: 1271
+candidatures:
+- id: PSOE
+  votes: 41354
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 25149
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 24568
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 17151
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: VOX
+  votes: 13389
+  name: VOX
+  seats: 0
+- id: PACMA
+  votes: 1013
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 474
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 284
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 216
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 170
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PYLN
+  votes: 148
+  name: PUYALON
+  seats: 0
+- id: FIA
+  votes: 127
+  name: FEDERACION DE LOS INDEPENDIENTES DE ARAGON
+  seats: 0

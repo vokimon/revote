@@ -1,0 +1,89 @@
+name: congresoJaén-2008-03-09
+call: congreso
+circumscription: Jaén
+date: '2008-03-09'
+real: true
+seats: 6
+threshold_percent: 3
+census: 530342
+participation: 416925
+abstention: 113417
+nullvotes: 2319
+blankvotes: 3223
+candidatures:
+- id: P.S.O.E.
+  votes: 230026
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: P.P.
+  votes: 151340
+  name: PARTIDO POPULAR
+  seats: 2
+- id: I.U.
+  votes: 19859
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CA
+  votes: 4637
+  name: COALICION ANDALUCISTA
+  seats: 0
+- id: UPyD
+  votes: 1958
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 647
+  name: LOS VERDES
+  seats: 0
+- id: P.S.D.
+  votes: 458
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: PACMA
+  votes: 413
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 368
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 291
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: CENB
+  votes: 246
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: C's
+  votes: 201
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PUM+J
+  votes: 200
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: FE de las JONS
+  votes: 182
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: D.N.
+  votes: 137
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PH
+  votes: 124
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PFyV
+  votes: 107
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: E-2000
+  votes: 106
+  name: ESPAÑA 2000
+  seats: 0
+- id: AES
+  votes: 83
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

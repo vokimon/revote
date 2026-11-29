@@ -1,0 +1,69 @@
+name: congresoMurcia-2000-03-12
+call: congreso
+circumscription: Murcia
+date: '2000-03-12'
+real: true
+seats: 9
+threshold_percent: 3
+census: 917217
+participation: 674516
+abstention: 242701
+nullvotes: 3832
+blankvotes: 7185
+candidatures:
+- id: PP
+  votes: 389564
+  name: PARTIDO POPULAR
+  seats: 6
+- id: PSOE-PROGR.
+  votes: 217179
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 3
+- id: IU
+  votes: 41842
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 6555
+  name: LOS VERDES
+  seats: 0
+- id: GIL
+  votes: 2362
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: PADE
+  votes: 1389
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: PEDA
+  votes: 1130
+  name: PARTIDO ESPAÑOL DE AUTONOMOS
+  seats: 0
+- id: CCS
+  votes: 645
+  name: CONVERGENCIA CIUDADANA DEL SURESTE
+  seats: 0
+- id: UC-CDS
+  votes: 635
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: FE
+  votes: 604
+  name: LA FALANGE
+  seats: 0
+- id: NR
+  votes: 598
+  name: NUEVA REGION
+  seats: 0
+- id: PLN
+  votes: 410
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: ES2000
+  votes: 383
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0
+- id: EC
+  votes: 203
+  name: ESTAT CATALA
+  seats: 0

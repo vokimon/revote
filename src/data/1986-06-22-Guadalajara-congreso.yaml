@@ -1,0 +1,61 @@
+name: congresoGuadalajara-1986-06-22
+call: congreso
+circumscription: Guadalajara
+date: '1986-06-22'
+real: true
+seats: 3
+threshold_percent: 3
+census: 115321
+participation: 87723
+abstention: 27598
+nullvotes: 1434
+blankvotes: 655
+candidatures:
+- id: AP-PDP-PL
+  votes: 36174
+  name: COALICION POPULAR
+  seats: 2
+- id: PSOE
+  votes: 32855
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CDS
+  votes: 9407
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 4024
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 928
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 670
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 505
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FE-JONS
+  votes: 479
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UCE
+  votes: 204
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 160
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UPR
+  votes: 143
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: PCC
+  votes: 85
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

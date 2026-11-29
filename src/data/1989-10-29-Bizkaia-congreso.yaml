@@ -1,0 +1,81 @@
+name: congresoBizkaia-1989-10-29
+call: congreso
+circumscription: Bizkaia
+date: '1989-10-29'
+real: true
+seats: 10
+threshold_percent: 3
+census: 922593
+participation: 620768
+abstention: 301825
+nullvotes: 6044
+blankvotes: 4176
+candidatures:
+- id: EAJ-PNV
+  votes: 171582
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 3
+- id: PSOE
+  votes: 127744
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: HB
+  votes: 92493
+  name: HERRI BATASUNA
+  seats: 2
+- id: PP
+  votes: 59632
+  name: PARTIDO POPULAR
+  seats: 1
+- id: EE
+  votes: 48559
+  name: EUSKADIKO EZKERRA
+  seats: 1
+- id: EA
+  votes: 48355
+  name: EUSKO ALKARTASUNA
+  seats: 1
+- id: IU
+  votes: 22169
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 21144
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: LVE
+  votes: 6589
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 4682
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PTE-UC
+  votes: 3125
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PST
+  votes: 2099
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCPE
+  votes: 546
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 521
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PORE
+  votes: 510
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 400
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: AR
+  votes: 398
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0

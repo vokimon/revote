@@ -1,0 +1,57 @@
+name: congresoAlmería-1977-06-15
+call: congreso
+circumscription: Almería
+date: '1977-06-15'
+real: true
+seats: 5
+threshold_percent: 3
+census: 239935
+participation: 186342
+abstention: 53593
+nullvotes: 1160
+blankvotes: 360
+candidatures:
+- id: UCD
+  votes: 92019
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 50723
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP
+  votes: 14886
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PCE
+  votes: 11926
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSP-US
+  votes: 5789
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: FDC-EDC
+  votes: 5553
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: ASDCI
+  votes: 892
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: AN18
+  votes: 775
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: RSE
+  votes: 771
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0
+- id: FDI
+  votes: 770
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: FJONSA
+  votes: 718
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0

@@ -1,0 +1,69 @@
+name: congresoCantabria-2000-03-12
+call: congreso
+circumscription: Cantabria
+date: '2000-03-12'
+real: true
+seats: 5
+threshold_percent: 3
+census: 468607
+participation: 336508
+abstention: 132099
+nullvotes: 3240
+blankvotes: 8726
+candidatures:
+- id: PP
+  votes: 189442
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE-PROGR.
+  votes: 111556
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 2
+- id: IU
+  votes: 16714
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CNC
+  votes: 2103
+  name: CONCEJU NACIONALIEGU CANTABRU
+  seats: 0
+- id: GIL
+  votes: 1343
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: UC-CDS
+  votes: 743
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PLN
+  votes: 598
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PCPE
+  votes: 536
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 353
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: POSI
+  votes: 328
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: FE
+  votes: 293
+  name: LA FALANGE
+  seats: 0
+- id: FEI-FE 2000
+  votes: 194
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-FALANGE 2000
+  seats: 0
+- id: ES2000
+  votes: 183
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0
+- id: PADE
+  votes: 156
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0

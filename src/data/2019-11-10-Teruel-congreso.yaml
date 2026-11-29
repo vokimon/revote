@@ -1,0 +1,65 @@
+name: congresoTeruel-2019-11-10
+call: congreso
+circumscription: Teruel
+date: '2019-11-10'
+real: true
+seats: 3
+threshold_percent: 3
+census: 107467
+participation: 74661
+abstention: 32806
+nullvotes: 531
+blankvotes: 403
+candidatures:
+- id: ¡TERUEL EXISTE!
+  votes: 19761
+  name: AGRUPACIÓN DE ELECTORES "TERUEL EXISTE"
+  seats: 1
+- id: PSOE
+  votes: 18934
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 17520
+  name: PARTIDO POPULAR
+  seats: 1
+- id: VOX
+  votes: 9346
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU
+  votes: 3982
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 3732
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 212
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PCOE
+  votes: 96
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PCPE
+  votes: 45
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 35
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: UDT
+  votes: 26
+  name: UNIÓN DE TODOS
+  seats: 0
+- id: PYLN
+  votes: 25
+  name: PUYALON
+  seats: 0
+- id: AUNACV
+  votes: 13
+  name: AUNA COMUNITAT VALENCIANA
+  seats: 0

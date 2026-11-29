@@ -1,0 +1,85 @@
+name: congresoTarragona-1979-03-01
+call: congreso
+circumscription: Tarragona
+date: '1979-03-01'
+real: true
+seats: 5
+threshold_percent: 3
+census: 372005
+participation: 251500
+abstention: 120505
+nullvotes: 3685
+blankvotes: 591
+candidatures:
+- id: PSOE
+  votes: 71417
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: UCD
+  votes: 69926
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PCE
+  votes: 35283
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 1
+- id: CIU
+  votes: 34792
+  name: COALICION CONVERGENCIA Y UNIO
+  seats: 0
+- id: ERFN
+  votes: 11382
+  name: ESQUERRA REPUBLICANA DE CATALUNYA - FRONT NACIONAL
+  seats: 0
+- id: CD
+  votes: 9998
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: UN
+  votes: 2311
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: BEAN
+  votes: 2117
+  name: BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL
+  seats: 0
+- id: PCT
+  votes: 1746
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCARL
+  votes: 1622
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: MC-OIC
+  votes: 1295
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: PTE
+  votes: 1201
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: IR
+  votes: 1099
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: ORT
+  votes: 1038
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: OCEBR-UCE
+  votes: 921
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: FJONSA
+  votes: 410
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: LCR
+  votes: 375
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: ULE
+  votes: 291
+  name: UNION PARA LA LIBERTAD DE EXPRESION
+  seats: 0

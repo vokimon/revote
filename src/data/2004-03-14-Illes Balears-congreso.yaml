@@ -1,0 +1,73 @@
+name: congresoIlles Balears-2004-03-14
+call: congreso
+circumscription: Illes Balears
+date: '2004-03-14'
+real: true
+seats: 8
+threshold_percent: 3
+census: 687834
+participation: 473481
+abstention: 214353
+nullvotes: 3362
+blankvotes: 9073
+candidatures:
+- id: PP
+  votes: 215737
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 185623
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PSM-EN,EU,EV,ER
+  votes: 40289
+  name: PSM-ENTESA NACIONALISTA,ESQUERRA UNIDA,E.VERDS,ERC
+  seats: 0
+- id: UM
+  votes: 10558
+  name: UNIO MALLORQUINA
+  seats: 0
+- id: GVE
+  votes: 2662
+  name: GRUPO VERDE EUROPEO
+  seats: 0
+- id: CENB
+  votes: 1588
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: ASI
+  votes: 1237
+  name: AGRUPACION SOCIAL INDEPENDIENTE
+  seats: 0
+- id: IR
+  votes: 825
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: UCM
+  votes: 751
+  name: UNIO CENTRISTES DE MENORCA
+  seats: 0
+- id: UPB
+  votes: 411
+  name: UNION DEL PUEBLO BALEAR
+  seats: 0
+- id: TD
+  votes: 407
+  name: COALICIO TREBALLADORS PER LA DEMOCRACIA
+  seats: 0
+- id: FE de las JONS
+  votes: 325
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 272
+  name: LA FALANGE
+  seats: 0
+- id: DN
+  votes: 227
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: MSR
+  votes: 134
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

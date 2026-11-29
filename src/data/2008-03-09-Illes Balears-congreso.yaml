@@ -1,0 +1,93 @@
+name: congresoIlles Balears-2008-03-09
+call: congreso
+circumscription: Illes Balears
+date: '2008-03-09'
+real: true
+seats: 8
+threshold_percent: 3
+census: 706938
+participation: 477662
+abstention: 229276
+nullvotes: 4079
+blankvotes: 6026
+candidatures:
+- id: P.S.O.E.
+  votes: 209451
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: P.P.
+  votes: 208246
+  name: PARTIDO POPULAR
+  seats: 4
+- id: UNITAT PER LES ILLES
+  votes: 25454
+  name: UNITAT PER LES ILLES
+  seats: 0
+- id: I.U.
+  votes: 13447
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 3107
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LV-GV
+  votes: 2098
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: PACMA
+  votes: 1173
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: CENB
+  votes: 1010
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: C's
+  votes: 723
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PUM+J
+  votes: 425
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 415
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PIIB
+  votes: 360
+  name: PARTIT ILLENC DE SES ILLES BALEARS
+  seats: 0
+- id: FE de las JONS
+  votes: 334
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PFyV
+  votes: 284
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: D.N.
+  votes: 250
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PH
+  votes: 206
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: TD
+  votes: 159
+  name: COALICIO TREBALLADORS PER LA DEMOCRACIA
+  seats: 0
+- id: F.A.
+  votes: 158
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: ABA
+  votes: 145
+  name: ALIANÇA BALEAR
+  seats: 0
+- id: AES
+  votes: 112
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

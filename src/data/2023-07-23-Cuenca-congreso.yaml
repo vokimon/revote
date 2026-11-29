@@ -1,0 +1,53 @@
+name: congresoCuenca-2023-07-23
+call: congreso
+circumscription: Cuenca
+date: '2023-07-23'
+real: true
+seats: 3
+threshold_percent: 3
+census: 152694
+participation: 115280
+abstention: 37414
+nullvotes: 1472
+blankvotes: 969
+candidatures:
+- id: PP
+  votes: 45255
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 42528
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: VOX
+  votes: 17700
+  name: VOX
+  seats: 0
+- id: SUMAR
+  votes: 6325
+  name: SUMAR
+  seats: 0
+- id: PACMA
+  votes: 387
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 207
+  name: FRENTE OBRERO
+  seats: 0
+- id: ESCAÑOS EN BLANCO
+  votes: 168
+  name: ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS
+  seats: 0
+- id: PUM+J
+  votes: 111
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 100
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO
+  votes: 58
+  name: RECORTES CERO
+  seats: 0

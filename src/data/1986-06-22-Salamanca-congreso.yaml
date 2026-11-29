@@ -1,0 +1,73 @@
+name: congresoSalamanca-1986-06-22
+call: congreso
+circumscription: Salamanca
+date: '1986-06-22'
+real: true
+seats: 4
+threshold_percent: 3
+census: 288843
+participation: 216910
+abstention: 71933
+nullvotes: 3575
+blankvotes: 2221
+candidatures:
+- id: PSOE
+  votes: 82548
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP-PL
+  votes: 76438
+  name: COALICION POPULAR
+  seats: 1
+- id: CDS
+  votes: 39044
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: IU
+  votes: 4093
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 2544
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 1847
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: AV
+  votes: 1138
+  name: LISTA ALTERNATIVA VERDE
+  seats: 0
+- id: UCE
+  votes: 750
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 608
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PREPAL
+  votes: 504
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: POSI
+  votes: 408
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: FE-JONS
+  votes: 406
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: CL
+  votes: 327
+  name: COALICION CONVERGENCIA LEONESISTA
+  seats: 0
+- id: PCC
+  votes: 235
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0
+- id: UPR
+  votes: 224
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0

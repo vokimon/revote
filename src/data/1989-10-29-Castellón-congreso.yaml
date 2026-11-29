@@ -1,0 +1,81 @@
+name: congresoCastellón-1989-10-29
+call: congreso
+circumscription: Castellón
+date: '1989-10-29'
+real: true
+seats: 5
+threshold_percent: 3
+census: 341504
+participation: 257236
+abstention: 84268
+nullvotes: 2366
+blankvotes: 1673
+candidatures:
+- id: PSOE
+  votes: 106223
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 86359
+  name: PARTIDO POPULAR
+  seats: 2
+- id: CDS
+  votes: 22428
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 14004
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPV
+  votes: 6267
+  name: UNITAT DEL POBLE VALENCIA
+  seats: 0
+- id: LV-LV
+  votes: 3753
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: UV
+  votes: 3254
+  name: UNIO VALENCIANA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 3042
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PTE-UC
+  votes: 1999
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: LVE
+  votes: 1877
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 1238
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: CSD
+  votes: 979
+  name: COALICION SOCIALDEMOCRATA
+  seats: 0
+- id: PCPE
+  votes: 525
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AR
+  votes: 476
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: FE-JONS
+  votes: 319
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: ENV-URV
+  votes: 278
+  name: ESQUERRA NACIONALISTA VALENCIANA - URV
+  seats: 0
+- id: PH
+  votes: 176
+  name: PARTIDO HUMANISTA
+  seats: 0

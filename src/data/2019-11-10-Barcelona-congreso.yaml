@@ -1,0 +1,77 @@
+name: congresoBarcelona-2019-11-10
+call: congreso
+circumscription: Barcelona
+date: '2019-11-10'
+real: true
+seats: 32
+threshold_percent: 3
+census: 4201151
+participation: 2942354
+abstention: 1258797
+nullvotes: 14599
+blankvotes: 20457
+candidatures:
+- id: PSOE
+  votes: 638319
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 8
+- id: ERC-SOBIRANISTES
+  votes: 618909
+  name: ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES
+  seats: 7
+- id: ECP-GUANYEM EL CANVI
+  votes: 452482
+  name: EN COMÚ PODEM-GUANYEM EL CANVI
+  seats: 5
+- id: JxCAT-JUNTS
+  votes: 343931
+  name: JUNTS PER CATALUNYA-JUNTS
+  seats: 4
+- id: PP
+  votes: 225645
+  name: PARTIDO POPULAR
+  seats: 2
+- id: VOX
+  votes: 184715
+  name: VOX
+  seats: 2
+- id: CUP-PR
+  votes: 179041
+  name: CANDIDATURA D'UNITAT POPULAR-PER LA RUPTURA
+  seats: 2
+- id: Cs
+  votes: 174124
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: MÁS PAÍS
+  votes: 41826
+  name: MÁS PAÍS
+  seats: 0
+- id: PACMA
+  votes: 34752
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 4698
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: I.Fem
+  votes: 3005
+  name: INICIATIVA FEMINISTA
+  seats: 0
+- id: PCTE
+  votes: 1587
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 1577
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCPE
+  votes: 1509
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: IZQP
+  votes: 1178
+  name: IZQUIERDA EN POSITIVO
+  seats: 0

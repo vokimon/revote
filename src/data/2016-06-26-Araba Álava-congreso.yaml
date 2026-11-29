@@ -1,0 +1,61 @@
+name: congresoAraba - Álava-2016-06-26
+call: congreso
+circumscription: Araba - Álava
+date: '2016-06-26'
+real: true
+seats: 4
+threshold_percent: 3
+census: 254579
+participation: 169331
+abstention: 85248
+nullvotes: 1691
+blankvotes: 1078
+candidatures:
+- id: PODEMOS-IU-EQUO
+  votes: 51827
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: PP
+  votes: 34276
+  name: PARTIDO POPULAR
+  seats: 1
+- id: EAJ-PNV
+  votes: 26703
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: PSOE
+  votes: 26381
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: EH Bildu
+  votes: 15858
+  name: EUSKAL HERRIA BILDU
+  seats: 0
+- id: C's
+  votes: 8372
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1657
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 599
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: VOX
+  votes: 306
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 298
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PCPE
+  votes: 211
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: Ln
+  votes: 74
+  name: LIBERTAD NAVARRA, LIBERTATE NAFARRA
+  seats: 0

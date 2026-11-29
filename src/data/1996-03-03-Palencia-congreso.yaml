@@ -1,0 +1,53 @@
+name: congresoPalencia-1996-03-03
+call: congreso
+circumscription: Palencia
+date: '1996-03-03'
+real: true
+seats: 3
+threshold_percent: 3
+census: 153205
+participation: 124060
+abstention: 29145
+nullvotes: 762
+blankvotes: 1688
+candidatures:
+- id: PP
+  votes: 63245
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 46740
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 9784
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: URCL
+  votes: 515
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: UC
+  votes: 492
+  name: UNION CENTRISTA
+  seats: 0
+- id: TC-PNC
+  votes: 321
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PH
+  votes: 165
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PCPE
+  votes: 143
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FEA
+  votes: 134
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PRT
+  votes: 71
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0

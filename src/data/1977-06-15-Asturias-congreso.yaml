@@ -1,0 +1,61 @@
+name: congresoAsturias-1977-06-15
+call: congreso
+circumscription: Asturias
+date: '1977-06-15'
+real: true
+seats: 10
+threshold_percent: 3
+census: 783206
+participation: 584061
+abstention: 199145
+nullvotes: 7961
+blankvotes: 1012
+candidatures:
+- id: PSOE
+  votes: 182850
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: UCD
+  votes: 177843
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: AP
+  votes: 77932
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: PCE
+  votes: 60297
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 1
+- id: PSP-US
+  votes: 40807
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: URAS
+  votes: 10821
+  name: UNIDAD REGIONALISTA
+  seats: 0
+- id: AN18
+  votes: 8245
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: ASDCI
+  votes: 5947
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: FDC-EDC
+  votes: 3438
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: AET
+  votes: 2781
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: FJONSA
+  votes: 2615
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: FUT
+  votes: 1512
+  name: FRENTE UNIDAD DE LOS TRABAJADORES
+  seats: 0

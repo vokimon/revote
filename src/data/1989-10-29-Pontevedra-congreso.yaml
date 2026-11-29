@@ -1,0 +1,85 @@
+name: congresoPontevedra-1989-10-29
+call: congreso
+circumscription: Pontevedra
+date: '1989-10-29'
+real: true
+seats: 8
+threshold_percent: 3
+census: 681625
+participation: 425707
+abstention: 255918
+nullvotes: 3758
+blankvotes: 3906
+candidatures:
+- id: PP
+  votes: 164378
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 138910
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: CDS
+  votes: 34230
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: BNG
+  votes: 15990
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 15558
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PSG-EG
+  votes: 13424
+  name: PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA
+  seats: 0
+- id: CG
+  votes: 12030
+  name: COALICION GALEGA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 5983
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LVE
+  votes: 4541
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PNG-PG
+  votes: 3885
+  name: PARTIDO NACIONALISTA GALEGO-PARTIDO GALEGUISTA
+  seats: 0
+- id: PST
+  votes: 2662
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 1957
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: FPG
+  votes: 1539
+  name: FRENTE POPULAR GALEGA
+  seats: 0
+- id: PCPE
+  votes: 845
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 696
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE-JONS
+  votes: 592
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PORE
+  votes: 523
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: PAS
+  votes: 300
+  name: PARTIU ASTURIANISTA
+  seats: 0

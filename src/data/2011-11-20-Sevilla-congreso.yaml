@@ -1,0 +1,69 @@
+name: congresoSevilla-2011-11-20
+call: congreso
+circumscription: Sevilla
+date: '2011-11-20'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1506129
+participation: 1072646
+abstention: 433483
+nullvotes: 12464
+blankvotes: 13596
+candidatures:
+- id: PSOE
+  votes: 442267
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: PP
+  votes: 410046
+  name: PARTIDO POPULAR
+  seats: 5
+- id: IU-LV
+  votes: 91519
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 1
+- id: UPyD
+  votes: 58502
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PA
+  votes: 23302
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: EQUO
+  votes: 11313
+  name: EQUO
+  seats: 0
+- id: Eb
+  votes: 2966
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PUM+J
+  votes: 1415
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: ANTICAPITALISTAS
+  votes: 1194
+  name: ANTICAPITALISTAS
+  seats: 0
+- id: FE de las JONS
+  votes: 1160
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: P.C.P.E.
+  votes: 1077
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 900
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: SAIn
+  votes: 593
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: UCE
+  votes: 332
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

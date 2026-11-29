@@ -1,0 +1,45 @@
+name: congresoCiudad Real-1977-06-15
+call: congreso
+circumscription: Ciudad Real
+date: '1977-06-15'
+real: true
+seats: 5
+threshold_percent: 3
+census: 310547
+participation: 251115
+abstention: 59432
+nullvotes: 2973
+blankvotes: 512
+candidatures:
+- id: UCD
+  votes: 102362
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 79715
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP
+  votes: 31310
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PCE
+  votes: 15562
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSP-US
+  votes: 13582
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: AN18
+  votes: 3085
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: FDI
+  votes: 1203
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: ASDCI
+  votes: 811
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0

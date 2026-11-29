@@ -1,0 +1,45 @@
+name: congresoCeuta-2015-12-20
+call: congreso
+circumscription: Ceuta
+date: '2015-12-20'
+real: true
+seats: 1
+threshold_percent: 3
+census: 61660
+participation: 33516
+abstention: 28144
+nullvotes: 493
+blankvotes: 413
+candidatures:
+- id: PP
+  votes: 14813
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 7627
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PODEMOS
+  votes: 4646
+  name: PODEMOS
+  seats: 0
+- id: C's
+  votes: 4392
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 431
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 358
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 197
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CE
+  votes: 146
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

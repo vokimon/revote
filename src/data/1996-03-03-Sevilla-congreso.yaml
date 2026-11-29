@@ -1,0 +1,65 @@
+name: congresoSevilla-1996-03-03
+call: congreso
+circumscription: Sevilla
+date: '1996-03-03'
+real: true
+seats: 13
+threshold_percent: 3
+census: 1313998
+participation: 1047172
+abstention: 266826
+nullvotes: 5348
+blankvotes: 10812
+candidatures:
+- id: PSOE
+  votes: 521484
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 7
+- id: PP
+  votes: 327384
+  name: PARTIDO POPULAR
+  seats: 4
+- id: IU
+  votes: 139733
+  name: IZQUIERDA UNIDA
+  seats: 2
+- id: PA
+  votes: 36797
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PCPE
+  votes: 1162
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PRT
+  votes: 1117
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 616
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: VDPA
+  votes: 529
+  name: VOZ DEL PUEBLO ANDALUZ
+  seats: 0
+- id: PH
+  votes: 515
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: NA
+  votes: 500
+  name: NACION ANDALUZA
+  seats: 0
+- id: UC
+  votes: 478
+  name: UNION CENTRISTA
+  seats: 0
+- id: AUN
+  votes: 351
+  name: ALIANZA POR LA UNIDAD NACIONAL
+  seats: 0
+- id: FEI
+  votes: 346
+  name: FALANGE ESPAÑOLA INDEPENDIENTE
+  seats: 0

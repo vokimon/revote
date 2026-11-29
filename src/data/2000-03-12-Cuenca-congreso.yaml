@@ -1,0 +1,65 @@
+name: congresoCuenca-2000-03-12
+call: congreso
+circumscription: Cuenca
+date: '2000-03-12'
+real: true
+seats: 3
+threshold_percent: 3
+census: 167521
+participation: 131748
+abstention: 35773
+nullvotes: 1127
+blankvotes: 1670
+candidatures:
+- id: PP
+  votes: 69688
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE-PROGR.
+  votes: 53762
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 1
+- id: IU
+  votes: 3823
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV-GV
+  votes: 605
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: UC-CDS
+  votes: 303
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: TC-PNC
+  votes: 292
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: FE
+  votes: 114
+  name: LA FALANGE
+  seats: 0
+- id: EL-PAPI
+  votes: 100
+  name: PARTIDO DE AUTONOMOS, PENSIONISTAS E INDEPENDIENT.
+  seats: 0
+- id: PADE
+  votes: 67
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: PLN
+  votes: 64
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: AR
+  votes: 61
+  name: ACCION REPUBLICANA
+  seats: 0
+- id: PC
+  votes: 39
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: ES2000
+  votes: 33
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0

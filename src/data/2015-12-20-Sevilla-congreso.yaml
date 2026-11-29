@@ -1,0 +1,65 @@
+name: congresoSevilla-2015-12-20
+call: congreso
+circumscription: Sevilla
+date: '2015-12-20'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1531161
+participation: 1105238
+abstention: 425923
+nullvotes: 11217
+blankvotes: 9968
+candidatures:
+- id: PSOE
+  votes: 371142
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: PP
+  votes: 275463
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PODEMOS
+  votes: 208408
+  name: PODEMOS
+  seats: 2
+- id: C's
+  votes: 142574
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: IU-UPeC
+  votes: 62309
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 9976
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 6421
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 2717
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 1413
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCOE
+  votes: 1096
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: FE de las J
+  votes: 989
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PCPE
+  votes: 893
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: P-LIB
+  votes: 652
+  name: PARTIDO LIBERTARIO
+  seats: 0

@@ -1,0 +1,65 @@
+name: congresoLeón-1996-03-03
+call: congreso
+circumscription: León
+date: '1996-03-03'
+real: true
+seats: 5
+threshold_percent: 3
+census: 436206
+participation: 335733
+abstention: 100473
+nullvotes: 1638
+blankvotes: 3586
+candidatures:
+- id: PP
+  votes: 162850
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 126532
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 25622
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPL
+  votes: 12049
+  name: UNION DEL PUEBLO LEONES
+  seats: 0
+- id: LVE
+  votes: 1109
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: PB
+  votes: 1000
+  name: PARTIDO DE EL BIERZO
+  seats: 0
+- id: PREPAL
+  votes: 395
+  name: SALAMANCA, ZAMORA, LEON
+  seats: 0
+- id: UC
+  votes: 313
+  name: UNION CENTRISTA
+  seats: 0
+- id: FEA
+  votes: 208
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PH
+  votes: 134
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PRT
+  votes: 121
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: URCL
+  votes: 115
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: TC-PNC
+  votes: 61
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0

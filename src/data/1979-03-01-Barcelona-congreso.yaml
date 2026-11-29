@@ -1,7 +1,7 @@
-name: congresoBarcelona-1979-03
+name: congresoBarcelona-1979-03-01
 call: congreso
 circumscription: Barcelona
-date: 1979-03
+date: '1979-03-01'
 real: true
 seats: 33
 threshold_percent: 3
@@ -11,17 +11,17 @@ abstention: 1129224
 nullvotes: 42753
 blankvotes: 9714
 candidatures:
-- id: PSC-PSOE
+- id: PSOE
   votes: 694847
-  name: PARTIT DELS SOCIALISTES DE CATALUNYA
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
   seats: 12
-- id: PSUC-PCE
+- id: PCE
   votes: 436908
-  name: PARTIT SOCIALIST UNIFICAT DE CATALUNYA
+  name: PARTIDO COMUNISTA DE ESPAÑA
   seats: 7
-- id: CC-UCD
+- id: UCD
   votes: 387543
-  name: CENTRISTES DE CATALUNYA
+  name: UNION DE CENTRO DEMOCRATICO
   seats: 6
 - id: CIU
   votes: 362427
@@ -39,9 +39,9 @@ candidatures:
   votes: 41430
   name: BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL
   seats: 0
-- id: PTC-PTE
+- id: PTE
   votes: 36001
-  name: PARTIT DEL TREBALL DE CATALUNYA
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
   seats: 0
 - id: PSOE-H
   votes: 29868
@@ -55,6 +55,10 @@ candidatures:
   votes: 15019
   name: IZQUIERDA REPUBLICANA
   seats: 0
+- id: OCEBR-UCE
+  votes: 14635
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
 - id: ORT
   votes: 11122
   name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
@@ -66,14 +70,6 @@ candidatures:
 - id: PCT
   votes: 10022
   name: PARTIDO COMUNISTA DE LOS TRABAJADORES
-  seats: 0
-- id: OCE-BR
-  votes: 8120
-  name: ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA
-  seats: 0
-- id: UCE
-  votes: 6515
-  name: UNIFICACION COMUNISTA DE ESPAÑA
   seats: 0
 - id: PSIN
   votes: 5932
@@ -95,9 +91,9 @@ candidatures:
   votes: 3908
   name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
   seats: 0
-- id: PLC
+- id: PLIB
   votes: 3267
-  name: PARTIDO LIBERAL DE CATALUÑA
+  name: PARTIDO LIBERAL
   seats: 0
 - id: PCARL
   votes: 2554
@@ -118,12 +114,4 @@ candidatures:
 - id: PPROV
   votes: 1622
   name: PARTIDO PROVERISTA
-  seats: 0
-- id: FE-UF
-  votes: 0
-  name: FALANGE ESPAÑOLA - UNIDAD FALANGISTA
-  seats: 0
-- id: LC
-  votes: 0
-  name: LIGA COMUNISTA
   seats: 0

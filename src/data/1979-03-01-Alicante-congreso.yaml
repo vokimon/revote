@@ -1,0 +1,77 @@
+name: congresoAlicante-1979-03-01
+call: congreso
+circumscription: Alicante
+date: '1979-03-01'
+real: true
+seats: 9
+threshold_percent: 3
+census: 762982
+participation: 560714
+abstention: 202268
+nullvotes: 6782
+blankvotes: 1110
+candidatures:
+- id: PSOE
+  votes: 218137
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: UCD
+  votes: 207570
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: PCE
+  votes: 62018
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 1
+- id: CD
+  votes: 28917
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: UN
+  votes: 10759
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PSOE-H
+  votes: 5196
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: PCT
+  votes: 3538
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: ORT
+  votes: 3123
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: BEAN
+  votes: 2568
+  name: BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL
+  seats: 0
+- id: MC-OIC
+  votes: 2534
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: IR
+  votes: 2439
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PTE
+  votes: 1628
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: FJONSA
+  votes: 1531
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: LCR
+  votes: 1017
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: PCARL
+  votes: 925
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 922
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0

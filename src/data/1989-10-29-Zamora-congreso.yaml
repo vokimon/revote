@@ -1,0 +1,61 @@
+name: congresoZamora-1989-10-29
+call: congreso
+circumscription: Zamora
+date: '1989-10-29'
+real: true
+seats: 3
+threshold_percent: 3
+census: 179676
+participation: 129582
+abstention: 50094
+nullvotes: 1171
+blankvotes: 1131
+candidatures:
+- id: PP
+  votes: 54821
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 48712
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CDS
+  votes: 14791
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 5111
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 1003
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LV-LV
+  votes: 633
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: PREPAL
+  votes: 553
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: LVE
+  votes: 526
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 462
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 288
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: AR
+  votes: 209
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PCPE
+  votes: 171
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

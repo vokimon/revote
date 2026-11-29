@@ -1,0 +1,57 @@
+name: congresoGipuzkoa-2015-12-20
+call: congreso
+circumscription: Gipuzkoa
+date: '2015-12-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 580725
+participation: 391433
+abstention: 189292
+nullvotes: 2030
+blankvotes: 2537
+candidatures:
+- id: PODEMOS
+  votes: 98533
+  name: PODEMOS
+  seats: 2
+- id: EAJ-PNV
+  votes: 91359
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 2
+- id: EH Bildu
+  votes: 81257
+  name: EUSKAL HERRIA BILDU
+  seats: 1
+- id: PSOE
+  votes: 51764
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 33884
+  name: PARTIDO POPULAR
+  seats: 0
+- id: C's
+  votes: 14608
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 10722
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 2276
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 1313
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CE
+  votes: 782
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: Ln
+  votes: 368
+  name: LIBERTAD NAVARRA, LIBERTATE NAFARRA
+  seats: 0

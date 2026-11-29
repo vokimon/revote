@@ -1,0 +1,97 @@
+name: congresoTarragona-1989-10-29
+call: congreso
+circumscription: Tarragona
+date: '1989-10-29'
+real: true
+seats: 5
+threshold_percent: 3
+census: 410514
+participation: 274973
+abstention: 135541
+nullvotes: 1570
+blankvotes: 1684
+candidatures:
+- id: PSOE
+  votes: 93456
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CIU
+  votes: 93110
+  name: CONVERGENCIA I UNIO
+  seats: 2
+- id: PP
+  votes: 35813
+  name: PARTIDO POPULAR
+  seats: 1
+- id: IU
+  votes: 14478
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 10829
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: ERC
+  votes: 8593
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 3404
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: AV-MEC
+  votes: 2056
+  name: ALTERNATIVA VERDA-MOVIMENT ECOLOG. DE CATALUNYA
+  seats: 0
+- id: PCPE
+  votes: 2040
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: LVE
+  votes: 1550
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: LV-LV
+  votes: 1355
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: VERDE
+  votes: 1221
+  name: VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO
+  seats: 0
+- id: PTE-UC
+  votes: 1135
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PST
+  votes: 977
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: CSD
+  votes: 603
+  name: COALICION SOCIALDEMOCRATA
+  seats: 0
+- id: PORE
+  votes: 318
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 222
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PED
+  votes: 155
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0
+- id: AR
+  votes: 145
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PH
+  votes: 132
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: ENV-URV
+  votes: 127
+  name: ESQUERRA NACIONALISTA VALENCIANA - URV
+  seats: 0

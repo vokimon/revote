@@ -1,0 +1,65 @@
+name: congresoLleida-2019-04-28
+call: congreso
+circumscription: Lleida
+date: '2019-04-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 314558
+participation: 227046
+abstention: 87512
+nullvotes: 1391
+blankvotes: 1479
+candidatures:
+- id: ERC-SOBIRANISTES
+  votes: 75760
+  name: ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES
+  seats: 2
+- id: JxCAT-JUNTS
+  votes: 46781
+  name: JUNTS PER CATALUNYA-JUNTS
+  seats: 1
+- id: PSOE
+  votes: 37637
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: Cs
+  votes: 19150
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: ECP-GUANYEM EL CANVI
+  votes: 18723
+  name: EN COMÚ PODEM - GUANYEM EL CANVI
+  seats: 0
+- id: PP
+  votes: 11153
+  name: PARTIDO POPULAR
+  seats: 0
+- id: FRONT REPUBLICÀ
+  votes: 6194
+  name: 'POBLE LLIURE - SOM ALTERNATIVA - PIRATES DE CATALUNYA: FRONT REPUBLICÀ'
+  seats: 0
+- id: VOX
+  votes: 6005
+  name: VOX
+  seats: 0
+- id: PACMA
+  votes: 2089
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PCPC
+  votes: 205
+  name: PARTIT COMUNISTA DEL POBLE DE CATALUNYA
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 204
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: IZQP
+  votes: 138
+  name: IZQUIERDA EN POSITIVO
+  seats: 0
+- id: PUM+J
+  votes: 137
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

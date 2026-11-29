@@ -1,0 +1,53 @@
+name: congresoOurense-1977-06-15
+call: congreso
+circumscription: Ourense
+date: '1977-06-15'
+real: true
+seats: 5
+threshold_percent: 3
+census: 315033
+participation: 163961
+abstention: 151072
+nullvotes: 2880
+blankvotes: 590
+candidatures:
+- id: UCD
+  votes: 99440
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: AP
+  votes: 21502
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: PSOE
+  votes: 21079
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: FDC-EDC
+  votes: 3384
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: RSE
+  votes: 2884
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0
+- id: PCE
+  votes: 2627
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSG
+  votes: 2458
+  name: PARTIDO SOCIALISTA GALEGO
+  seats: 0
+- id: BNPG
+  votes: 2412
+  name: BLOQUE NACIONAL POPULAR GALLEGO
+  seats: 0
+- id: PSP-US
+  votes: 2358
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: FDI
+  votes: 2347
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0

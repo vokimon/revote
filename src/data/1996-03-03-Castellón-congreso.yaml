@@ -1,0 +1,65 @@
+name: congresoCastellón-1996-03-03
+call: congreso
+circumscription: Castellón
+date: '1996-03-03'
+real: true
+seats: 5
+threshold_percent: 3
+census: 373239
+participation: 304430
+abstention: 68809
+nullvotes: 1885
+blankvotes: 2559
+candidatures:
+- id: PP
+  votes: 140578
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 120997
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 23003
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UV
+  votes: 5933
+  name: UNIO VALENCIANA
+  seats: 0
+- id: UPV-BN
+  votes: 4341
+  name: UNITAT DEL POBLE VALENCIA-BLOC NACIONALISTA
+  seats: 0
+- id: LVE
+  votes: 2446
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: ERC
+  votes: 840
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: PCPE
+  votes: 666
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UC
+  votes: 544
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRT
+  votes: 174
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 163
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: ENV
+  votes: 157
+  name: ESQUERRA NACIONALISTA VALENCIANA
+  seats: 0
+- id: PH
+  votes: 144
+  name: PARTIDO HUMANISTA
+  seats: 0

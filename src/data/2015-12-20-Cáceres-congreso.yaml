@@ -1,0 +1,53 @@
+name: congresoCáceres-2015-12-20
+call: congreso
+circumscription: Cáceres
+date: '2015-12-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 351037
+participation: 252419
+abstention: 98618
+nullvotes: 3427
+blankvotes: 1559
+candidatures:
+- id: PP
+  votes: 87924
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 84758
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS
+  votes: 34730
+  name: PODEMOS
+  seats: 0
+- id: C's
+  votes: 28406
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 7252
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 1363
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 1074
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EU-eX
+  votes: 1070
+  name: EXTREMADURA UNIDA-EXTREMEÑOS
+  seats: 0
+- id: VOX
+  votes: 518
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 338
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

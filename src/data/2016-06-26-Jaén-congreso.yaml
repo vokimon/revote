@@ -1,0 +1,53 @@
+name: congresoJaén-2016-06-26
+call: congreso
+circumscription: Jaén
+date: '2016-06-26'
+real: true
+seats: 5
+threshold_percent: 3
+census: 532211
+participation: 375082
+abstention: 157129
+nullvotes: 4320
+blankvotes: 2545
+candidatures:
+- id: PSOE
+  votes: 138612
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 131234
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 53239
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 38884
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 3238
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: CILUS
+  votes: 830
+  name: CIUDADANOS LIBRES UNIDOS
+  seats: 0
+- id: VOX
+  votes: 638
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 589
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PCPE
+  votes: 498
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 455
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

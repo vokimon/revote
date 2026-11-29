@@ -1,0 +1,109 @@
+name: congresoLeón-2008-03-09
+call: congreso
+circumscription: León
+date: '2008-03-09'
+real: true
+seats: 5
+threshold_percent: 3
+census: 447306
+participation: 334013
+abstention: 113293
+nullvotes: 1935
+blankvotes: 3638
+candidatures:
+- id: P.S.O.E.
+  votes: 166350
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: P.P.
+  votes: 143897
+  name: PARTIDO POPULAR
+  seats: 2
+- id: I.U.
+  votes: 7111
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPL
+  votes: 4509
+  name: UNION DEL PUEBLO LEONES
+  seats: 0
+- id: UPyD
+  votes: 2532
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LVE
+  votes: 534
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: LV-GV
+  votes: 460
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: PACMA
+  votes: 436
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C's
+  votes: 401
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PB-UB
+  votes: 385
+  name: GENTES DE EL BIERZO
+  seats: 0
+- id: FE de las JONS
+  votes: 305
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: P.S.D.
+  votes: 247
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: PREPAL
+  votes: 215
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: PUM+J
+  votes: 197
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: CENB
+  votes: 188
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: D.N.
+  votes: 160
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 153
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FRENTE
+  votes: 73
+  name: FRENTE ESPAÑOL
+  seats: 0
+- id: PH
+  votes: 61
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AES
+  votes: 57
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: E-2000
+  votes: 47
+  name: ESPAÑA 2000
+  seats: 0
+- id: Centristas PCTR
+  votes: 43
+  name: PARTIDO CENTRISTAS
+  seats: 0
+- id: PUEDE
+  votes: 40
+  name: PARTIDO UNIONISTA ESTADO DE ESPAÑA
+  seats: 0
+- id: A.u.N.
+  votes: 39
+  name: ALIANZA NACIONAL
+  seats: 0

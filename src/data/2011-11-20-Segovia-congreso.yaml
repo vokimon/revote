@@ -1,0 +1,49 @@
+name: congresoSegovia-2011-11-20
+call: congreso
+circumscription: Segovia
+date: '2011-11-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 123481
+participation: 94269
+abstention: 29212
+nullvotes: 1780
+blankvotes: 1477
+candidatures:
+- id: PP
+  votes: 52173
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 24780
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: UPyD
+  votes: 6889
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: IU-LV
+  votes: 5237
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: EQUO
+  votes: 981
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 353
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: FE de las JONS
+  votes: 247
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PUM+J
+  votes: 237
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: UCE
+  votes: 115
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

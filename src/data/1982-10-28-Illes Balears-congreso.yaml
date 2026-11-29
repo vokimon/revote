@@ -1,0 +1,61 @@
+name: congresoIlles Balears-1982-10-28
+call: congreso
+circumscription: Illes Balears
+date: '1982-10-28'
+real: true
+seats: 6
+threshold_percent: 3
+census: 466909
+participation: 372330
+abstention: 94579
+nullvotes: 15791
+blankvotes: 2148
+candidatures:
+- id: PSOE
+  votes: 144232
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP
+  votes: 134444
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 3
+- id: UCD
+  votes: 37148
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 18722
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PSM
+  votes: 8633
+  name: COALICION ELECTORAL PSM-NACIONALISTES DE LES ILLES
+  seats: 0
+- id: PCE
+  votes: 5962
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 1716
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCOE
+  votes: 1178
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: FN
+  votes: 879
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: UCE
+  votes: 518
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: SE
+  votes: 509
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: PCE (M-L)
+  votes: 450
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0

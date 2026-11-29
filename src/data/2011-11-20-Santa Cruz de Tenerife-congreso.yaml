@@ -1,0 +1,57 @@
+name: congresoSanta Cruz de Tenerife-2011-11-20
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '2011-11-20'
+real: true
+seats: 7
+threshold_percent: 3
+census: 792773
+participation: 465405
+abstention: 327368
+nullvotes: 7583
+blankvotes: 5054
+candidatures:
+- id: PP
+  votes: 205221
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 107600
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CC-NC-PNC
+  votes: 90552
+  name: COALICIÓN CANARIA-NUEVA CANARIAS
+  seats: 1
+- id: IU-LV
+  votes: 20152
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 11316
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 10173
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 2894
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: ANC
+  votes: 2193
+  name: ALTERNATIVA NACIONALISTA CANARIA
+  seats: 0
+- id: PUM+J
+  votes: 1384
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 845
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UCE
+  votes: 438
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

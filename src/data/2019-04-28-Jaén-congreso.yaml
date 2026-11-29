@@ -1,0 +1,61 @@
+name: congresoJaén-2019-04-28
+call: congreso
+circumscription: Jaén
+date: '2019-04-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 526911
+participation: 392085
+abstention: 134826
+nullvotes: 5169
+blankvotes: 2524
+candidatures:
+- id: PSOE
+  votes: 152932
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 75885
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 61413
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 46934
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 40880
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 3369
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: CILU-LINARES
+  votes: 1081
+  name: CIUDADANOS INDEPENDIENTES DE LINARES UNIDOS
+  seats: 0
+- id: AxSI
+  votes: 545
+  name: ANDALUCÍA POR SÍ
+  seats: 0
+- id: PCPA
+  votes: 437
+  name: PARTIDO COMUNISTA DEL PUEBLO ANDALUZ
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 401
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 325
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RISA
+  votes: 190
+  name: PARTIDO REPUBLICANO INDEPENDIENTE SOLIDARIO ANDALUZ
+  seats: 0

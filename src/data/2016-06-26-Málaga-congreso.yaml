@@ -1,0 +1,57 @@
+name: congresoMálaga-2016-06-26
+call: congreso
+circumscription: Málaga
+date: '2016-06-26'
+real: true
+seats: 11
+threshold_percent: 3
+census: 1163657
+participation: 752086
+abstention: 411571
+nullvotes: 7228
+blankvotes: 6178
+candidatures:
+- id: PP
+  votes: 256033
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 201444
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PODEMOS-IU-EQUO
+  votes: 140829
+  name: UNIDOS PODEMOS
+  seats: 2
+- id: C's
+  votes: 121294
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: PACMA
+  votes: 11523
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 1832
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 1770
+  name: VOX
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1461
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: AND
+  votes: 1121
+  name: PARTIDO SOMOS ANDALUCES POR ANDALUCÍA Y LOS PUEBLOS
+  seats: 0
+- id: PCPE
+  votes: 983
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: IZAR
+  votes: 390
+  name: IZQUIERDA ANTICAPITALISTA REVOLUCIONARIA
+  seats: 0

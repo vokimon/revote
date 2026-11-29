@@ -1,0 +1,57 @@
+name: congresoGranada-2015-12-20
+call: congreso
+circumscription: Granada
+date: '2015-12-20'
+real: true
+seats: 7
+threshold_percent: 3
+census: 748189
+participation: 514478
+abstention: 233711
+nullvotes: 4235
+blankvotes: 3442
+candidatures:
+- id: PP
+  votes: 158693
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 158027
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS
+  votes: 83650
+  name: PODEMOS
+  seats: 1
+- id: C's
+  votes: 70845
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: IU-UPeC
+  votes: 26022
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 3843
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 2697
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 1245
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 696
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CE
+  votes: 638
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 445
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

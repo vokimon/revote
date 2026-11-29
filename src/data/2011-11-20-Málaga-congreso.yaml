@@ -1,0 +1,65 @@
+name: congresoMálaga-2011-11-20
+call: congreso
+circumscription: Málaga
+date: '2011-11-20'
+real: true
+seats: 10
+threshold_percent: 3
+census: 1116276
+participation: 726865
+abstention: 389411
+nullvotes: 6834
+blankvotes: 8350
+candidatures:
+- id: PP
+  votes: 357578
+  name: PARTIDO POPULAR
+  seats: 6
+- id: PSOE
+  votes: 227463
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: IU-LV
+  votes: 64969
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 1
+- id: UPyD
+  votes: 40407
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PA
+  votes: 7442
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: EQUO
+  votes: 5369
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 2903
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: Eb
+  votes: 1996
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: P.C.P.E.
+  votes: 1108
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: ACIMA
+  votes: 966
+  name: ACCION CIUDADANA POR MALAGA
+  seats: 0
+- id: PH
+  votes: 756
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: UCE
+  votes: 383
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 341
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0

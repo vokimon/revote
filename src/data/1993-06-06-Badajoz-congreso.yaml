@@ -1,0 +1,61 @@
+name: congresoBadajoz-1993-06-06
+call: congreso
+circumscription: Badajoz
+date: '1993-06-06'
+real: true
+seats: 6
+threshold_percent: 3
+census: 502304
+participation: 408373
+abstention: 93931
+nullvotes: 1939
+blankvotes: 2206
+candidatures:
+- id: PSOE
+  votes: 211124
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 142563
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 36552
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 7657
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: E U
+  votes: 2130
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 1997
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 774
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PREX
+  votes: 483
+  name: PARTIDO REGIONALISTA EXTREMEÑO
+  seats: 0
+- id: ARM-ADE
+  votes: 394
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: NPS
+  votes: 264
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PLN
+  votes: 171
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 119
+  name: PARTIDO HUMANISTA
+  seats: 0

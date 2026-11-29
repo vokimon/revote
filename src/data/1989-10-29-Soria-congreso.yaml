@@ -1,0 +1,61 @@
+name: congresoSoria-1989-10-29
+call: congreso
+circumscription: Soria
+date: '1989-10-29'
+real: true
+seats: 3
+threshold_percent: 3
+census: 79520
+participation: 56658
+abstention: 22862
+nullvotes: 814
+blankvotes: 677
+candidatures:
+- id: PP
+  votes: 26756
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 18421
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CDS
+  votes: 5260
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 2872
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PST
+  votes: 539
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 466
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PANCAL
+  votes: 252
+  name: PARTIDO NACIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: PTE-UC
+  votes: 164
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PH
+  votes: 137
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PCPE
+  votes: 117
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 106
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: AR
+  votes: 77
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0

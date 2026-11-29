@@ -1,0 +1,61 @@
+name: congresoLeón-2016-06-26
+call: congreso
+circumscription: León
+date: '2016-06-26'
+real: true
+seats: 4
+threshold_percent: 3
+census: 440263
+participation: 284076
+abstention: 156187
+nullvotes: 3218
+blankvotes: 2397
+candidatures:
+- id: PP
+  votes: 112723
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 73681
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 49484
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 35870
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 2184
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPL
+  votes: 2094
+  name: UNIÓN DEL PUEBLO LEONÉS
+  seats: 0
+- id: VOX
+  votes: 620
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 618
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 430
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 381
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PREPAL
+  votes: 277
+  name: PARTIDO REGIONALISTA DEL PAÍS LEONÉS
+  seats: 0
+- id: ALCD
+  votes: 99
+  name: ALIANZA DE CENTRO DEMOCRÁTICO
+  seats: 0

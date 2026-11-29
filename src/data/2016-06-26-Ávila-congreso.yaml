@@ -1,0 +1,45 @@
+name: congresoÁvila-2016-06-26
+call: congreso
+circumscription: Ávila
+date: '2016-06-26'
+real: true
+seats: 3
+threshold_percent: 3
+census: 139218
+participation: 100106
+abstention: 39112
+nullvotes: 1189
+blankvotes: 717
+candidatures:
+- id: PP
+  votes: 50931
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 19277
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C's
+  votes: 14096
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 12527
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 610
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 357
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: FE de las JONS
+  votes: 261
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 141
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

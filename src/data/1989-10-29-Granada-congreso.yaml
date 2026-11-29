@@ -1,0 +1,73 @@
+name: congresoGranada-1989-10-29
+call: congreso
+circumscription: Granada
+date: '1989-10-29'
+real: true
+seats: 7
+threshold_percent: 3
+census: 594812
+participation: 411161
+abstention: 183651
+nullvotes: 2362
+blankvotes: 2253
+candidatures:
+- id: PSOE
+  votes: 204596
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 100619
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 47067
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: CDS
+  votes: 24619
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PA
+  votes: 10824
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 5613
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PTE-UC
+  votes: 4310
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: LV-LV
+  votes: 3833
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: LVE
+  votes: 2179
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 1042
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCPE
+  votes: 800
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 460
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 219
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AR
+  votes: 191
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PED
+  votes: 174
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0

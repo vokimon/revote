@@ -1,0 +1,73 @@
+name: congresoPontevedra-1982-10-28
+call: congreso
+circumscription: Pontevedra
+date: '1982-10-28'
+real: true
+seats: 8
+threshold_percent: 3
+census: 619714
+participation: 421897
+abstention: 197817
+nullvotes: 7429
+blankvotes: 1997
+candidatures:
+- id: AP-PDP
+  votes: 155556
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 4
+- id: PSOE
+  votes: 126228
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: UCD
+  votes: 76575
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: EG
+  votes: 12262
+  name: ESQUERDA GALEGA
+  seats: 0
+- id: CDS
+  votes: 12099
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: B-PSG
+  votes: 12002
+  name: BLOQUE PSG
+  seats: 0
+- id: PCE
+  votes: 8070
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 4487
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 930
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: SE
+  votes: 867
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: UCE
+  votes: 827
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 741
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: CUC
+  votes: 704
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: PCE (M-L)
+  votes: 698
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: LCR-MC
+  votes: 425
+  name: COALICION ELECTORAL IZQUIERDA COMUNISTA
+  seats: 0

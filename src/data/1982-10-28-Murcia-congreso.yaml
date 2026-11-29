@@ -1,0 +1,61 @@
+name: congresoMurcia-1982-10-28
+call: congreso
+circumscription: Murcia
+date: '1982-10-28'
+real: true
+seats: 8
+threshold_percent: 3
+census: 656052
+participation: 541158
+abstention: 114894
+nullvotes: 8197
+blankvotes: 1854
+candidatures:
+- id: PSOE
+  votes: 270552
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: AP-PDP
+  votes: 189642
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 3
+- id: UCD
+  votes: 34354
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PCE
+  votes: 20065
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CDS
+  votes: 10211
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: FN
+  votes: 2501
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PCOE
+  votes: 1007
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: UCE
+  votes: 708
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-I
+  votes: 555
+  name: FALANGE ESPAÑOLA INDEPENDIENTE
+  seats: 0
+- id: CUC
+  votes: 527
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: MFE
+  votes: 522
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 463
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0

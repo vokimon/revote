@@ -1,0 +1,49 @@
+name: congresoIlles Balears-2016-06-26
+call: congreso
+circumscription: Illes Balears
+date: '2016-06-26'
+real: true
+seats: 8
+threshold_percent: 3
+census: 772939
+participation: 469437
+abstention: 303502
+nullvotes: 4650
+blankvotes: 4226
+candidatures:
+- id: PP
+  votes: 163045
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PODEMOS-IU-EQUO
+  votes: 118082
+  name: UNIDOS PODEMOS
+  seats: 2
+- id: PSOE
+  votes: 93363
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: C's
+  votes: 67700
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: SI
+  votes: 7418
+  name: SOBIRANIA PER A LES ILLES
+  seats: 0
+- id: PACMA
+  votes: 7266
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1644
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: UPyD
+  votes: 1197
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PFyV
+  votes: 846
+  name: FAMILIA Y VIDA
+  seats: 0

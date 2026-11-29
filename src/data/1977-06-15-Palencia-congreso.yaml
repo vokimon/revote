@@ -1,0 +1,45 @@
+name: congresoPalencia-1977-06-15
+call: congreso
+circumscription: Palencia
+date: '1977-06-15'
+real: true
+seats: 3
+threshold_percent: 3
+census: 125385
+participation: 103778
+abstention: 21607
+nullvotes: 1708
+blankvotes: 310
+candidatures:
+- id: UCD
+  votes: 51568
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 25878
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AP
+  votes: 14638
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PCE
+  votes: 3744
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSP-US
+  votes: 3084
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: AEICYU
+  votes: 1623
+  name: AGRUPACION ELECTORAL INDEP. DEL CAMPO Y LA CIUDAD
+  seats: 0
+- id: FDI
+  votes: 829
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: ADC
+  votes: 396
+  name: AGRUPACION DE ELECTORES CARLISTAS
+  seats: 0

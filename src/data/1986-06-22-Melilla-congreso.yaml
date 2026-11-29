@@ -1,0 +1,37 @@
+name: congresoMelilla-1986-06-22
+call: congreso
+circumscription: Melilla
+date: '1986-06-22'
+real: true
+seats: 1
+threshold_percent: 3
+census: 33330
+participation: 19993
+abstention: 13337
+nullvotes: 224
+blankvotes: 289
+candidatures:
+- id: AP-PDP-PL
+  votes: 9082
+  name: COALICION POPULAR
+  seats: 1
+- id: PSOE
+  votes: 7048
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: CDS
+  votes: 2218
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 549
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 465
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: UCE
+  votes: 118
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0

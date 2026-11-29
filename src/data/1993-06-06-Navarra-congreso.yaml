@@ -1,0 +1,65 @@
+name: congresoNavarra-1993-06-06
+call: congreso
+circumscription: Navarra
+date: '1993-06-06'
+real: true
+seats: 5
+threshold_percent: 3
+census: 425387
+participation: 312999
+abstention: 112388
+nullvotes: 2374
+blankvotes: 4495
+candidatures:
+- id: PP
+  votes: 112228
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 108305
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: HB
+  votes: 32221
+  name: HERRI BATASUNA
+  seats: 0
+- id: IU
+  votes: 27043
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EA-EUE
+  votes: 11437
+  name: COALICION EUSKO ALKARTASUNA-EUSKAL EZKERRA
+  seats: 0
+- id: CDS
+  votes: 5241
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 4263
+  name: LOS VERDES
+  seats: 0
+- id: EAJ-PNV
+  votes: 3540
+  name: EUSKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 0
+- id: ARM-ADE
+  votes: 903
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PLN
+  votes: 332
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 244
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: POR
+  votes: 201
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: NPS
+  votes: 172
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

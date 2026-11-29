@@ -1,0 +1,61 @@
+name: congresoAlmería-1982-10-28
+call: congreso
+circumscription: Almería
+date: '1982-10-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 276276
+participation: 212232
+abstention: 64044
+nullvotes: 4670
+blankvotes: 1393
+candidatures:
+- id: PSOE
+  votes: 119903
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AP-PDP
+  votes: 48280
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: UCD
+  votes: 23294
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PCE
+  votes: 5504
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CDS
+  votes: 3666
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PSA-PA
+  votes: 2558
+  name: PARTIDO SOCIALISTA DE ANDALUCIA - PARTIDO ANDALUZ
+  seats: 0
+- id: FN
+  votes: 1251
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: CUC
+  votes: 476
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: SE
+  votes: 351
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: PCE (M-L)
+  votes: 328
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: UCE
+  votes: 323
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: MFE
+  votes: 235
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0

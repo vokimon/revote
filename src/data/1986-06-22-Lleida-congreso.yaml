@@ -1,0 +1,77 @@
+name: congresoLleida-1986-06-22
+call: congreso
+circumscription: Lleida
+date: '1986-06-22'
+real: true
+seats: 4
+threshold_percent: 3
+census: 284231
+participation: 192275
+abstention: 91956
+nullvotes: 1446
+blankvotes: 873
+candidatures:
+- id: CIU
+  votes: 77645
+  name: CONVERGENCIA I UNIO
+  seats: 2
+- id: PSOE
+  votes: 58221
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AP-PDP-PL
+  votes: 30759
+  name: COALICION POPULAR
+  seats: 1
+- id: CDS
+  votes: 6189
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: ERC
+  votes: 5880
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: IU
+  votes: 4811
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: AV
+  votes: 2222
+  name: LISTA ALTERNATIVA VERDE
+  seats: 0
+- id: PCC
+  votes: 1430
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0
+- id: PST
+  votes: 704
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: MUC
+  votes: 642
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PSDC
+  votes: 395
+  name: PARTIT SOCIALDEMOCRATA DE CATALUNYA
+  seats: 0
+- id: POSI
+  votes: 241
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UCE
+  votes: 238
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 211
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UPR
+  votes: 189
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: PORE
+  votes: 179
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0

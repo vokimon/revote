@@ -1,0 +1,53 @@
+name: congresoLa Rioja-2019-04-28
+call: congreso
+circumscription: La Rioja
+date: '2019-04-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 249839
+participation: 183344
+abstention: 66495
+nullvotes: 2512
+blankvotes: 1460
+candidatures:
+- id: PSOE
+  votes: 57307
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 47947
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 32181
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 21331
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: VOX
+  votes: 16255
+  name: VOX
+  seats: 0
+- id: PR+
+  votes: 2098
+  name: PARTIDO RIOJANO
+  seats: 0
+- id: PACMA
+  votes: 1394
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 385
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 275
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 199
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

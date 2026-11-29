@@ -1,0 +1,65 @@
+name: congresoMálaga-2019-11-10
+call: congreso
+circumscription: Málaga
+date: '2019-11-10'
+real: true
+seats: 11
+threshold_percent: 3
+census: 1197688
+participation: 766819
+abstention: 430869
+nullvotes: 10098
+blankvotes: 8358
+candidatures:
+- id: PSOE
+  votes: 226831
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 163177
+  name: PARTIDO POPULAR
+  seats: 3
+- id: VOX
+  votes: 162280
+  name: VOX
+  seats: 2
+- id: PODEMOS-IU
+  votes: 97801
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: Cs
+  votes: 66995
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: MÁS PAÍS-EQUO
+  votes: 14112
+  name: MÁS PAÍS-EQUO
+  seats: 0
+- id: PACMA
+  votes: 11089
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: AxSÍ
+  votes: 1686
+  name: ANDALUCÍA POR SÍ
+  seats: 0
+- id: PCOE
+  votes: 1265
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 1261
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 904
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCPE
+  votes: 581
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCTE
+  votes: 381
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

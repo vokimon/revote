@@ -1,0 +1,57 @@
+name: congresoBalears, Illes-2015-12-20
+call: congreso
+circumscription: Balears, Illes
+date: '2015-12-20'
+real: true
+seats: 8
+threshold_percent: 3
+census: 771381
+participation: 488666
+abstention: 282715
+nullvotes: 4696
+blankvotes: 3997
+candidatures:
+- id: PP
+  votes: 140640
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PODEMOS
+  votes: 111628
+  name: PODEMOS
+  seats: 2
+- id: PSOE
+  votes: 88635
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: C's
+  votes: 71551
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: MÉS
+  votes: 33877
+  name: MÉS
+  seats: 0
+- id: EL PI
+  votes: 12910
+  name: EL PI - PROPOSTA PER LES ILLES
+  seats: 0
+- id: IU-UPeC
+  votes: 11451
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 5114
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 2276
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CE
+  votes: 1177
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PFyV
+  votes: 714
+  name: FAMILIA Y VIDA
+  seats: 0

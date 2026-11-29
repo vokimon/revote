@@ -1,0 +1,85 @@
+name: congresoLa Rioja-2008-03-09
+call: congreso
+circumscription: La Rioja
+date: '2008-03-09'
+real: true
+seats: 4
+threshold_percent: 3
+census: 238808
+participation: 189361
+abstention: 49447
+nullvotes: 1328
+blankvotes: 2068
+candidatures:
+- id: P.P.
+  votes: 93104
+  name: PARTIDO POPULAR
+  seats: 2
+- id: P.S.O.E.
+  votes: 82032
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: I.U.
+  votes: 3647
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PARTIDO RIOJANO
+  votes: 2837
+  name: PARTIDO RIOJANO
+  seats: 0
+- id: UPyD
+  votes: 2405
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 853
+  name: LOS VERDES
+  seats: 0
+- id: PUM+J
+  votes: 221
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.S.D.
+  votes: 214
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: P.C.P.E.
+  votes: 150
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: C's
+  votes: 102
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: D.N.
+  votes: 72
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PFyV
+  votes: 72
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: AES
+  votes: 61
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: FE de las JONS
+  votes: 60
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 48
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: F.A.
+  votes: 39
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: E-2000
+  votes: 37
+  name: ESPAÑA 2000
+  seats: 0
+- id: P.C.
+  votes: 11
+  name: PARTIDO CARLISTA
+  seats: 0

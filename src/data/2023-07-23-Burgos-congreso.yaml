@@ -1,0 +1,57 @@
+name: congresoBurgos-2023-07-23
+call: congreso
+circumscription: Burgos
+date: '2023-07-23'
+real: true
+seats: 4
+threshold_percent: 3
+census: 296401
+participation: 204886
+abstention: 91515
+nullvotes: 2317
+blankvotes: 1851
+candidatures:
+- id: PP
+  votes: 82329
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 69775
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: VOX
+  votes: 25858
+  name: VOX
+  seats: 0
+- id: SUMAR
+  votes: 17508
+  name: SUMAR
+  seats: 0
+- id: VB
+  votes: 1774
+  name: VÍA BURGALESA
+  seats: 0
+- id: EV-PCAS-TC
+  votes: 1184
+  name: ESPAÑA VACIADA-PARTIDO CASTELLANO-TIERRA COMUNERA
+  seats: 0
+- id: PACMA
+  votes: 943
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 490
+  name: FRENTE OBRERO
+  seats: 0
+- id: PUM+J
+  votes: 354
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 349
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO
+  votes: 154
+  name: RECORTES CERO
+  seats: 0

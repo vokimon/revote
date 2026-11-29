@@ -1,0 +1,45 @@
+name: congresoSoria-1977-06-15
+call: congreso
+circumscription: Soria
+date: '1977-06-15'
+real: true
+seats: 3
+threshold_percent: 3
+census: 73992
+participation: 61230
+abstention: 12762
+nullvotes: 951
+blankvotes: 282
+candidatures:
+- id: UCD
+  votes: 35324
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 10757
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: INDEP
+  votes: 4530
+  name: INDEPENDIENTE
+  seats: 0
+- id: AP
+  votes: 3792
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PSP-US
+  votes: 2911
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: FDC-EDC
+  votes: 1331
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: PCE
+  votes: 1196
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FDI
+  votes: 156
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0

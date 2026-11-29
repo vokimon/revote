@@ -1,0 +1,45 @@
+name: congresoOurense-2016-06-26
+call: congreso
+circumscription: Ourense
+date: '2016-06-26'
+real: true
+seats: 4
+threshold_percent: 3
+census: 364469
+participation: 188562
+abstention: 175907
+nullvotes: 2385
+blankvotes: 1527
+candidatures:
+- id: PP
+  votes: 92539
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 43429
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-EN MAREA-ANOVA-EU
+  votes: 29136
+  name: EN MAREA
+  seats: 0
+- id: C's
+  votes: 13133
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: BNG-NÓS
+  votes: 4107
+  name: BNG-NÓS CANDIDATURA GALEGA
+  seats: 0
+- id: PACMA
+  votes: 1671
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 417
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 218
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

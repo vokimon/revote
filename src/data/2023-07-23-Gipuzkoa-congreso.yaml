@@ -1,0 +1,61 @@
+name: congresoGipuzkoa-2023-07-23
+call: congreso
+circumscription: Gipuzkoa
+date: '2023-07-23'
+real: true
+seats: 6
+threshold_percent: 3
+census: 585873
+participation: 378965
+abstention: 206908
+nullvotes: 2344
+blankvotes: 2005
+candidatures:
+- id: EH Bildu
+  votes: 117321
+  name: EUSKAL HERRIA BILDU
+  seats: 2
+- id: PSOE
+  votes: 87709
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: EAJ-PNV
+  votes: 85026
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 2
+- id: SUMAR
+  votes: 40081
+  name: SUMAR
+  seats: 0
+- id: PP
+  votes: 32721
+  name: PARTIDO POPULAR
+  seats: 0
+- id: VOX
+  votes: 7877
+  name: VOX
+  seats: 0
+- id: PACMA
+  votes: 1568
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: ESCAÑOS EN BLANCO
+  votes: 933
+  name: ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS
+  seats: 0
+- id: FO
+  votes: 530
+  name: FRENTE OBRERO
+  seats: 0
+- id: RECORTES CERO
+  votes: 442
+  name: RECORTES CERO
+  seats: 0
+- id: PCTE
+  votes: 259
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 149
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

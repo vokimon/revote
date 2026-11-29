@@ -1,0 +1,53 @@
+name: congresoBadajoz-1979-03-01
+call: congreso
+circumscription: Badajoz
+date: '1979-03-01'
+real: true
+seats: 7
+threshold_percent: 3
+census: 461577
+participation: 332132
+abstention: 129445
+nullvotes: 3240
+blankvotes: 573
+candidatures:
+- id: UCD
+  votes: 146699
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: PSOE
+  votes: 122680
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PCE
+  votes: 30873
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CD
+  votes: 11194
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: UN
+  votes: 6220
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: ORT
+  votes: 4779
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: PSOE-H
+  votes: 3183
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: PTE
+  votes: 1852
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: IR
+  votes: 470
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: MC-OIC
+  votes: 369
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0

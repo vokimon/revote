@@ -1,0 +1,61 @@
+name: congresoTeruel-2016-06-26
+call: congreso
+circumscription: Teruel
+date: '2016-06-26'
+real: true
+seats: 3
+threshold_percent: 3
+census: 109380
+participation: 75932
+abstention: 33448
+nullvotes: 1010
+blankvotes: 704
+candidatures:
+- id: PP
+  votes: 30913
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 19724
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 12558
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: C's
+  votes: 9871
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 402
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 245
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: FE de las JONS
+  votes: 160
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 125
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 71
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: MAS
+  votes: 62
+  name: MOVIMIENTO ARAGONÉS SOCIAL
+  seats: 0
+- id: UDT
+  votes: 48
+  name: UNIÓN DE TODOS
+  seats: 0
+- id: INDEPENDIENTES-FIA
+  votes: 39
+  name: INDEPENDIENTES POR ARAGÓN
+  seats: 0

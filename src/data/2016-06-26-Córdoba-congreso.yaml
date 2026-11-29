@@ -1,0 +1,65 @@
+name: congresoCórdoba-2016-06-26
+call: congreso
+circumscription: Córdoba
+date: '2016-06-26'
+real: true
+seats: 6
+threshold_percent: 3
+census: 651184
+participation: 452038
+abstention: 199146
+nullvotes: 5220
+blankvotes: 4489
+candidatures:
+- id: PP
+  votes: 153750
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 139281
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 85058
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 55248
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PACMA
+  votes: 4234
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 743
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 708
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 663
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCOE
+  votes: 627
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: EB
+  votes: 614
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: AND
+  votes: 606
+  name: PARTIDO SOMOS ANDALUCES POR ANDALUCÍA Y LOS PUEBLOS
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 467
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: FE de las JONS
+  votes: 330
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

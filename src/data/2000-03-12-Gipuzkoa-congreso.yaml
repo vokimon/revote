@@ -1,0 +1,73 @@
+name: congresoGipuzkoa-2000-03-12
+call: congreso
+circumscription: Gipuzkoa
+date: '2000-03-12'
+real: true
+seats: 6
+threshold_percent: 3
+census: 584618
+participation: 326666
+abstention: 257952
+nullvotes: 2841
+blankvotes: 11634
+candidatures:
+- id: EAJ-PNV
+  votes: 89783
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 2
+- id: PP
+  votes: 79696
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE-PROGR.
+  votes: 76731
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 1
+- id: EA
+  votes: 45525
+  name: EUSKO ALKARTASUNA
+  seats: 1
+- id: IU
+  votes: 15107
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 2772
+  name: LOS VERDES
+  seats: 0
+- id: PH
+  votes: 855
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 648
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: POSI
+  votes: 263
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PC
+  votes: 248
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: UC-CDS
+  votes: 155
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: ES2000
+  votes: 140
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0
+- id: LI (LIT-CI)
+  votes: 115
+  name: LUCHA INTERNACIONALISTA
+  seats: 0
+- id: FE
+  votes: 78
+  name: LA FALANGE
+  seats: 0
+- id: FEI-FE 2000
+  votes: 75
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-FALANGE 2000
+  seats: 0

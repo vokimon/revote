@@ -1,0 +1,65 @@
+name: congresoValladolid-1989-10-29
+call: congreso
+circumscription: Valladolid
+date: '1989-10-29'
+real: true
+seats: 5
+threshold_percent: 3
+census: 380395
+participation: 284953
+abstention: 95442
+nullvotes: 2398
+blankvotes: 2967
+candidatures:
+- id: PP
+  votes: 107695
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 101532
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CDS
+  votes: 32342
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 26753
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LVE
+  votes: 3311
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PTE-UC
+  votes: 2264
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 1802
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PST
+  votes: 1386
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PANCAL
+  votes: 947
+  name: PARTIDO NACIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: FE-JONS
+  votes: 541
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PCPE
+  votes: 493
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 347
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PED
+  votes: 175
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0

@@ -1,0 +1,73 @@
+name: congresoAlmería-2000-03-12
+call: congreso
+circumscription: Almería
+date: '2000-03-12'
+real: true
+seats: 5
+threshold_percent: 3
+census: 411065
+participation: 280112
+abstention: 130953
+nullvotes: 1650
+blankvotes: 3931
+candidatures:
+- id: PP
+  votes: 135531
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE-PROGR.
+  votes: 117685
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 2
+- id: IU
+  votes: 11749
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 6569
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: URAL
+  votes: 838
+  name: UNION REGIONALISTA ALMERIENSE
+  seats: 0
+- id: IA
+  votes: 638
+  name: IZQUIERDA ANDALUZA
+  seats: 0
+- id: NA
+  votes: 320
+  name: NACION ANDALUZA
+  seats: 0
+- id: UC-CDS
+  votes: 206
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: ES2000
+  votes: 189
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0
+- id: PH
+  votes: 180
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 164
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: FE
+  votes: 161
+  name: LA FALANGE
+  seats: 0
+- id: FEI-FE 2000
+  votes: 137
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-FALANGE 2000
+  seats: 0
+- id: A
+  votes: 83
+  name: ASAMBLEA DE ANDALUCIA
+  seats: 0
+- id: PADE
+  votes: 81
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0

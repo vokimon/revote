@@ -1,0 +1,73 @@
+name: congresoSanta Cruz de Tenerife-2019-11-10
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '2019-11-10'
+real: true
+seats: 7
+threshold_percent: 3
+census: 855138
+participation: 468022
+abstention: 387116
+nullvotes: 4443
+blankvotes: 3380
+candidatures:
+- id: PSOE
+  votes: 132518
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 93434
+  name: PARTIDO POPULAR
+  seats: 2
+- id: CCa-PNC-NC
+  votes: 76261
+  name: COALICIÓN CANARIA-NUEVA CANARIAS
+  seats: 1
+- id: PODEMOS-IU
+  votes: 64613
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: VOX
+  votes: 53491
+  name: VOX
+  seats: 1
+- id: Cs
+  votes: 22979
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: MÁS PAÍS-EQUO
+  votes: 6583
+  name: MÁS PAÍS-EQUO
+  seats: 0
+- id: PACMA
+  votes: 6150
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VERDES
+  votes: 1322
+  name: LOS VERDES
+  seats: 0
+- id: AHORA CANARIAS
+  votes: 922
+  name: 'AHORA CANARIAS: Alternativa Nacionalista Canaria (ANC) y Unidad del Pueblo'
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 489
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 464
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: EB
+  votes: 418
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PUM+J
+  votes: 319
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: CONTIGO
+  votes: 236
+  name: CONTIGO SOMOS DEMOCRACIA
+  seats: 0

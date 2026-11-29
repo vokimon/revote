@@ -1,0 +1,41 @@
+name: congresoTeruel-1996-03-03
+call: congreso
+circumscription: Teruel
+date: '1996-03-03'
+real: true
+seats: 3
+threshold_percent: 3
+census: 119160
+participation: 92334
+abstention: 26826
+nullvotes: 504
+blankvotes: 1158
+candidatures:
+- id: PP
+  votes: 45207
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 37856
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 5506
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CHA
+  votes: 1691
+  name: CHUNTA ARAGONESISTA
+  seats: 0
+- id: UC
+  votes: 227
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRT
+  votes: 94
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 91
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0

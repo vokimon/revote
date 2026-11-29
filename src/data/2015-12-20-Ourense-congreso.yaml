@@ -1,0 +1,53 @@
+name: congresoOurense-2015-12-20
+call: congreso
+circumscription: Ourense
+date: '2015-12-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 365513
+participation: 195475
+abstention: 170038
+nullvotes: 2542
+blankvotes: 1749
+candidatures:
+- id: PP
+  votes: 86673
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 44726
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-En
+  votes: 34357
+  name: EN MAREA
+  seats: 1
+- id: C's
+  votes: 15174
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: NÓS
+  votes: 6455
+  name: NÓS-CANDIDATURA GALEGA (BNG-CG-FOGA-PCPG-PG)
+  seats: 0
+- id: PACMA
+  votes: 1406
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: X LA IZQUIE
+  votes: 873
+  name: X LA IZQUIERDA-LOS VERDES
+  seats: 0
+- id: UPYD
+  votes: 777
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CE
+  votes: 399
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PT
+  votes: 344
+  name: PARTIDO DA TERRA
+  seats: 0

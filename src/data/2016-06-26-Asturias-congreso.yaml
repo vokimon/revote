@@ -1,0 +1,61 @@
+name: congresoAsturias-2016-06-26
+call: congreso
+circumscription: Asturias
+date: '2016-06-26'
+real: true
+seats: 8
+threshold_percent: 3
+census: 982837
+participation: 600463
+abstention: 382374
+nullvotes: 5764
+blankvotes: 5374
+candidatures:
+- id: PP
+  votes: 209632
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 147920
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 141845
+  name: UNIDOS PODEMOS
+  seats: 2
+- id: C's
+  votes: 74961
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PACMA
+  votes: 6398
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 2517
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: VOX
+  votes: 1442
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 1391
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PCPE
+  votes: 1383
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1086
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PH
+  votes: 414
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PUEDE
+  votes: 336
+  name: PARTIDO UNIONISTA ESTADO DE ESPAÑA
+  seats: 0

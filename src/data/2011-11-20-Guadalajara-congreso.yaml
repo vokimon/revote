@@ -1,0 +1,61 @@
+name: congresoGuadalajara-2011-11-20
+call: congreso
+circumscription: Guadalajara
+date: '2011-11-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 179570
+participation: 134351
+abstention: 45219
+nullvotes: 2197
+blankvotes: 1776
+candidatures:
+- id: PP
+  votes: 71362
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 36589
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: UPyD
+  votes: 9947
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: IU-LV
+  votes: 9036
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: EQUO
+  votes: 1273
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 620
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: Eb
+  votes: 498
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: D.N.
+  votes: 471
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PCAS
+  votes: 197
+  name: PARTIDO CASTELLANO
+  seats: 0
+- id: ANTICAPITALISTAS
+  votes: 194
+  name: ANTICAPITALISTAS
+  seats: 0
+- id: CCD
+  votes: 99
+  name: CIUDADANOS DE CENTRO DEMOCRÁTICO
+  seats: 0
+- id: UCE
+  votes: 92
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

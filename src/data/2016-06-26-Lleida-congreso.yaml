@@ -1,0 +1,53 @@
+name: congresoLleida-2016-06-26
+call: congreso
+circumscription: Lleida
+date: '2016-06-26'
+real: true
+seats: 4
+threshold_percent: 3
+census: 313207
+participation: 182909
+abstention: 130298
+nullvotes: 1750
+blankvotes: 2156
+candidatures:
+- id: ERC-CATSÍ
+  votes: 45525
+  name: ESQUERRA REPUBLICANA/CATALUNYA SÍ
+  seats: 1
+- id: CDC
+  votes: 40985
+  name: CONVERGÈNCIA DEMOCRÀTICA DE CATALUNYA
+  seats: 1
+- id: ECP
+  votes: 30182
+  name: EN COMÚ PODEM-GUANYEM EL CANVI
+  seats: 1
+- id: PP
+  votes: 24503
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 22533
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: C's
+  votes: 12592
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1930
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 288
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 267
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: VOX
+  votes: 198
+  name: VOX
+  seats: 0

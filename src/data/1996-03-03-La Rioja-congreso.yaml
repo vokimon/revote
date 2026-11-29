@@ -1,0 +1,37 @@
+name: congresoLa Rioja-1996-03-03
+call: congreso
+circumscription: La Rioja
+date: '1996-03-03'
+real: true
+seats: 4
+threshold_percent: 3
+census: 221583
+participation: 179306
+abstention: 42277
+nullvotes: 1080
+blankvotes: 2612
+candidatures:
+- id: PP
+  votes: 88069
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 65311
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 15530
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: P.RIOJANO
+  votes: 6065
+  name: PARTIDO RIOJANO
+  seats: 0
+- id: UC
+  votes: 472
+  name: UNION CENTRISTA
+  seats: 0
+- id: FEA
+  votes: 167
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0

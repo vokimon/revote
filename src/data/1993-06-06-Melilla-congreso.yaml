@@ -1,0 +1,33 @@
+name: congresoMelilla-1993-06-06
+call: congreso
+circumscription: Melilla
+date: '1993-06-06'
+real: true
+seats: 1
+threshold_percent: 3
+census: 40105
+participation: 26526
+abstention: 13579
+nullvotes: 115
+blankvotes: 325
+candidatures:
+- id: PSOE
+  votes: 12885
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 11865
+  name: PARTIDO POPULAR
+  seats: 0
+- id: IU
+  votes: 687
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 569
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PLN
+  votes: 80
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0

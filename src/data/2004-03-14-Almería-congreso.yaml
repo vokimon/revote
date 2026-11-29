@@ -1,0 +1,85 @@
+name: congresoAlmería-2004-03-14
+call: congreso
+circumscription: Almería
+date: '2004-03-14'
+real: true
+seats: 5
+threshold_percent: 3
+census: 427310
+participation: 307389
+abstention: 119921
+nullvotes: 1553
+blankvotes: 4197
+candidatures:
+- id: PSOE
+  votes: 145868
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 135434
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 9522
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 7190
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: A-IZ
+  votes: 901
+  name: ASAMBLEA DE IZQUIERDAS-INICIATIVA POR ANDALUCIA
+  seats: 0
+- id: PSA
+  votes: 773
+  name: PARTIDO SOCIALISTA DE ANDALUCIA
+  seats: 0
+- id: CENB
+  votes: 273
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 257
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PH
+  votes: 205
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PFyV
+  votes: 172
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: FE de las JONS
+  votes: 171
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 138
+  name: LA FALANGE
+  seats: 0
+- id: PADE
+  votes: 135
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: DN
+  votes: 128
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: A
+  votes: 126
+  name: ASAMBLEA DE ANDALUCIA
+  seats: 0
+- id: PTPRE
+  votes: 122
+  name: PARTIDO DE LOS TRABAJADORES EN PRECARIO
+  seats: 0
+- id: IR
+  votes: 116
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: MSR
+  votes: 108
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

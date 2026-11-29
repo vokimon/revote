@@ -1,0 +1,61 @@
+name: congresoLas Palmas-1986-06-22
+call: congreso
+circumscription: Las Palmas
+date: '1986-06-22'
+real: true
+seats: 7
+threshold_percent: 3
+census: 504347
+participation: 357843
+abstention: 146504
+nullvotes: 8469
+blankvotes: 1519
+candidatures:
+- id: PSOE
+  votes: 113905
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP-PL
+  votes: 98173
+  name: COALICION POPULAR
+  seats: 2
+- id: CDS
+  votes: 73842
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 2
+- id: AC-INC
+  votes: 21393
+  name: ASAMBLEA CANARIA-IZQUIERDA NACIONALISTA CANARIA
+  seats: 0
+- id: IU
+  votes: 19508
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 7793
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: AIC
+  votes: 6927
+  name: COALICION AGRUPACIONES INDEPENDIENTES DE CANARIAS
+  seats: 0
+- id: PST
+  votes: 1851
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 1415
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 1389
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UPR
+  votes: 967
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: FE-JONS
+  votes: 692
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

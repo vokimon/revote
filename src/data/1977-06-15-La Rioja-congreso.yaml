@@ -1,0 +1,61 @@
+name: congresoLa Rioja-1977-06-15
+call: congreso
+circumscription: La Rioja
+date: '1977-06-15'
+real: true
+seats: 4
+threshold_percent: 3
+census: 167030
+participation: 140429
+abstention: 26601
+nullvotes: 2770
+blankvotes: 356
+candidatures:
+- id: UCD
+  votes: 56917
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 36186
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AP
+  votes: 19925
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: INDEP
+  votes: 5682
+  name: CANDIDATURA RIOJANA INDEPENDIENTE
+  seats: 0
+- id: PCE
+  votes: 3846
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FDC-EDC
+  votes: 3593
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: PSP-US
+  votes: 3188
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: INDEP
+  votes: 2399
+  name: AGRUPACION RIOJANA INDEPENDIENTE
+  seats: 0
+- id: AET
+  votes: 1986
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: ASDCI
+  votes: 1936
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: FDI
+  votes: 1006
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: FJONSA
+  votes: 639
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0

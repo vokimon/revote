@@ -1,0 +1,49 @@
+name: congresoSoria-1979-03-01
+call: congreso
+circumscription: Soria
+date: '1979-03-01'
+real: true
+seats: 3
+threshold_percent: 3
+census: 81764
+participation: 56946
+abstention: 24818
+nullvotes: 1426
+blankvotes: 588
+candidatures:
+- id: UCD
+  votes: 31756
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 14187
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CD
+  votes: 5567
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PCE
+  votes: 1550
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 664
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 341
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: ORT
+  votes: 320
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: MC-OIC
+  votes: 301
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 246
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0

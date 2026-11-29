@@ -1,0 +1,53 @@
+name: congresoTeruel-2011-11-20
+call: congreso
+circumscription: Teruel
+date: '2011-11-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 112301
+participation: 78929
+abstention: 33372
+nullvotes: 1700
+blankvotes: 1694
+candidatures:
+- id: PP
+  votes: 39993
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 25426
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU-LV
+  votes: 6103
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 2656
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: Eb
+  votes: 466
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PACMA
+  votes: 260
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PIRATA
+  votes: 218
+  name: PARTIDO PIRATA
+  seats: 0
+- id: SXT
+  votes: 169
+  name: SOCIALISTAS POR TERUEL
+  seats: 0
+- id: PUM+J
+  votes: 151
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: UCE
+  votes: 93
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

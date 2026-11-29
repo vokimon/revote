@@ -1,0 +1,45 @@
+name: congresoMelilla-2015-12-20
+call: congreso
+circumscription: Melilla
+date: '2015-12-20'
+real: true
+seats: 1
+threshold_percent: 3
+census: 57639
+participation: 28445
+abstention: 29194
+nullvotes: 363
+blankvotes: 299
+candidatures:
+- id: PP
+  votes: 12331
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 6905
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: C's
+  votes: 4366
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS
+  votes: 3215
+  name: PODEMOS
+  seats: 0
+- id: IU-UPeC
+  votes: 366
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 314
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 240
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CE
+  votes: 46
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

@@ -1,0 +1,57 @@
+name: congresoAlmería-2011-11-20
+call: congreso
+circumscription: Almería
+date: '2011-11-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 469594
+participation: 315504
+abstention: 154090
+nullvotes: 2581
+blankvotes: 3490
+candidatures:
+- id: PP
+  votes: 180249
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 93495
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU-LV
+  votes: 16445
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 12225
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 2828
+  name: EQUO
+  seats: 0
+- id: PA
+  votes: 2659
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: D.N.
+  votes: 493
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: ANTICAPITALISTAS
+  votes: 338
+  name: ANTICAPITALISTAS
+  seats: 0
+- id: DeC
+  votes: 270
+  name: DEMOS EL CAMBIO
+  seats: 0
+- id: PRAO
+  votes: 253
+  name: PARTIDO REGIONALISTA POR ANDALUCIA ORIENTAL
+  seats: 0
+- id: UCE
+  votes: 178
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

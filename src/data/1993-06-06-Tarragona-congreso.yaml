@@ -1,0 +1,77 @@
+name: congresoTarragona-1993-06-06
+call: congreso
+circumscription: Tarragona
+date: '1993-06-06'
+real: true
+seats: 6
+threshold_percent: 3
+census: 432555
+participation: 322117
+abstention: 110438
+nullvotes: 1863
+blankvotes: 2398
+candidatures:
+- id: PSOE
+  votes: 105981
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: CIU
+  votes: 102629
+  name: CONVERGENCIA I UNIO
+  seats: 2
+- id: PP
+  votes: 63433
+  name: PARTIDO POPULAR
+  seats: 1
+- id: ERC
+  votes: 21063
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: IU
+  votes: 16190
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 2301
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 2086
+  name: LOS VERDES
+  seats: 0
+- id: PEC-VERDE
+  votes: 1070
+  name: PARTIT ECOLOGISTA DE CATALUNYA
+  seats: 0
+- id: PST
+  votes: 805
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: ARM-ADE
+  votes: 801
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: LE
+  votes: 743
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: POR
+  votes: 244
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: PLN
+  votes: 161
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: FE-JONS
+  votes: 134
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 109
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: NPS
+  votes: 106
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

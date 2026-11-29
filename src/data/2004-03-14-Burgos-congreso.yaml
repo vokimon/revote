@@ -1,0 +1,85 @@
+name: congresoBurgos-2004-03-14
+call: congreso
+circumscription: Burgos
+date: '2004-03-14'
+real: true
+seats: 4
+threshold_percent: 3
+census: 303177
+participation: 237291
+abstention: 65886
+nullvotes: 1694
+blankvotes: 6046
+candidatures:
+- id: PP
+  votes: 122415
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 91727
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 7703
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: TC-PNC
+  votes: 3218
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: LV-GV
+  votes: 1581
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: CENB
+  votes: 963
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 422
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PFyV
+  votes: 227
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: IR
+  votes: 214
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PH
+  votes: 179
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PADE
+  votes: 176
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: PCPE
+  votes: 155
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: DN
+  votes: 148
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 118
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 113
+  name: LA FALANGE
+  seats: 0
+- id: FA
+  votes: 74
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: PC
+  votes: 63
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: MSR
+  votes: 55
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

@@ -1,0 +1,77 @@
+name: congresoZaragoza-1989-10-29
+call: congreso
+circumscription: Zaragoza
+date: '1989-10-29'
+real: true
+seats: 7
+threshold_percent: 3
+census: 657367
+participation: 460759
+abstention: 196608
+nullvotes: 2897
+blankvotes: 3952
+candidatures:
+- id: PSOE
+  votes: 174107
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 125728
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 51546
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PAR
+  votes: 48579
+  name: PARTIDO ARAGONES REGIONALISTA
+  seats: 1
+- id: CDS
+  votes: 32826
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 5317
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LVE
+  votes: 2965
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 2773
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: LV-LV
+  votes: 2683
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: PTE-UC
+  votes: 2112
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: UA-CH.A
+  votes: 2078
+  name: UNION ARAGONESISTA-CHUNTA ARAGONESISTA
+  seats: 0
+- id: CSD
+  votes: 1437
+  name: COALICION SOCIALDEMOCRATA
+  seats: 0
+- id: PCPE
+  votes: 573
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 510
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 361
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AR
+  votes: 315
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0

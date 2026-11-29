@@ -1,0 +1,85 @@
+name: congresoMadrid-1986-06-22
+call: congreso
+circumscription: Madrid
+date: '1986-06-22'
+real: true
+seats: 33
+threshold_percent: 3
+census: 3557928
+participation: 2629406
+abstention: 928522
+nullvotes: 44844
+blankvotes: 24814
+candidatures:
+- id: PSOE
+  votes: 1054730
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 15
+- id: AP-PDP-PL
+  votes: 826206
+  name: COALICION POPULAR
+  seats: 11
+- id: CDS
+  votes: 360246
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 5
+- id: IU
+  votes: 155932
+  name: COALICION IZQUIERDA UNIDA
+  seats: 2
+- id: MUC
+  votes: 63928
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PRD
+  votes: 36709
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: LV
+  votes: 18559
+  name: LOS VERDES
+  seats: 0
+- id: PST
+  votes: 11282
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FE-JONS
+  votes: 7761
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: VERDE
+  votes: 7261
+  name: VERTICE ESPAÑOL REIVINDICACION DESARROLL ECOLOGICO
+  seats: 0
+- id: AV
+  votes: 3478
+  name: LISTA ALTERNATIVA VERDE
+  seats: 0
+- id: CUN
+  votes: 3080
+  name: COALICION DE UNIDAD NACIONAL
+  seats: 0
+- id: UCE
+  votes: 2737
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UPR
+  votes: 2191
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: PORE
+  votes: 2044
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: CN
+  votes: 1886
+  name: CULTURA NATURAL
+  seats: 0
+- id: POSI
+  votes: 1422
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PCC
+  votes: 296
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

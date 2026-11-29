@@ -1,0 +1,57 @@
+name: congresoAraba-2019-11-10
+call: congreso
+circumscription: Araba
+date: '2019-11-10'
+real: true
+seats: 4
+threshold_percent: 3
+census: 258495
+participation: 172199
+abstention: 86296
+nullvotes: 1344
+blankvotes: 911
+candidatures:
+- id: EAJ-PNV
+  votes: 40262
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: PSOE
+  votes: 37488
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU
+  votes: 28186
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: EH Bildu
+  votes: 27453
+  name: EUSKAL HERRIA BILDU
+  seats: 1
+- id: PP
+  votes: 25506
+  name: PARTIDO POPULAR
+  seats: 0
+- id: VOX
+  votes: 6421
+  name: VOX
+  seats: 0
+- id: Cs
+  votes: 2526
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1152
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 409
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 326
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 215
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

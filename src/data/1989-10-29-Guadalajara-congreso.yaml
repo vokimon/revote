@@ -1,0 +1,73 @@
+name: congresoGuadalajara-1989-10-29
+call: congreso
+circumscription: Guadalajara
+date: '1989-10-29'
+real: true
+seats: 3
+threshold_percent: 3
+census: 115657
+participation: 87440
+abstention: 28217
+nullvotes: 750
+blankvotes: 796
+candidatures:
+- id: PP
+  votes: 37061
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 31653
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 7280
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 6622
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: LV-LV
+  votes: 620
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 601
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PST
+  votes: 492
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: LVE
+  votes: 467
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PRGU
+  votes: 426
+  name: PARTIDO REGIONALISTA DE GUADALAJARA
+  seats: 0
+- id: PTE-UC
+  votes: 201
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: FE-JONS
+  votes: 182
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 79
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PED
+  votes: 78
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0
+- id: PCPE
+  votes: 74
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AR
+  votes: 58
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0

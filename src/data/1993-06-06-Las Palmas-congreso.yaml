@@ -1,0 +1,77 @@
+name: congresoLas Palmas-1993-06-06
+call: congreso
+circumscription: Las Palmas
+date: '1993-06-06'
+real: true
+seats: 7
+threshold_percent: 3
+census: 596984
+participation: 423651
+abstention: 173333
+nullvotes: 3462
+blankvotes: 3029
+candidatures:
+- id: PP
+  votes: 160131
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 104367
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CC
+  votes: 102913
+  name: COALICION CANARIA
+  seats: 2
+- id: IU
+  votes: 22382
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PGC
+  votes: 15246
+  name: PARTIDO DE GRAN CANARIA
+  seats: 0
+- id: CDS
+  votes: 4064
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 2452
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 1460
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: AIGRANC
+  votes: 1009
+  name: PARTIDO AGRUPACION INSULAR DE GRAN CANARIA
+  seats: 0
+- id: PCPE
+  votes: 884
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: ARM-ADE
+  votes: 634
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PST
+  votes: 563
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: NPS
+  votes: 326
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: P. TAGOROR
+  votes: 278
+  name: PARTIDO TAGOROR
+  seats: 0
+- id: PH
+  votes: 262
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 189
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0

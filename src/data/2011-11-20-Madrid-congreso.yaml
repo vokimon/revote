@@ -1,0 +1,81 @@
+name: congresoMadrid-2011-11-20
+call: congreso
+circumscription: Madrid
+date: '2011-11-20'
+real: true
+seats: 36
+threshold_percent: 3
+census: 4653779
+participation: 3409331
+abstention: 1244448
+nullvotes: 35526
+blankvotes: 35093
+candidatures:
+- id: PP
+  votes: 1719709
+  name: PARTIDO POPULAR
+  seats: 19
+- id: PSOE
+  votes: 878724
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 10
+- id: UPyD
+  votes: 347354
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 4
+- id: IU-LV
+  votes: 271209
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 3
+- id: EQUO
+  votes: 65169
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 13136
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: Eb
+  votes: 12877
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: FAC
+  votes: 6645
+  name: FORO DE CIUDADANOS
+  seats: 0
+- id: PUM+J
+  votes: 5314
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: ANTICAPITALISTAS
+  votes: 4268
+  name: ANTICAPITALISTAS
+  seats: 0
+- id: P.C.P.E.
+  votes: 3815
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 2706
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: RPS
+  votes: 2183
+  name: REPUBLICANOS
+  seats: 0
+- id: POSI
+  votes: 1723
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: P-LIB
+  votes: 1655
+  name: PARTIDO DE LA LIBERTAD INDIVIDUAL
+  seats: 0
+- id: SAIn
+  votes: 1350
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: UCE
+  votes: 875
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

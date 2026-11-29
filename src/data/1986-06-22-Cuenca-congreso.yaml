@@ -1,0 +1,57 @@
+name: congresoCuenca-1986-06-22
+call: congreso
+circumscription: Cuenca
+date: '1986-06-22'
+real: true
+seats: 3
+threshold_percent: 3
+census: 171295
+participation: 128375
+abstention: 42920
+nullvotes: 1758
+blankvotes: 763
+candidatures:
+- id: PSOE
+  votes: 57361
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP-PL
+  votes: 49339
+  name: COALICION POPULAR
+  seats: 1
+- id: CDS
+  votes: 11054
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 3119
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 1870
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 1475
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: FE-JONS
+  votes: 587
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PST
+  votes: 346
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 307
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 209
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UPR
+  votes: 187
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0

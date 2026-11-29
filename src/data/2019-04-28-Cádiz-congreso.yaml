@@ -1,0 +1,53 @@
+name: congresoCádiz-2019-04-28
+call: congreso
+circumscription: Cádiz
+date: '2019-04-28'
+real: true
+seats: 9
+threshold_percent: 3
+census: 1000037
+participation: 675912
+abstention: 324125
+nullvotes: 8350
+blankvotes: 8206
+candidatures:
+- id: PSOE
+  votes: 210131
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: Cs
+  votes: 131567
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 110807
+  name: UNIDAS PODEMOS
+  seats: 2
+- id: PP
+  votes: 99394
+  name: PARTIDO POPULAR
+  seats: 1
+- id: VOX
+  votes: 87438
+  name: VOX
+  seats: 1
+- id: PACMA
+  votes: 11079
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: AxSI
+  votes: 4284
+  name: ANDALUCÍA POR SÍ
+  seats: 0
+- id: PCOE
+  votes: 2224
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 1620
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPA
+  votes: 812
+  name: PARTIDO COMUNISTA DEL PUEBLO ANDALUZ
+  seats: 0

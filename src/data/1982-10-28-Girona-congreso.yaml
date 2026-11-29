@@ -1,0 +1,77 @@
+name: congresoGirona-1982-10-28
+call: congreso
+circumscription: Girona
+date: '1982-10-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 338724
+participation: 272099
+abstention: 66625
+nullvotes: 4987
+blankvotes: 962
+candidatures:
+- id: CIU
+  votes: 96306
+  name: CONVERGENCIA I UNIO
+  seats: 2
+- id: PSOE
+  votes: 91228
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP
+  votes: 35178
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: ERC
+  votes: 15157
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: PCE
+  votes: 8431
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UCD
+  votes: 5994
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 5328
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: NE
+  votes: 2589
+  name: NACIONALISTES D'ESQUERRA
+  seats: 0
+- id: PST
+  votes: 1596
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCC
+  votes: 1569
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0
+- id: FN
+  votes: 1377
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: CC
+  votes: 478
+  name: CONSERVADORS DE CATALUNYA
+  seats: 0
+- id: PCE (M-L)
+  votes: 330
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: CE-FCC
+  votes: 224
+  name: COALICION ELECTORAL FRONT COMUNISTA DE CATALUNYA
+  seats: 0
+- id: UCE
+  votes: 204
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: LC (COSI)
+  votes: 161
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0

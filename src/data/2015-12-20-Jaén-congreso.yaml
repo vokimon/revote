@@ -1,0 +1,65 @@
+name: congresoJaén-2015-12-20
+call: congreso
+circumscription: Jaén
+date: '2015-12-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 533748
+participation: 391386
+abstention: 142362
+nullvotes: 3886
+blankvotes: 2713
+candidatures:
+- id: PSOE
+  votes: 148511
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 121984
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS
+  votes: 48640
+  name: PODEMOS
+  seats: 0
+- id: C's
+  votes: 41398
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 16771
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 2543
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 1287
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: CILUS
+  votes: 1189
+  name: CIUDADANOS LIBRES UNIDOS
+  seats: 0
+- id: VOX
+  votes: 715
+  name: VOX
+  seats: 0
+- id: AJU
+  votes: 711
+  name: ANDALUCES DE JAÉN UNIDOS
+  seats: 0
+- id: PCPE
+  votes: 469
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CE
+  votes: 371
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: SAIn
+  votes: 198
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0

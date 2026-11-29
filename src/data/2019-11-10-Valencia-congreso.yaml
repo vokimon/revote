@@ -1,0 +1,77 @@
+name: congresoValencia-2019-11-10
+call: congreso
+circumscription: Valencia
+date: '2019-11-10'
+real: true
+seats: 15
+threshold_percent: 3
+census: 1970196
+participation: 1402405
+abstention: 567791
+nullvotes: 12147
+blankvotes: 10798
+candidatures:
+- id: PSOE
+  votes: 375879
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 306929
+  name: PARTIDO POPULAR
+  seats: 4
+- id: VOX
+  votes: 245890
+  name: VOX
+  seats: 3
+- id: PODEMOS-IU
+  votes: 191812
+  name: UNIDAS PODEMOS
+  seats: 2
+- id: MÉS COMPROMÍS
+  votes: 122535
+  name: MÉS COMPROMÍS
+  seats: 1
+- id: Cs
+  votes: 106820
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PACMA
+  votes: 15395
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: ERPV
+  votes: 3086
+  name: ESQUERRA REPUBLICANA DEL PAÍS VALENCIÀ
+  seats: 0
+- id: AVANT ADELANTE LOS VERDES
+  votes: 2674
+  name: AVANT ADELANTE LOS VERDES
+  seats: 0
+- id: UIG-SOM-CUIDES
+  votes: 2339
+  name: SOM VALENCIANS EN MOVIMENT
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 1540
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 1142
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UNIDOS SÍ-ACPS-Def
+  votes: 1067
+  name: UNIDOS Actuando por la Democracia
+  seats: 0
+- id: PUM+J
+  votes: 1009
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: CONTIGO
+  votes: 875
+  name: CONTIGO SOMOS DEMOCRACIA
+  seats: 0
+- id: AUNACV
+  votes: 468
+  name: AUNA COMUNITAT VALENCIANA
+  seats: 0

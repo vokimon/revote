@@ -1,0 +1,49 @@
+name: congresoÁvila-1996-03-03
+call: congreso
+circumscription: Ávila
+date: '1996-03-03'
+real: true
+seats: 3
+threshold_percent: 3
+census: 144811
+participation: 117513
+abstention: 27298
+nullvotes: 805
+blankvotes: 1171
+candidatures:
+- id: PP
+  votes: 68503
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 35527
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 8977
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UC
+  votes: 1793
+  name: UNION CENTRISTA
+  seats: 0
+- id: URCL
+  votes: 196
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: FEA
+  votes: 163
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PH
+  votes: 147
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: TC-PNC
+  votes: 136
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PRT
+  votes: 95
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0

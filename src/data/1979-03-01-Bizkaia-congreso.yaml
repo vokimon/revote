@@ -1,0 +1,77 @@
+name: congresoBizkaia-1979-03-01
+call: congreso
+circumscription: Bizkaia
+date: '1979-03-01'
+real: true
+seats: 10
+threshold_percent: 3
+census: 866185
+participation: 565885
+abstention: 300300
+nullvotes: 12478
+blankvotes: 1127
+candidatures:
+- id: PNV
+  votes: 161480
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 4
+- id: PSOE
+  votes: 105481
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: UCD
+  votes: 88431
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: HB
+  votes: 80280
+  name: HERRI BATASUNA
+  seats: 2
+- id: EE
+  votes: 32363
+  name: EUSKADIKO EZKERRA
+  seats: 0
+- id: PCE
+  votes: 31942
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UFV
+  votes: 23484
+  name: UNION FORAL PAIS VASCO
+  seats: 0
+- id: UN
+  votes: 7521
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: MC-OIC
+  votes: 7292
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: PSOE-H
+  votes: 4131
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: LCR
+  votes: 3039
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: ORT
+  votes: 2932
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: PCARL
+  votes: 1380
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: IR
+  votes: 1229
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: FJONSA
+  votes: 795
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: PPROV
+  votes: 500
+  name: PARTIDO PROVERISTA
+  seats: 0

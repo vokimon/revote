@@ -1,0 +1,61 @@
+name: congresoCoruña, A-2015-12-20
+call: congreso
+circumscription: Coruña, A
+date: '2015-12-20'
+real: true
+seats: 8
+threshold_percent: 3
+census: 1088822
+participation: 682745
+abstention: 406077
+nullvotes: 8562
+blankvotes: 7674
+candidatures:
+- id: PP
+  votes: 239303
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PODEMOS-En
+  votes: 177581
+  name: EN MAREA
+  seats: 2
+- id: PSOE
+  votes: 137734
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: C's
+  votes: 66784
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: NÓS
+  votes: 30618
+  name: NÓS-CANDIDATURA GALEGA (BNG-CG-FOGA-PCPG-PG)
+  seats: 0
+- id: PACMA
+  votes: 5169
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 3531
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CE
+  votes: 1548
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 1447
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: VOX
+  votes: 1246
+  name: VOX
+  seats: 0
+- id: PT
+  votes: 1119
+  name: PARTIDO DA TERRA
+  seats: 0
+- id: SAIn
+  votes: 429
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0

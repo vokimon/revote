@@ -1,0 +1,53 @@
+name: congresoAlmería-1996-03-03
+call: congreso
+circumscription: Almería
+date: '1996-03-03'
+real: true
+seats: 5
+threshold_percent: 3
+census: 375375
+participation: 289733
+abstention: 85642
+nullvotes: 1436
+blankvotes: 1890
+candidatures:
+- id: PSOE
+  votes: 135789
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 115925
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 28580
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 4754
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: NA
+  votes: 344
+  name: NACION ANDALUZA
+  seats: 0
+- id: PCPE
+  votes: 296
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FEA
+  votes: 205
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PH
+  votes: 182
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: UC
+  votes: 180
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRT
+  votes: 152
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0

@@ -1,0 +1,125 @@
+name: congresoTarragona-2008-03-09
+call: congreso
+circumscription: Tarragona
+date: '2008-03-09'
+real: true
+seats: 6
+threshold_percent: 3
+census: 543383
+participation: 379635
+abstention: 163748
+nullvotes: 2851
+blankvotes: 5139
+candidatures:
+- id: P.S.O.E.
+  votes: 169246
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: CiU
+  votes: 79601
+  name: CONVERGENCIA I UNIO
+  seats: 1
+- id: P.P.
+  votes: 66945
+  name: PARTIDO POPULAR
+  seats: 1
+- id: ESQUERRA
+  votes: 35433
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: I.U.
+  votes: 11448
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: C's
+  votes: 1862
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PACMA
+  votes: 1048
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RC
+  votes: 794
+  name: PARTIT REPUBLICA CATALA
+  seats: 0
+- id: P.S.D.
+  votes: 717
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: PxCat
+  votes: 675
+  name: PARTIT PER CATALUNYA
+  seats: 0
+- id: P.C.P.E.
+  votes: 528
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UPyD
+  votes: 498
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PUM+J
+  votes: 469
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: Ei
+  votes: 420
+  name: EI ESCONS INSUBMISOS-ALTERNATIVA DELS DEMOCRATES DESCONTENTS
+  seats: 0
+- id: P.O.S.I.
+  votes: 297
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: IR
+  votes: 235
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: FE de las JONS
+  votes: 215
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: AMD
+  votes: 186
+  name: ALTERNATIVA MOTOR Y DEPORTES
+  seats: 0
+- id: D.N.
+  votes: 153
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PFyV
+  votes: 135
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 126
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: N som
+  votes: 105
+  name: NOSALTRES SOM
+  seats: 0
+- id: A.u.N.
+  votes: 104
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: E-2000
+  votes: 101
+  name: ESPAÑA 2000
+  seats: 0
+- id: P.C.
+  votes: 100
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: F.A.
+  votes: 77
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: LI-LITCI
+  votes: 70
+  name: LUCHA INTERNACIONALISTA
+  seats: 0
+- id: AES
+  votes: 57
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

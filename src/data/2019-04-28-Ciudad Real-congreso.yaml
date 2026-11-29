@@ -1,0 +1,45 @@
+name: congresoCiudad Real-2019-04-28
+call: congreso
+circumscription: Ciudad Real
+date: '2019-04-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 396510
+participation: 298148
+abstention: 98362
+nullvotes: 4241
+blankvotes: 2464
+candidatures:
+- id: PSOE
+  votes: 100720
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 69559
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 50733
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 40313
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 26952
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 2360
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 529
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PDSJE-UDEC
+  votes: 277
+  name: PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS - UNIDAD DE CENTRO
+  seats: 0

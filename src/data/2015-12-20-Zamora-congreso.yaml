@@ -1,0 +1,53 @@
+name: congresoZamora-2015-12-20
+call: congreso
+circumscription: Zamora
+date: '2015-12-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 174445
+participation: 114703
+abstention: 59742
+nullvotes: 1534
+blankvotes: 1227
+candidatures:
+- id: PP
+  votes: 48160
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 25985
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS
+  votes: 15865
+  name: PODEMOS
+  seats: 0
+- id: C's
+  votes: 14608
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 5514
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: UPYD
+  votes: 747
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 502
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PREPAL
+  votes: 246
+  name: PARTIDO REGIONALISTA DEL PAÍS LEONES
+  seats: 0
+- id: RECORTES CE
+  votes: 187
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 128
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

@@ -1,0 +1,49 @@
+name: congresoZamora-2011-11-20
+call: congreso
+circumscription: Zamora
+date: '2011-11-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 178365
+participation: 119759
+abstention: 58606
+nullvotes: 1637
+blankvotes: 2057
+candidatures:
+- id: PP
+  votes: 68228
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 35059
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU-LV
+  votes: 6161
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 4641
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: Eb
+  votes: 649
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PREPAL
+  votes: 429
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: PACMA
+  votes: 395
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 298
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: ANTICAPITALISTAS
+  votes: 205
+  name: ANTICAPITALISTAS
+  seats: 0

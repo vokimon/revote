@@ -1,0 +1,57 @@
+name: congresoBizkaia-2011-11-20
+call: congreso
+circumscription: Bizkaia
+date: '2011-11-20'
+real: true
+seats: 8
+threshold_percent: 3
+census: 949471
+participation: 646432
+abstention: 303039
+nullvotes: 6552
+blankvotes: 7285
+candidatures:
+- id: EAJ-PNV
+  votes: 208683
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 3
+- id: PSOE
+  votes: 136853
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AMAIUR
+  votes: 122796
+  name: AMAIUR
+  seats: 2
+- id: PP
+  votes: 113401
+  name: PARTIDO POPULAR
+  seats: 1
+- id: IU-LV
+  votes: 24205
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 10886
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 7387
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 3278
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: Eb
+  votes: 2886
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PUM+J
+  votes: 1670
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: UCE
+  votes: 550
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

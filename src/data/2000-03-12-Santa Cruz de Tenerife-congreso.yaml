@@ -1,0 +1,49 @@
+name: congresoSanta Cruz de Tenerife-2000-03-12
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '2000-03-12'
+real: true
+seats: 7
+threshold_percent: 3
+census: 675530
+participation: 403302
+abstention: 272228
+nullvotes: 2144
+blankvotes: 3264
+candidatures:
+- id: PP
+  votes: 140336
+  name: PARTIDO POPULAR
+  seats: 3
+- id: CC
+  votes: 135186
+  name: COALICION CANARIA
+  seats: 2
+- id: PSOE-PROGR.
+  votes: 105668
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 2
+- id: IU
+  votes: 9273
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 5320
+  name: LOS VERDES
+  seats: 0
+- id: PCPE
+  votes: 656
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UC-CDS
+  votes: 623
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PH
+  votes: 501
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE
+  votes: 331
+  name: LA FALANGE
+  seats: 0

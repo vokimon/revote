@@ -1,7 +1,7 @@
-name: congresoBarcelona-2011-11
+name: congresoBarcelona-2011-11-20
 call: congreso
 circumscription: Barcelona
-date: 2011-11
+date: '2011-11-20'
 real: true
 seats: 31
 threshold_percent: 3
@@ -11,9 +11,9 @@ abstention: 1373190
 nullvotes: 39462
 blankvotes: 46738
 candidatures:
-- id: PSC-PSOE
+- id: PSOE
   votes: 727220
-  name: PARTIT DELS SOCIALISTES DE CATALUNYA
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
   seats: 10
 - id: CiU
   votes: 710178
@@ -21,16 +21,15 @@ candidatures:
   seats: 9
 - id: PP
   votes: 547376
-  name: PARTIT POPULAR
+  name: PARTIDO POPULAR
   seats: 7
-- id: ICV-EUiA
+- id: IU-LV
   votes: 237327
-  name: 'INICIATIVA PER CATALUNYA VERDS - ESQUERRA UNIDA I ALTERNATIVA: L''ESQUERRA
-    PLURAL'
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
   seats: 3
-- id: ERC-RI.cat
+- id: ESQUERRA
   votes: 169601
-  name: ESQUERRA REPLUBLICANA DE CATALUNYA - CATALUNYA SÍ
+  name: ESQUERRA REPUBLICANA
   seats: 2
 - id: PxC
   votes: 53142
@@ -38,11 +37,11 @@ candidatures:
   seats: 0
 - id: Eb
   votes: 40054
-  name: ESCONS EN BLANC
+  name: ESCAÑOS EN BLANCO
   seats: 0
 - id: UPyD
   votes: 33111
-  name: UNION PROGRESO Y DEMOCRÁCIA
+  name: UNIÓN PROGRESO Y DEMOCRACIA
   seats: 0
 - id: PACMA
   votes: 18638
@@ -52,11 +51,11 @@ candidatures:
   votes: 17393
   name: PIRATES DE CATALUNYA
   seats: 0
-- id: ANTICAPITALISTES
+- id: ANTICAPITALISTAS
   votes: 11346
-  name: ANTICAPITALISTES
+  name: ANTICAPITALISTAS
   seats: 0
 - id: UCE
   votes: 3341
-  name: UNIFICACION COMUNISTA DE ESPAÑA
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
   seats: 0

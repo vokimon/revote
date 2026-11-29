@@ -1,0 +1,45 @@
+name: congresoMurcia-1996-03-03
+call: congreso
+circumscription: Murcia
+date: '1996-03-03'
+real: true
+seats: 9
+threshold_percent: 3
+census: 860305
+participation: 705443
+abstention: 154862
+nullvotes: 3251
+blankvotes: 5516
+candidatures:
+- id: PP
+  votes: 350337
+  name: PARTIDO POPULAR
+  seats: 5
+- id: PSOE
+  votes: 266738
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: IU
+  votes: 73961
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: UC
+  votes: 1916
+  name: UNION CENTRISTA
+  seats: 0
+- id: NR
+  votes: 1452
+  name: NUEVA REGION
+  seats: 0
+- id: PRT
+  votes: 892
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: AUN
+  votes: 711
+  name: ALIANZA POR LA UNIDAD NACIONAL
+  seats: 0
+- id: FEA
+  votes: 669
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0

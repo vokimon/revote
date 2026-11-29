@@ -1,0 +1,89 @@
+name: congresoLugo-1989-10-29
+call: congreso
+circumscription: Lugo
+date: '1989-10-29'
+real: true
+seats: 5
+threshold_percent: 3
+census: 334434
+participation: 203253
+abstention: 131181
+nullvotes: 1396
+blankvotes: 1382
+candidatures:
+- id: PP
+  votes: 92374
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 63404
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CG
+  votes: 14040
+  name: COALICION GALEGA
+  seats: 0
+- id: CDS
+  votes: 12371
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: BNG
+  votes: 5650
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 3999
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PSG-EG
+  votes: 2582
+  name: PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA
+  seats: 0
+- id: LV-LV
+  votes: 1790
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: PNG-PG
+  votes: 1223
+  name: PARTIDO NACIONALISTA GALEGO-PARTIDO GALEGUISTA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 1017
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PST
+  votes: 509
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 372
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PH
+  votes: 210
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PORE
+  votes: 198
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: FPG
+  votes: 195
+  name: FRENTE POPULAR GALEGA
+  seats: 0
+- id: AR
+  votes: 160
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PCPE
+  votes: 157
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 138
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PAS
+  votes: 86
+  name: PARTIU ASTURIANISTA
+  seats: 0

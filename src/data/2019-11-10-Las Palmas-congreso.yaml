@@ -1,0 +1,77 @@
+name: congresoLas Palmas-2019-11-10
+call: congreso
+circumscription: Las Palmas
+date: '2019-11-10'
+real: true
+seats: 8
+threshold_percent: 3
+census: 871728
+participation: 489354
+abstention: 382374
+nullvotes: 5426
+blankvotes: 3975
+candidatures:
+- id: PSOE
+  votes: 141078
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 103375
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS-IU
+  votes: 74648
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: VOX
+  votes: 64515
+  name: VOX
+  seats: 1
+- id: CCa-PNC-NC
+  votes: 48028
+  name: COALICIÓN CANARIA-NUEVA CANARIAS
+  seats: 1
+- id: Cs
+  votes: 28018
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: MÁS PAÍS-EQUO
+  votes: 8389
+  name: MÁS PAÍS-EQUO
+  seats: 0
+- id: PACMA
+  votes: 5796
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VERDES
+  votes: 1864
+  name: LOS VERDES
+  seats: 0
+- id: AHORA CANARIAS
+  votes: 1110
+  name: 'AHORA CANARIAS: Alternativa Nacionalista Canaria (ANC) y Unidad del Pueblo'
+  seats: 0
+- id: PCPE
+  votes: 728
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PDSJE
+  votes: 713
+  name: PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS
+  seats: 0
+- id: PUM+J
+  votes: 552
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 505
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: CONTIGO
+  votes: 358
+  name: CONTIGO SOMOS DEMOCRACIA
+  seats: 0
+- id: PH
+  votes: 276
+  name: PARTIDO HUMANISTA
+  seats: 0

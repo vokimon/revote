@@ -1,0 +1,65 @@
+name: congresoMurcia-1989-10-29
+call: congreso
+circumscription: Murcia
+date: '1989-10-29'
+real: true
+seats: 9
+threshold_percent: 3
+census: 753980
+participation: 559824
+abstention: 194156
+nullvotes: 3741
+blankvotes: 2640
+candidatures:
+- id: PSOE
+  votes: 256107
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: PP
+  votes: 166712
+  name: PARTIDO POPULAR
+  seats: 3
+- id: CDS
+  votes: 57634
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: IU
+  votes: 51105
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 6253
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LVE
+  votes: 3905
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: LV-LV
+  votes: 3589
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: PST
+  votes: 2963
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCPE
+  votes: 1602
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PTE-UC
+  votes: 1557
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: FE-JONS
+  votes: 836
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 633
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AR
+  votes: 547
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0

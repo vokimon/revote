@@ -1,0 +1,53 @@
+name: congresoÁvila-1982-10-28
+call: congreso
+circumscription: Ávila
+date: '1982-10-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 138655
+participation: 114016
+abstention: 24639
+nullvotes: 2384
+blankvotes: 557
+candidatures:
+- id: AP-PDP
+  votes: 37193
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: PSOE
+  votes: 34142
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CDS
+  votes: 25000
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: UCD
+  votes: 11218
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PCE
+  votes: 1947
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 581
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 414
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PCE (M-L)
+  votes: 300
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: CUC
+  votes: 153
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: UCE
+  votes: 127
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0

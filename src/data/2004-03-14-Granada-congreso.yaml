@@ -1,0 +1,85 @@
+name: congresoGranada-2004-03-14
+call: congreso
+circumscription: Granada
+date: '2004-03-14'
+real: true
+seats: 7
+threshold_percent: 3
+census: 694304
+participation: 525722
+abstention: 168582
+nullvotes: 3300
+blankvotes: 8276
+candidatures:
+- id: PSOE
+  votes: 268870
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 193484
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 31227
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 14030
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PSA
+  votes: 2490
+  name: PARTIDO SOCIALISTA DE ANDALUCIA
+  seats: 0
+- id: CENB
+  votes: 682
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 480
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PH
+  votes: 418
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PFyV
+  votes: 415
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: PTPRE
+  votes: 390
+  name: PARTIDO DE LOS TRABAJADORES EN PRECARIO
+  seats: 0
+- id: PCPE
+  votes: 372
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: IR
+  votes: 244
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: DN
+  votes: 203
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PADE
+  votes: 201
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: FE de las JONS
+  votes: 190
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 170
+  name: LA FALANGE
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 167
+  name: ESPAÑA 2000
+  seats: 0
+- id: MSR
+  votes: 113
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

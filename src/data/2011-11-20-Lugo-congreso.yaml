@@ -1,0 +1,45 @@
+name: congresoLugo-2011-11-20
+call: congreso
+circumscription: Lugo
+date: '2011-11-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 350851
+participation: 220379
+abstention: 130472
+nullvotes: 3944
+blankvotes: 3628
+candidatures:
+- id: PP
+  votes: 121422
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 61357
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: BNG
+  votes: 19811
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU-LV
+  votes: 6603
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 2020
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 1054
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UCE
+  votes: 293
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0
+- id: C.XXI
+  votes: 247
+  name: CONVERXENCIA VINTEÚN
+  seats: 0

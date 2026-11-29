@@ -1,0 +1,61 @@
+name: congresoCáceres-1986-06-22
+call: congreso
+circumscription: Cáceres
+date: '1986-06-22'
+real: true
+seats: 5
+threshold_percent: 3
+census: 331480
+participation: 239529
+abstention: 91951
+nullvotes: 3197
+blankvotes: 1173
+candidatures:
+- id: PSOE
+  votes: 127040
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP-PL
+  votes: 65470
+  name: COALICION POPULAR
+  seats: 2
+- id: CDS
+  votes: 17324
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: EU
+  votes: 12483
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: IU
+  votes: 4796
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 3736
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 2166
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: POSI
+  votes: 638
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: FE-JONS
+  votes: 572
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UCE
+  votes: 551
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UPR
+  votes: 381
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: PCC
+  votes: 2
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

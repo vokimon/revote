@@ -1,0 +1,81 @@
+name: congresoAsturias-2004-03-14
+call: congreso
+circumscription: Asturias
+date: '2004-03-14'
+real: true
+seats: 8
+threshold_percent: 3
+census: 986352
+participation: 707557
+abstention: 278795
+nullvotes: 3902
+blankvotes: 14453
+candidatures:
+- id: PP
+  votes: 307977
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 305240
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: IU
+  votes: 59253
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 5013
+  name: LOS VERDES DE ASTURIES
+  seats: 0
+- id: PAS
+  votes: 4292
+  name: PARTIU ASTURIANISTA
+  seats: 0
+- id: AA
+  votes: 1970
+  name: ANDECHA ASTUR
+  seats: 0
+- id: CENB
+  votes: 1348
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: IAS
+  votes: 854
+  name: IZQUIERDA ASTURIANA
+  seats: 0
+- id: PCPE
+  votes: 798
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: CDS
+  votes: 582
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PH
+  votes: 415
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: IR
+  votes: 377
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: DN
+  votes: 254
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 253
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: MSR
+  votes: 216
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: FE
+  votes: 181
+  name: LA FALANGE
+  seats: 0
+- id: FA
+  votes: 179
+  name: FALANGE AUTENTICA
+  seats: 0

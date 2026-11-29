@@ -1,0 +1,45 @@
+name: congresoBadajoz-2011-11-20
+call: congreso
+circumscription: Badajoz
+date: '2011-11-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 557468
+participation: 414102
+abstention: 143366
+nullvotes: 5260
+blankvotes: 4832
+candidatures:
+- id: PP
+  votes: 207068
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 153692
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU-LV
+  votes: 24344
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 14174
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 1801
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 1371
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 986
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: CEx
+  votes: 574
+  name: CONVERGENCIA POR EXTREMADURA
+  seats: 0

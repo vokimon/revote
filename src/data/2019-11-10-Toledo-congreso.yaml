@@ -1,0 +1,53 @@
+name: congresoToledo-2019-11-10
+call: congreso
+circumscription: Toledo
+date: '2019-11-10'
+real: true
+seats: 6
+threshold_percent: 3
+census: 525752
+participation: 368619
+abstention: 157133
+nullvotes: 5145
+blankvotes: 2661
+candidatures:
+- id: PSOE
+  votes: 116282
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 94378
+  name: PARTIDO POPULAR
+  seats: 2
+- id: VOX
+  votes: 86049
+  name: VOX
+  seats: 2
+- id: PODEMOS-IU
+  votes: 34837
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 24871
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 2680
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 661
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 556
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 282
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCTE
+  votes: 217
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

@@ -1,0 +1,45 @@
+name: congresoHuesca-1996-03-03
+call: congreso
+circumscription: Huesca
+date: '1996-03-03'
+real: true
+seats: 3
+threshold_percent: 3
+census: 176510
+participation: 136633
+abstention: 39877
+nullvotes: 883
+blankvotes: 1980
+candidatures:
+- id: PP
+  votes: 61900
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 55766
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 10230
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CHA
+  votes: 4571
+  name: CHUNTA ARAGONESISTA
+  seats: 0
+- id: SOS
+  votes: 727
+  name: SOS NATURALEZA
+  seats: 0
+- id: UC
+  votes: 294
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRT
+  votes: 167
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 115
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0

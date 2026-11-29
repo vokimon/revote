@@ -1,0 +1,53 @@
+name: congresoSoria-2000-03-12
+call: congreso
+circumscription: Soria
+date: '2000-03-12'
+real: true
+seats: 3
+threshold_percent: 3
+census: 79525
+participation: 55114
+abstention: 24411
+nullvotes: 588
+blankvotes: 1527
+candidatures:
+- id: PP
+  votes: 31883
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE-PROGR.
+  votes: 17436
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 1
+- id: IU
+  votes: 2363
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UC-CDS
+  votes: 709
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: TC-PNC
+  votes: 237
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PLN
+  votes: 112
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: URCL
+  votes: 109
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: PADE
+  votes: 57
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: FE
+  votes: 53
+  name: LA FALANGE
+  seats: 0
+- id: ES2000
+  votes: 40
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0

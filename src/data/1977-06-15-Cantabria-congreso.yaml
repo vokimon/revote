@@ -1,0 +1,61 @@
+name: congresoCantabria-1977-06-15
+call: congreso
+circumscription: Cantabria
+date: '1977-06-15'
+real: true
+seats: 5
+threshold_percent: 3
+census: 327008
+participation: 263997
+abstention: 63011
+nullvotes: 7591
+blankvotes: 391
+candidatures:
+- id: UCD
+  votes: 102719
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 67611
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AP
+  votes: 36598
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: PCE
+  votes: 13971
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSOE-H
+  votes: 8914
+  name: P. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: PSP-US
+  votes: 6923
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: FDC-EDC
+  votes: 5930
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: PSDE
+  votes: 3786
+  name: PARTIDO SOCIALISTA DEMOCRATICO ESPAÑOL
+  seats: 0
+- id: AN18
+  votes: 3582
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: AET
+  votes: 2551
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: FJONSA
+  votes: 1797
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: FDI
+  votes: 1633
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0

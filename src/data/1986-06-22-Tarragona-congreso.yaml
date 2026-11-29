@@ -1,0 +1,73 @@
+name: congresoTarragona-1986-06-22
+call: congreso
+circumscription: Tarragona
+date: '1986-06-22'
+real: true
+seats: 5
+threshold_percent: 3
+census: 407883
+participation: 281176
+abstention: 126707
+nullvotes: 3392
+blankvotes: 1351
+candidatures:
+- id: PSOE
+  votes: 105261
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CIU
+  votes: 88278
+  name: CONVERGENCIA I UNIO
+  seats: 2
+- id: AP-PDP-PL
+  votes: 43499
+  name: COALICION POPULAR
+  seats: 1
+- id: CDS
+  votes: 11376
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 10788
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: ERC
+  votes: 7240
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: PCC
+  votes: 2899
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0
+- id: AV
+  votes: 2603
+  name: LISTA ALTERNATIVA VERDE
+  seats: 0
+- id: PST
+  votes: 1218
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: MUC
+  votes: 1196
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PSDC
+  votes: 689
+  name: PARTIT SOCIALDEMOCRATA DE CATALUNYA
+  seats: 0
+- id: UCE
+  votes: 457
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PORE
+  votes: 349
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 293
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UPR
+  votes: 287
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0

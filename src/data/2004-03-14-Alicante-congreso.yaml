@@ -1,0 +1,97 @@
+name: congresoAlicante-2004-03-14
+call: congreso
+circumscription: Alicante
+date: '2004-03-14'
+real: true
+seats: 11
+threshold_percent: 3
+census: 1154729
+participation: 895123
+abstention: 259606
+nullvotes: 5601
+blankvotes: 12342
+candidatures:
+- id: PP
+  votes: 434812
+  name: PARTIDO POPULAR
+  seats: 6
+- id: PSOE
+  votes: 374631
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: IU
+  votes: 34774
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV-E
+  votes: 8235
+  name: LOS VERDES-ECOPACIFISTAS
+  seats: 0
+- id: BLOC-EV
+  votes: 7384
+  name: BLOC NACIONALISTA VALENCIA-ESQUERRA VERDA
+  seats: 0
+- id: P.CANNABIS
+  votes: 5463
+  name: PART. CANNABIS POR LA LEGALIZACION Y NORMALIZACION
+  seats: 0
+- id: ERC
+  votes: 2791
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: CDS
+  votes: 1694
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: CENB
+  votes: 1513
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PCPE
+  votes: 966
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PFyV
+  votes: 798
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: DN
+  votes: 782
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PH
+  votes: 674
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE de las JONS
+  votes: 477
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FA
+  votes: 462
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 383
+  name: ESPAÑA 2000
+  seats: 0
+- id: PADE
+  votes: 341
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: FE
+  votes: 299
+  name: LA FALANGE
+  seats: 0
+- id: PRF
+  votes: 289
+  name: PARTIDO REPUBLICANO
+  seats: 0
+- id: UCL
+  votes: 248
+  name: UNION CENTRISTA LIBERAL
+  seats: 0
+- id: MSR
+  votes: 164
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

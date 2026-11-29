@@ -1,0 +1,61 @@
+name: congresoBurgos-1977-06-15
+call: congreso
+circumscription: Burgos
+date: '1977-06-15'
+real: true
+seats: 4
+threshold_percent: 3
+census: 238885
+participation: 189485
+abstention: 49400
+nullvotes: 3184
+blankvotes: 743
+candidatures:
+- id: UCD
+  votes: 89363
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 44388
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AP
+  votes: 28707
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PSP-US
+  votes: 5870
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: PCE
+  votes: 4765
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FDI
+  votes: 3172
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: FDC-EDC
+  votes: 3012
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: RSE
+  votes: 1881
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0
+- id: AET
+  votes: 1552
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: AN18
+  votes: 1366
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: ASDCI
+  votes: 866
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: ANEPA-CP
+  votes: 616
+  name: ASOC.NAL. PARA EL ESTUDIO DE PROBLEMAS ACTUALES
+  seats: 0

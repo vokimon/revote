@@ -1,0 +1,53 @@
+name: congresoSanta Cruz de Tenerife-2016-06-26
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '2016-06-26'
+real: true
+seats: 7
+threshold_percent: 3
+census: 833373
+participation: 481925
+abstention: 351448
+nullvotes: 5259
+blankvotes: 2783
+candidatures:
+- id: PP
+  votes: 163129
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 101120
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 85178
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: CCa-PNC
+  votes: 60271
+  name: COALICIÓN CANARIA-PARTIDO NACIONALISTA CANARIO
+  seats: 1
+- id: C's
+  votes: 52576
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PACMA
+  votes: 8243
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1417
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: JXC
+  votes: 653
+  name: JUNTOS POR CANARIAS
+  seats: 0
+- id: PCPE
+  votes: 649
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: EB
+  votes: 647
+  name: ESCAÑOS EN BLANCO
+  seats: 0

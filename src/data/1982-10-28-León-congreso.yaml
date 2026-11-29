@@ -1,0 +1,73 @@
+name: congresoLeón-1982-10-28
+call: congreso
+circumscription: León
+date: '1982-10-28'
+real: true
+seats: 6
+threshold_percent: 3
+census: 397470
+participation: 306217
+abstention: 91253
+nullvotes: 8484
+blankvotes: 1899
+candidatures:
+- id: PSOE
+  votes: 133206
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP
+  votes: 94506
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: UCD
+  votes: 46170
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: CDS
+  votes: 8052
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 5856
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PREPAL
+  votes: 1912
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: PDB
+  votes: 1454
+  name: PARTIDO DE EL BIERZO
+  seats: 0
+- id: PST
+  votes: 1276
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 1106
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: CUC
+  votes: 616
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: UCE
+  votes: 565
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 445
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: LC (COSI)
+  votes: 313
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0
+- id: MFE
+  votes: 295
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: LCR-MC
+  votes: 62
+  name: COALICION ELECTORAL IZQUIERDA COMUNISTA
+  seats: 0

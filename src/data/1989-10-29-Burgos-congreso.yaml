@@ -1,0 +1,57 @@
+name: congresoBurgos-1989-10-29
+call: congreso
+circumscription: Burgos
+date: '1989-10-29'
+real: true
+seats: 4
+threshold_percent: 3
+census: 284903
+participation: 205903
+abstention: 79000
+nullvotes: 2395
+blankvotes: 2398
+candidatures:
+- id: PP
+  votes: 88446
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 65811
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CDS
+  votes: 21973
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 16010
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LVE
+  votes: 3544
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 2202
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PST
+  votes: 1244
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 613
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PCPE
+  votes: 487
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 391
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 389
+  name: PARTIDO HUMANISTA
+  seats: 0

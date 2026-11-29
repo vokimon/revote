@@ -1,0 +1,77 @@
+name: congresoCádiz-2004-03-14
+call: congreso
+circumscription: Cádiz
+date: '2004-03-14'
+real: true
+seats: 9
+threshold_percent: 3
+census: 927177
+participation: 648216
+abstention: 278961
+nullvotes: 4577
+blankvotes: 11634
+candidatures:
+- id: PSOE
+  votes: 326152
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: PP
+  votes: 216416
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 38611
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 33592
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PSA
+  votes: 9975
+  name: PARTIDO SOCIALISTA DE ANDALUCIA
+  seats: 0
+- id: PTPRE
+  votes: 1355
+  name: PARTIDO DE LOS TRABAJADORES EN PRECARIO
+  seats: 0
+- id: CENB
+  votes: 1089
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: A
+  votes: 739
+  name: ASAMBLEA DE ANDALUCIA
+  seats: 0
+- id: PH
+  votes: 713
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: IR
+  votes: 670
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: CDS
+  votes: 536
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PPCr
+  votes: 500
+  name: PARTIDO POSITIVISTA CRISTIANO
+  seats: 0
+- id: FE de las JONS
+  votes: 494
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: DN
+  votes: 477
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE
+  votes: 377
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 309
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

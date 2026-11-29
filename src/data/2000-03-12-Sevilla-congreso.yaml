@@ -1,0 +1,89 @@
+name: congresoSevilla-2000-03-12
+call: congreso
+circumscription: Sevilla
+date: '2000-03-12'
+real: true
+seats: 13
+threshold_percent: 3
+census: 1401582
+participation: 977512
+abstention: 424070
+nullvotes: 6012
+blankvotes: 16727
+candidatures:
+- id: PSOE-PROGR.
+  votes: 476277
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 7
+- id: PP
+  votes: 339879
+  name: PARTIDO POPULAR
+  seats: 5
+- id: IU
+  votes: 80455
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PA
+  votes: 49342
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: IA
+  votes: 1431
+  name: IZQUIERDA ANDALUZA
+  seats: 0
+- id: FE
+  votes: 939
+  name: LA FALANGE
+  seats: 0
+- id: POSI
+  votes: 921
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: GIL
+  votes: 871
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: PCPE
+  votes: 762
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 607
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: NA
+  votes: 511
+  name: NACION ANDALUZA
+  seats: 0
+- id: VDPA
+  votes: 493
+  name: VOZ DEL PUEBLO ANDALUZ
+  seats: 0
+- id: PLN
+  votes: 489
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: A
+  votes: 368
+  name: ASAMBLEA DE ANDALUCIA
+  seats: 0
+- id: UC-CDS
+  votes: 364
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: AR
+  votes: 303
+  name: ACCION REPUBLICANA
+  seats: 0
+- id: ES2000
+  votes: 283
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0
+- id: PADE
+  votes: 240
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: FEI-FE 2000
+  votes: 238
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-FALANGE 2000
+  seats: 0

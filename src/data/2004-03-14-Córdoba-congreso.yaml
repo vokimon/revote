@@ -1,0 +1,77 @@
+name: congresoCórdoba-2004-03-14
+call: congreso
+circumscription: Córdoba
+date: '2004-03-14'
+real: true
+seats: 7
+threshold_percent: 3
+census: 633155
+participation: 497087
+abstention: 136068
+nullvotes: 3096
+blankvotes: 8256
+candidatures:
+- id: PSOE
+  votes: 246324
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 166665
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 47908
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 19648
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PSA
+  votes: 1558
+  name: PARTIDO SOCIALISTA DE ANDALUCIA
+  seats: 0
+- id: CENB
+  votes: 736
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: A
+  votes: 456
+  name: ASAMBLEA DE ANDALUCIA
+  seats: 0
+- id: PFyV
+  votes: 413
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: CDS
+  votes: 390
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PH
+  votes: 390
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: IR
+  votes: 356
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PADE
+  votes: 227
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: DN
+  votes: 190
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 179
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 161
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 134
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

@@ -1,0 +1,69 @@
+name: congresoTarragona-2019-11-10
+call: congreso
+circumscription: Tarragona
+date: '2019-11-10'
+real: true
+seats: 6
+threshold_percent: 3
+census: 574866
+participation: 388088
+abstention: 186778
+nullvotes: 2669
+blankvotes: 2715
+candidatures:
+- id: ERC-SOBIRANISTES
+  votes: 98782
+  name: ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES
+  seats: 2
+- id: PSOE
+  votes: 73641
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: JxCAT-JUNTS
+  votes: 51461
+  name: JUNTS PER CATALUNYA-JUNTS
+  seats: 1
+- id: ECP-GUANYEM EL CANVI
+  votes: 46644
+  name: EN COMÚ PODEM-GUANYEM EL CANVI
+  seats: 1
+- id: VOX
+  votes: 31124
+  name: VOX
+  seats: 0
+- id: PP
+  votes: 29923
+  name: PARTIDO POPULAR
+  seats: 0
+- id: Cs
+  votes: 22814
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: CUP-PR
+  votes: 22129
+  name: CANDIDATURA D'UNITAT POPULAR-PER LA RUPTURA
+  seats: 0
+- id: PACMA
+  votes: 4588
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 533
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 351
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: IZQP
+  votes: 343
+  name: IZQUIERDA EN POSITIVO
+  seats: 0
+- id: PCTE
+  votes: 191
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PCPE
+  votes: 180
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

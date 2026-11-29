@@ -1,0 +1,49 @@
+name: congresoLa Rioja-2011-11-20
+call: congreso
+circumscription: La Rioja
+date: '2011-11-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 242800
+participation: 176707
+abstention: 66093
+nullvotes: 2797
+blankvotes: 2793
+candidatures:
+- id: PP
+  votes: 95124
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 54066
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: UPyD
+  votes: 10367
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: IU-LV
+  votes: 7995
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: EQUO
+  votes: 1626
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 779
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 686
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 380
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UCE
+  votes: 94
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

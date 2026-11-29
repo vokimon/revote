@@ -1,0 +1,53 @@
+name: congresoToledo-2015-12-20
+call: congreso
+circumscription: Toledo
+date: '2015-12-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 518838
+participation: 390379
+abstention: 128459
+nullvotes: 4881
+blankvotes: 2325
+candidatures:
+- id: PP
+  votes: 149442
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 106988
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: C's
+  votes: 53199
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PODEMOS
+  votes: 52587
+  name: PODEMOS
+  seats: 1
+- id: IU-UPeC
+  votes: 13590
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 3039
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 1901
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 1509
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 612
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 306
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

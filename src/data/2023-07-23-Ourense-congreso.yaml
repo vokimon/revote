@@ -1,0 +1,57 @@
+name: congresoOurense-2023-07-23
+call: congreso
+circumscription: Ourense
+date: '2023-07-23'
+real: true
+seats: 4
+threshold_percent: 3
+census: 355765
+participation: 188065
+abstention: 167700
+nullvotes: 1794
+blankvotes: 1109
+candidatures:
+- id: PP
+  votes: 93182
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 56035
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: B.N.G.
+  votes: 15317
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: SUMAR
+  votes: 10171
+  name: SUMAR
+  seats: 0
+- id: VOX
+  votes: 9080
+  name: VOX
+  seats: 0
+- id: PACMA
+  votes: 700
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 182
+  name: FRENTE OBRERO
+  seats: 0
+- id: CCD
+  votes: 153
+  name: COALICIÓN DE CENTRO DEMOCRÁTICO
+  seats: 0
+- id: PUM+J
+  votes: 144
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 101
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO
+  votes: 97
+  name: RECORTES CERO
+  seats: 0

@@ -1,0 +1,49 @@
+name: congresoBadajoz-1986-06-22
+call: congreso
+circumscription: Badajoz
+date: '1986-06-22'
+real: true
+seats: 6
+threshold_percent: 3
+census: 497559
+participation: 370461
+abstention: 127098
+nullvotes: 4340
+blankvotes: 1955
+candidatures:
+- id: PSOE
+  votes: 209621
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AP-PDP-PL
+  votes: 95566
+  name: COALICION POPULAR
+  seats: 2
+- id: CDS
+  votes: 31110
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 18727
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: EU
+  votes: 3608
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: MUC
+  votes: 2125
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PRD
+  votes: 2023
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: UCE
+  votes: 1100
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCC
+  votes: 286
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

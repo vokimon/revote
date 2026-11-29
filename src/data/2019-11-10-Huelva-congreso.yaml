@@ -1,0 +1,61 @@
+name: congresoHuelva-2019-11-10
+call: congreso
+circumscription: Huelva
+date: '2019-11-10'
+real: true
+seats: 5
+threshold_percent: 3
+census: 399019
+participation: 255329
+abstention: 143690
+nullvotes: 4648
+blankvotes: 3345
+candidatures:
+- id: PSOE
+  votes: 91656
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: VOX
+  votes: 52485
+  name: VOX
+  seats: 1
+- id: PP
+  votes: 49452
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PODEMOS-IU
+  votes: 30389
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 18382
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 2535
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: AxSÍ
+  votes: 856
+  name: ANDALUCÍA POR SÍ
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 495
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCOE
+  votes: 464
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PUM+J
+  votes: 351
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCPE
+  votes: 159
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCTE
+  votes: 112
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

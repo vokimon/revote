@@ -1,0 +1,69 @@
+name: congresoCastellón-1982-10-28
+call: congreso
+circumscription: Castellón
+date: '1982-10-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 314300
+participation: 270118
+abstention: 44182
+nullvotes: 7736
+blankvotes: 1089
+candidatures:
+- id: PSOE
+  votes: 130200
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP
+  votes: 73826
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: UCD
+  votes: 33547
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PCE
+  votes: 8280
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CDS
+  votes: 7100
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: FN
+  votes: 2777
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: EUPV
+  votes: 1967
+  name: ESQUERRA UNIDA DEL PAIS VALENCIA
+  seats: 0
+- id: UPV
+  votes: 1589
+  name: UNITAT DEL POBLE VALENCIA
+  seats: 0
+- id: PST
+  votes: 915
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: LC (COSI)
+  votes: 299
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0
+- id: PCE (M-L)
+  votes: 252
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: UCE
+  votes: 240
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-I
+  votes: 177
+  name: FALANGE ESPAÑOLA INDEPENDIENTE
+  seats: 0
+- id: MFE
+  votes: 124
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0

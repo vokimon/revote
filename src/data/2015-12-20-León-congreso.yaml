@@ -1,0 +1,65 @@
+name: congresoLeón-2015-12-20
+call: congreso
+circumscription: León
+date: '2015-12-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 442375
+participation: 295812
+abstention: 146563
+nullvotes: 3411
+blankvotes: 2943
+candidatures:
+- id: PP
+  votes: 104077
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 74128
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS
+  votes: 51441
+  name: PODEMOS
+  seats: 1
+- id: C's
+  votes: 37902
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: IU-UPeC
+  votes: 13997
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: UPYD
+  votes: 2047
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 1838
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: CRA
+  votes: 1032
+  name: CIUDADANOS RURALES AGRUPADOS
+  seats: 0
+- id: PREPAL
+  votes: 922
+  name: PARTIDO REGIONALISTA DEL PAÍS LEONES
+  seats: 0
+- id: VOX
+  votes: 745
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 534
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CE
+  votes: 482
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: DN
+  votes: 313
+  name: DEMOCRACIA NACIONAL
+  seats: 0

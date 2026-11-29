@@ -1,0 +1,97 @@
+name: congresoMálaga-2008-03-09
+call: congreso
+circumscription: Málaga
+date: '2008-03-09'
+real: true
+seats: 10
+threshold_percent: 3
+census: 1077550
+participation: 768877
+abstention: 308673
+nullvotes: 4557
+blankvotes: 8052
+candidatures:
+- id: P.S.O.E.
+  votes: 359046
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: P.P.
+  votes: 328314
+  name: PARTIDO POPULAR
+  seats: 5
+- id: I.U.
+  votes: 38716
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CA
+  votes: 11177
+  name: COALICION ANDALUCISTA
+  seats: 0
+- id: UPyD
+  votes: 7327
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 3251
+  name: LOS VERDES
+  seats: 0
+- id: PACMA
+  votes: 1308
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C's
+  votes: 1224
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: RCN-NOK
+  votes: 1155
+  name: REPRESENTACION CANNABICA NAVARRA
+  seats: 0
+- id: P.S.D.
+  votes: 977
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: P.C.P.E.
+  votes: 702
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 641
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: D.N.
+  votes: 346
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PFyV
+  votes: 331
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: FE de las JONS
+  votes: 326
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 318
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: A.u.N.
+  votes: 272
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: E-2000
+  votes: 257
+  name: ESPAÑA 2000
+  seats: 0
+- id: F.A.
+  votes: 208
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: AES
+  votes: 195
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: FRENTE
+  votes: 177
+  name: FRENTE ESPAÑOL
+  seats: 0

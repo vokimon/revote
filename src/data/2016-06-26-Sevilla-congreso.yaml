@@ -1,0 +1,57 @@
+name: congresoSevilla-2016-06-26
+call: congreso
+circumscription: Sevilla
+date: '2016-06-26'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1531806
+participation: 1044851
+abstention: 486955
+nullvotes: 11739
+blankvotes: 9582
+candidatures:
+- id: PSOE
+  votes: 347470
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 299884
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PODEMOS-IU-EQUO
+  votes: 214663
+  name: UNIDOS PODEMOS
+  seats: 3
+- id: C's
+  votes: 138086
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PACMA
+  votes: 13389
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 2712
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 2146
+  name: VOX
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1950
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 1306
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCOE
+  votes: 1069
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: FE de las JONS
+  votes: 855
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

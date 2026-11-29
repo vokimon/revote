@@ -1,0 +1,57 @@
+name: congresoCiudad Real-1986-06-22
+call: congreso
+circumscription: Ciudad Real
+date: '1986-06-22'
+real: true
+seats: 5
+threshold_percent: 3
+census: 371443
+participation: 272674
+abstention: 98769
+nullvotes: 4034
+blankvotes: 1582
+candidatures:
+- id: PSOE
+  votes: 138568
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP-PL
+  votes: 86031
+  name: COALICION POPULAR
+  seats: 2
+- id: CDS
+  votes: 25128
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 9793
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 2161
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 1625
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: FE-JONS
+  votes: 1568
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PST
+  votes: 814
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 604
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UPR
+  votes: 422
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: POSI
+  votes: 344
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0

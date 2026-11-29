@@ -1,0 +1,109 @@
+name: congresoSanta Cruz de Tenerife-2008-03-09
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '2008-03-09'
+real: true
+seats: 7
+threshold_percent: 3
+census: 762221
+participation: 494904
+abstention: 267317
+nullvotes: 2673
+blankvotes: 3258
+candidatures:
+- id: P.S.O.E.
+  votes: 179622
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: P.P.
+  votes: 148501
+  name: PARTIDO POPULAR
+  seats: 2
+- id: CC-PNC
+  votes: 143526
+  name: COALICION CANARIA-PARTIDO NACIONALISTA CANARIO
+  seats: 2
+- id: I.U.
+  votes: 6940
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 2071
+  name: LOS VERDES
+  seats: 0
+- id: UPyD
+  votes: 1750
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LV-GV
+  votes: 1487
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: P.C.P.E.
+  votes: 646
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: ANC
+  votes: 641
+  name: ALTERNATIVA NACIONALISTA CANARIA
+  seats: 0
+- id: P.S.D.
+  votes: 470
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: CENB
+  votes: 468
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: UCPIC
+  votes: 464
+  name: UNION CIUDADANA PROGRESISTAS INDEPENDIENTES DE CANARIAS
+  seats: 0
+- id: PUM+J
+  votes: 442
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: MUPC
+  votes: 286
+  name: MOVIMIENTO POR LA UNIDAD DEL PUEBLO CANARIO
+  seats: 0
+- id: UNIDAD DEL PUEBLO
+  votes: 245
+  name: UNIDAD DEL PUEBLO
+  seats: 0
+- id: C.D.L.
+  votes: 208
+  name: CENTRO DEMOCRATICO LIBERAL
+  seats: 0
+- id: PH
+  votes: 205
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: D.N.
+  votes: 199
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PFyV
+  votes: 159
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: C's
+  votes: 158
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: AES
+  votes: 141
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: F.A.
+  votes: 134
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: FE de las JONS
+  votes: 125
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: FRENTE
+  votes: 85
+  name: FRENTE ESPAÑOL
+  seats: 0

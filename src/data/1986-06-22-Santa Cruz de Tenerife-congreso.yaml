@@ -1,0 +1,65 @@
+name: congresoSanta Cruz de Tenerife-1986-06-22
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '1986-06-22'
+real: true
+seats: 6
+threshold_percent: 3
+census: 495378
+participation: 324809
+abstention: 170569
+nullvotes: 5322
+blankvotes: 1029
+candidatures:
+- id: PSOE
+  votes: 127292
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AIC
+  votes: 58737
+  name: COALICION AGRUPACIONES INDEPENDIENTES DE CANARIAS
+  seats: 1
+- id: AP-PDP-PL
+  votes: 57646
+  name: COALICION POPULAR
+  seats: 1
+- id: CDS
+  votes: 39210
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: AC-INC
+  votes: 15499
+  name: ASAMBLEA CANARIA-IZQUIERDA NACIONALISTA CANARIA
+  seats: 0
+- id: IU
+  votes: 9312
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PST
+  votes: 3313
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PRD
+  votes: 2055
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: LV
+  votes: 1451
+  name: LOS VERDES
+  seats: 0
+- id: UCE
+  votes: 1280
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: VERDE
+  votes: 1088
+  name: VERTICE ESPAÑOL REIVINDICACION DESARROLL ECOLOGICO
+  seats: 0
+- id: POSI
+  votes: 815
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: FE-JONS
+  votes: 760
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

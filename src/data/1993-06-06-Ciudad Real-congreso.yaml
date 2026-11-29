@@ -1,0 +1,57 @@
+name: congresoCiudad Real-1993-06-06
+call: congreso
+circumscription: Ciudad Real
+date: '1993-06-06'
+real: true
+seats: 5
+threshold_percent: 3
+census: 373238
+participation: 301689
+abstention: 71549
+nullvotes: 2033
+blankvotes: 2055
+candidatures:
+- id: PSOE
+  votes: 146867
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 119123
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 21856
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 6383
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 1481
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 717
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 550
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: TC-PNC
+  votes: 187
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PLN
+  votes: 162
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: NPS
+  votes: 154
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PH
+  votes: 121
+  name: PARTIDO HUMANISTA
+  seats: 0

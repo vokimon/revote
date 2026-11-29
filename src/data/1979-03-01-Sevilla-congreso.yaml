@@ -1,0 +1,81 @@
+name: congresoSevilla-1979-03-01
+call: congreso
+circumscription: Sevilla
+date: '1979-03-01'
+real: true
+seats: 12
+threshold_percent: 3
+census: 978772
+participation: 698818
+abstention: 279954
+nullvotes: 6677
+blankvotes: 1051
+candidatures:
+- id: PSOE
+  votes: 203468
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: UCD
+  votes: 191099
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: PCE
+  votes: 110731
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 2
+- id: PSA-PA
+  votes: 101601
+  name: PARTIDO ANDALUCISTA
+  seats: 2
+- id: CD
+  votes: 32428
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PTE
+  votes: 27337
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 9225
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: OCEBR-UCE
+  votes: 4271
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: PSOE-H
+  votes: 3706
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: PCT
+  votes: 1134
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: ORT
+  votes: 1086
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: MC-OIC
+  votes: 1031
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: FJONSA
+  votes: 1029
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: POC
+  votes: 986
+  name: PARTIDO OBRERO Y CAMPESINO
+  seats: 0
+- id: LCR
+  votes: 774
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: IR
+  votes: 741
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PPROV
+  votes: 443
+  name: PARTIDO PROVERISTA
+  seats: 0

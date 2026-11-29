@@ -1,0 +1,61 @@
+name: congresoAsturias-2019-04-28
+call: congreso
+circumscription: Asturias
+date: '2019-04-28'
+real: true
+seats: 7
+threshold_percent: 3
+census: 974491
+participation: 633601
+abstention: 340890
+nullvotes: 6940
+blankvotes: 6858
+candidatures:
+- id: PSOE
+  votes: 207586
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 112180
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 107426
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: Cs
+  votes: 104688
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 72018
+  name: VOX
+  seats: 1
+- id: PACMA
+  votes: 6670
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PACT
+  votes: 4554
+  name: ACTÚA
+  seats: 0
+- id: PCTE
+  votes: 1359
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 1133
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: ANDECHA ASTUR
+  votes: 932
+  name: ANDECHA ASTUR
+  seats: 0
+- id: PUM+J
+  votes: 777
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PH
+  votes: 480
+  name: PARTIDO HUMANISTA
+  seats: 0

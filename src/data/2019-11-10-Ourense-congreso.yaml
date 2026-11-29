@@ -1,0 +1,53 @@
+name: congresoOurense-2019-11-10
+call: congreso
+circumscription: Ourense
+date: '2019-11-10'
+real: true
+seats: 4
+threshold_percent: 3
+census: 360302
+participation: 173598
+abstention: 186704
+nullvotes: 2127
+blankvotes: 1666
+candidatures:
+- id: PP
+  votes: 67580
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 56934
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-EU
+  votes: 13573
+  name: EN COMÚN-UNIDAS PODEMOS
+  seats: 0
+- id: VOX
+  votes: 13285
+  name: VOX
+  seats: 0
+- id: BNG
+  votes: 10256
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: Cs
+  votes: 6397
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1094
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 307
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 221
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCTE
+  votes: 158
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

@@ -1,0 +1,61 @@
+name: congresoLa Rioja-1979-03-01
+call: congreso
+circumscription: La Rioja
+date: '1979-03-01'
+real: true
+seats: 4
+threshold_percent: 3
+census: 186097
+participation: 136419
+abstention: 49678
+nullvotes: 1680
+blankvotes: 646
+candidatures:
+- id: UCD
+  votes: 64735
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 39245
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CD
+  votes: 18686
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PCE
+  votes: 4810
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 1569
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: ORT
+  votes: 1546
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE
+  votes: 1053
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: MC-OIC
+  votes: 982
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: PCARL
+  votes: 583
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: IR
+  votes: 462
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 274
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: PPROV
+  votes: 148
+  name: PARTIDO PROVERISTA
+  seats: 0

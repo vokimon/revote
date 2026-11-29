@@ -1,0 +1,57 @@
+name: congresoMurcia-1993-06-06
+call: congreso
+circumscription: Murcia
+date: '1993-06-06'
+real: true
+seats: 9
+threshold_percent: 3
+census: 809186
+participation: 659952
+abstention: 149234
+nullvotes: 3418
+blankvotes: 3433
+candidatures:
+- id: PP
+  votes: 310507
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 253324
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: IU
+  votes: 63717
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: CDS
+  votes: 14442
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 5085
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 1685
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARCOIRIS
+  votes: 1407
+  name: ARCOIRIS
+  seats: 0
+- id: ARM-ADE
+  votes: 1399
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: POR
+  votes: 686
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: PH
+  votes: 487
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 362
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0

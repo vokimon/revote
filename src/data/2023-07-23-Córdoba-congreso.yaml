@@ -1,0 +1,53 @@
+name: congresoCórdoba-2023-07-23
+call: congreso
+circumscription: Córdoba
+date: '2023-07-23'
+real: true
+seats: 6
+threshold_percent: 3
+census: 645288
+participation: 455564
+abstention: 189724
+nullvotes: 6962
+blankvotes: 4348
+candidatures:
+- id: PP
+  votes: 169976
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 144080
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: VOX
+  votes: 62526
+  name: VOX
+  seats: 1
+- id: SUMAR
+  votes: 61594
+  name: SUMAR
+  seats: 1
+- id: PACMA
+  votes: 2699
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: ESCAÑOS EN BLANCO
+  votes: 942
+  name: ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS
+  seats: 0
+- id: PCTE
+  votes: 746
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: FO
+  votes: 701
+  name: FRENTE OBRERO
+  seats: 0
+- id: PUM+J
+  votes: 598
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO
+  votes: 392
+  name: RECORTES CERO
+  seats: 0

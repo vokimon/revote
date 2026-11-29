@@ -1,0 +1,57 @@
+name: congresoSanta Cruz de Tenerife-1996-03-03
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '1996-03-03'
+real: true
+seats: 7
+threshold_percent: 3
+census: 627867
+participation: 420565
+abstention: 207302
+nullvotes: 1494
+blankvotes: 2098
+candidatures:
+- id: PSOE
+  votes: 144480
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 135701
+  name: PARTIDO POPULAR
+  seats: 2
+- id: CC
+  votes: 110080
+  name: COALICION CANARIA
+  seats: 2
+- id: IU
+  votes: 21867
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV-GV
+  votes: 1539
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: FREPIC
+  votes: 1071
+  name: FRENTE POPULAR POR LA INDEPENDENCIA DE CANARIAS
+  seats: 0
+- id: UC
+  votes: 808
+  name: UNION CENTRISTA
+  seats: 0
+- id: LVE
+  votes: 508
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: PCPE
+  votes: 415
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 261
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: LG
+  votes: 243
+  name: PARTIDO LA GENTE
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoA Coruña-2016-06-26
+call: congreso
+circumscription: A Coruña
+date: '2016-06-26'
+real: true
+seats: 8
+threshold_percent: 3
+census: 1087472
+participation: 651065
+abstention: 436407
+nullvotes: 7676
+blankvotes: 6693
+candidatures:
+- id: PP
+  votes: 257855
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PODEMOS-EN MAREA-ANOVA-EU
+  votes: 148566
+  name: EN MAREA
+  seats: 2
+- id: PSOE
+  votes: 139973
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: C's
+  votes: 60347
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: BNG-NÓS
+  votes: 19343
+  name: BNG-NÓS CANDIDATURA GALEGA
+  seats: 0
+- id: PACMA
+  votes: 6857
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1583
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: VOX
+  votes: 1026
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 754
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 392
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0

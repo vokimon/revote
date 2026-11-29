@@ -1,0 +1,69 @@
+name: congresoCórdoba-1982-10-28
+call: congreso
+circumscription: Córdoba
+date: '1982-10-28'
+real: true
+seats: 7
+threshold_percent: 3
+census: 513521
+participation: 434272
+abstention: 79249
+nullvotes: 8875
+blankvotes: 5264
+candidatures:
+- id: PSOE
+  votes: 243428
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: AP-PDP
+  votes: 90023
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: PCE
+  votes: 37555
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UCD
+  votes: 28414
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PSA-PA
+  votes: 9270
+  name: PARTIDO SOCIALISTA DE ANDALUCIA - PARTIDO ANDALUZ
+  seats: 0
+- id: CDS
+  votes: 5358
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PST
+  votes: 1886
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 1556
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PCOE
+  votes: 956
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: SE
+  votes: 489
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: CUC
+  votes: 473
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: UCE
+  votes: 285
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: LC (COSI)
+  votes: 265
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0
+- id: PCE (M-L)
+  votes: 175
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0

@@ -1,0 +1,61 @@
+name: congresoHuesca-2016-06-26
+call: congreso
+circumscription: Huesca
+date: '2016-06-26'
+real: true
+seats: 3
+threshold_percent: 3
+census: 173546
+participation: 118018
+abstention: 55528
+nullvotes: 1134
+blankvotes: 1204
+candidatures:
+- id: PP
+  votes: 42332
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 29915
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 22430
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 17934
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 909
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 487
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: VOX
+  votes: 399
+  name: VOX
+  seats: 0
+- id: ENTABAN
+  votes: 377
+  name: ENTABAN
+  seats: 0
+- id: PCPE
+  votes: 349
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UPyD
+  votes: 239
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 216
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: MAS
+  votes: 93
+  name: MOVIMIENTO ARAGONÉS SOCIAL
+  seats: 0

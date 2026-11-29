@@ -1,0 +1,61 @@
+name: congresoAlicante-2016-06-26
+call: congreso
+circumscription: Alicante
+date: '2016-06-26'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1253296
+participation: 882601
+abstention: 370695
+nullvotes: 7432
+blankvotes: 4838
+candidatures:
+- id: PP
+  votes: 329628
+  name: PARTIDO POPULAR
+  seats: 5
+- id: PODEMOS-COMPROMÍS-EUPV
+  votes: 193263
+  name: 'COMPROMÍS-PODEMOS-EUPV: A LA VALENCIANA'
+  seats: 3
+- id: PSOE
+  votes: 187484
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: C's
+  votes: 138517
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: PACMA
+  votes: 10632
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: CENTRO MODERADO
+  votes: 3011
+  name: LOS VERDES-ECOPACIFISTAS
+  seats: 0
+- id: VOX
+  votes: 2003
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 1961
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PCPE
+  votes: 1582
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1293
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: SOMVAL
+  votes: 554
+  name: SOM VALENCIANS
+  seats: 0
+- id: P-LIB
+  votes: 403
+  name: PARTIDO LIBERTARIO
+  seats: 0

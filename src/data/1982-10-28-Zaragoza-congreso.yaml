@@ -1,0 +1,65 @@
+name: congresoZaragoza-1982-10-28
+call: congreso
+circumscription: Zaragoza
+date: '1982-10-28'
+real: true
+seats: 8
+threshold_percent: 3
+census: 617130
+participation: 513450
+abstention: 103680
+nullvotes: 15448
+blankvotes: 3276
+candidatures:
+- id: PSOE
+  votes: 255402
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: AP-PDP
+  votes: 156800
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 3
+- id: UCD
+  votes: 34044
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 19918
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 16492
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSA
+  votes: 4119
+  name: PARTIDO SOCIALISTA DE ARAGON
+  seats: 0
+- id: PST
+  votes: 2952
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 2654
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: SE
+  votes: 667
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: CUC
+  votes: 665
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: UCE
+  votes: 497
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 469
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: LC (COSI)
+  votes: 47
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0

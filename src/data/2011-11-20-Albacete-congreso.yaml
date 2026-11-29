@@ -1,0 +1,53 @@
+name: congresoAlbacete-2011-11-20
+call: congreso
+circumscription: Albacete
+date: '2011-11-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 309456
+participation: 235515
+abstention: 73941
+nullvotes: 3193
+blankvotes: 3082
+candidatures:
+- id: PP
+  votes: 127995
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 69981
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU-LV
+  votes: 14324
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 11614
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 2077
+  name: EQUO
+  seats: 0
+- id: Eb
+  votes: 1153
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PACMA
+  votes: 921
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 597
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 386
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: CYD
+  votes: 192
+  name: FORO CENTRO Y DEMOCRACIA
+  seats: 0

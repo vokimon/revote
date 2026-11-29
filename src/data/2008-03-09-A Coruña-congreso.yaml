@@ -1,0 +1,81 @@
+name: congresoA Coruña-2008-03-09
+call: congreso
+circumscription: A Coruña
+date: '2008-03-09'
+real: true
+seats: 8
+threshold_percent: 3
+census: 1068433
+participation: 747463
+abstention: 320970
+nullvotes: 5232
+blankvotes: 8783
+candidatures:
+- id: P.P.
+  votes: 316688
+  name: PARTIDO POPULAR
+  seats: 4
+- id: P.S.O.E.
+  votes: 304398
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: B.N.G.
+  votes: 88830
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 1
+- id: I.U.
+  votes: 11669
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 4468
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LVE
+  votes: 1800
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: PACMA
+  votes: 1410
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.S.D.
+  votes: 1060
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: PUM+J
+  votes: 773
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: C's
+  votes: 496
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PH
+  votes: 381
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE de las JONS
+  votes: 341
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: D.N.
+  votes: 288
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PFyV
+  votes: 288
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: SAIn
+  votes: 287
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: AVE
+  votes: 144
+  name: ASAMBLEA DE VOTACION ELECTRONICA
+  seats: 0
+- id: AES
+  votes: 127
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

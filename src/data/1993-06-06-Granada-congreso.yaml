@@ -1,0 +1,73 @@
+name: congresoGranada-1993-06-06
+call: congreso
+circumscription: Granada
+date: '1993-06-06'
+real: true
+seats: 7
+threshold_percent: 3
+census: 613409
+participation: 466253
+abstention: 147156
+nullvotes: 1608
+blankvotes: 2167
+candidatures:
+- id: PSOE
+  votes: 229537
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 160955
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 50588
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 6978
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: CDS
+  votes: 5324
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 3687
+  name: LOS VERDES
+  seats: 0
+- id: PAP
+  votes: 1757
+  name: PARTIDO ANDALUZ DE PROGRESO
+  seats: 0
+- id: GIL
+  votes: 1034
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: LE
+  votes: 1006
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PCPE
+  votes: 550
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: ARM-ADE
+  votes: 480
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: FE-JONS
+  votes: 245
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PLN
+  votes: 132
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 114
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: NPS
+  votes: 111
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

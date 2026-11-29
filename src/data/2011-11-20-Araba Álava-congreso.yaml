@@ -1,0 +1,53 @@
+name: congresoAraba - Álava-2011-11-20
+call: congreso
+circumscription: Araba - Álava
+date: '2011-11-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 250743
+participation: 172154
+abstention: 78589
+nullvotes: 2729
+blankvotes: 1924
+candidatures:
+- id: PP
+  votes: 46034
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 39698
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AMAIUR
+  votes: 32439
+  name: AMAIUR
+  seats: 1
+- id: EAJ-PNV
+  votes: 31931
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: IU-LV
+  votes: 6917
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 4662
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 3574
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 1178
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 778
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: UCE
+  votes: 290
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

@@ -1,0 +1,89 @@
+name: congresoGipuzkoa-2008-03-09
+call: congreso
+circumscription: Gipuzkoa
+date: '2008-03-09'
+real: true
+seats: 6
+threshold_percent: 3
+census: 576501
+participation: 330773
+abstention: 245728
+nullvotes: 2958
+blankvotes: 7513
+candidatures:
+- id: P.S.O.E.
+  votes: 127840
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: EAJ-PNV
+  votes: 77903
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 2
+- id: P.P.
+  votes: 47858
+  name: PARTIDO POPULAR
+  seats: 1
+- id: EA
+  votes: 25455
+  name: EUSKO ALKARTASUNA
+  seats: 0
+- id: aralar
+  votes: 17332
+  name: ARALAR
+  seats: 0
+- id: I.U.
+  votes: 15812
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 2620
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 2003
+  name: LOS VERDES
+  seats: 0
+- id: PACMA
+  votes: 1089
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 642
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: PFyV
+  votes: 422
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: AMD
+  votes: 375
+  name: ALTERNATIVA MOTOR Y DEPORTES
+  seats: 0
+- id: P.C.
+  votes: 240
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: PH
+  votes: 203
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: C's
+  votes: 185
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: D.N.
+  votes: 131
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 85
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: AES
+  votes: 63
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: UCL
+  votes: 44
+  name: UNION CENTRISTA LIBERAL
+  seats: 0

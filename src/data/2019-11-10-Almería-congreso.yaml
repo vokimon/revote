@@ -1,0 +1,57 @@
+name: congresoAlmería-2019-11-10
+call: congreso
+circumscription: Almería
+date: '2019-11-10'
+real: true
+seats: 6
+threshold_percent: 3
+census: 502627
+participation: 305414
+abstention: 197213
+nullvotes: 2990
+blankvotes: 2661
+candidatures:
+- id: PSOE
+  votes: 89295
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: VOX
+  votes: 80714
+  name: VOX
+  seats: 2
+- id: PP
+  votes: 78072
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS-IU
+  votes: 24400
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 22835
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 2582
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 513
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PUM+J
+  votes: 371
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 360
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: AxSÍ
+  votes: 318
+  name: ANDALUCÍA POR SÍ
+  seats: 0
+- id: PCPE
+  votes: 303
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

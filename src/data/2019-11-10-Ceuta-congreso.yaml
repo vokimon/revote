@@ -1,0 +1,45 @@
+name: congresoCeuta-2019-11-10
+call: congreso
+circumscription: Ceuta
+date: '2019-11-10'
+real: true
+seats: 1
+threshold_percent: 3
+census: 62513
+participation: 33746
+abstention: 28767
+nullvotes: 351
+blankvotes: 324
+candidatures:
+- id: VOX
+  votes: 11752
+  name: VOX
+  seats: 1
+- id: PSOE
+  votes: 10455
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PP
+  votes: 7439
+  name: PARTIDO POPULAR
+  seats: 0
+- id: PODEMOS-IU
+  votes: 1300
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 1138
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: MDyC
+  votes: 819
+  name: MOVIMIENTO POR LA DIGNIDAD Y LA CIUDADANÍA DE CEUTA
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 125
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 43
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

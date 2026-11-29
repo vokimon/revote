@@ -1,0 +1,61 @@
+name: congresoHuelva-2011-11-20
+call: congreso
+circumscription: Huelva
+date: '2011-11-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 392755
+participation: 266788
+abstention: 125967
+nullvotes: 3281
+blankvotes: 3412
+candidatures:
+- id: PP
+  votes: 115651
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 106835
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU-LV
+  votes: 18532
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 9048
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PA
+  votes: 4992
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: EQUO
+  votes: 2001
+  name: EQUO
+  seats: 0
+- id: Eb
+  votes: 917
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PACMA
+  votes: 821
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 444
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 309
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: D.N.
+  votes: 296
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: RPS
+  votes: 249
+  name: REPUBLICANOS
+  seats: 0

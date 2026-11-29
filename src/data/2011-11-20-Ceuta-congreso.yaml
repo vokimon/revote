@@ -1,0 +1,45 @@
+name: congresoCeuta-2011-11-20
+call: congreso
+circumscription: Ceuta
+date: '2011-11-20'
+real: true
+seats: 1
+threshold_percent: 3
+census: 60723
+participation: 32282
+abstention: 28441
+nullvotes: 478
+blankvotes: 498
+candidatures:
+- id: PP
+  votes: 20968
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 6445
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: Caballas
+  votes: 1712
+  name: COALICION CABALLAS
+  seats: 0
+- id: UPyD
+  votes: 1061
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: IU-LV
+  votes: 576
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: LV-GV
+  votes: 293
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: PACMA
+  votes: 186
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 65
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

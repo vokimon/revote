@@ -1,0 +1,53 @@
+name: congresoJaén-1996-03-03
+call: congreso
+circumscription: Jaén
+date: '1996-03-03'
+real: true
+seats: 6
+threshold_percent: 3
+census: 507666
+participation: 424866
+abstention: 82800
+nullvotes: 2076
+blankvotes: 2639
+candidatures:
+- id: PSOE
+  votes: 205818
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 155947
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 49564
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 7200
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PCPE
+  votes: 461
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UC
+  votes: 354
+  name: UNION CENTRISTA
+  seats: 0
+- id: NA
+  votes: 236
+  name: NACION ANDALUZA
+  seats: 0
+- id: FEA
+  votes: 218
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PRT
+  votes: 182
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: PH
+  votes: 171
+  name: PARTIDO HUMANISTA
+  seats: 0

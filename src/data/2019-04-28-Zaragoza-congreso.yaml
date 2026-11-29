@@ -1,0 +1,65 @@
+name: congresoZaragoza-2019-04-28
+call: congreso
+circumscription: Zaragoza
+date: '2019-04-28'
+real: true
+seats: 7
+threshold_percent: 3
+census: 738231
+participation: 559859
+abstention: 178372
+nullvotes: 5452
+blankvotes: 4861
+candidatures:
+- id: PSOE
+  votes: 173557
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: Cs
+  votes: 115651
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PP
+  votes: 99527
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 77555
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: VOX
+  votes: 70663
+  name: VOX
+  seats: 1
+- id: PACMA
+  votes: 5469
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 2626
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 1428
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 749
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: FIA
+  votes: 658
+  name: FEDERACION DE LOS INDEPENDIENTES DE ARAGON
+  seats: 0
+- id: PYLN
+  votes: 621
+  name: PUYALON
+  seats: 0
+- id: PCTE
+  votes: 589
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PCPE
+  votes: 453
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

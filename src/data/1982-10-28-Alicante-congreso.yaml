@@ -1,0 +1,81 @@
+name: congresoAlicante-1982-10-28
+call: congreso
+circumscription: Alicante
+date: '1982-10-28'
+real: true
+seats: 9
+threshold_percent: 3
+census: 787709
+participation: 665188
+abstention: 122521
+nullvotes: 13805
+blankvotes: 2920
+candidatures:
+- id: PSOE
+  votes: 352632
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: AP-PDP
+  votes: 189040
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 3
+- id: UCD
+  votes: 46940
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PCE
+  votes: 26531
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CDS
+  votes: 16680
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PST
+  votes: 3656
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 3461
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: UPV
+  votes: 2414
+  name: UNITAT DEL POBLE VALENCIA
+  seats: 0
+- id: PCOE
+  votes: 1327
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: EUPV
+  votes: 1226
+  name: ESQUERRA UNIDA DEL PAIS VALENCIA
+  seats: 0
+- id: SE
+  votes: 863
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: MFE
+  votes: 713
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: UCE
+  votes: 688
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: LC (COSI)
+  votes: 636
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0
+- id: IR
+  votes: 610
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: CUC
+  votes: 602
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: PCE (M-L)
+  votes: 444
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0

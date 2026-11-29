@@ -1,0 +1,61 @@
+name: congresoGipuzkoa-2019-04-28
+call: congreso
+circumscription: Gipuzkoa
+date: '2019-04-28'
+real: true
+seats: 6
+threshold_percent: 3
+census: 583745
+participation: 414600
+abstention: 169145
+nullvotes: 2474
+blankvotes: 2422
+candidatures:
+- id: EAJ-PNV
+  votes: 119668
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 2
+- id: EH Bildu
+  votes: 96364
+  name: EUSKAL HERRIA BILDU
+  seats: 2
+- id: PSOE
+  votes: 77720
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 71296
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: PP
+  votes: 20797
+  name: PARTIDO POPULAR
+  seats: 0
+- id: Cs
+  votes: 11892
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: VOX
+  votes: 6783
+  name: VOX
+  seats: 0
+- id: PACMA
+  votes: 3171
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 678
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 593
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 429
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 313
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

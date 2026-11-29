@@ -1,0 +1,33 @@
+name: congresoMelilla-1996-03-03
+call: congreso
+circumscription: Melilla
+date: '1996-03-03'
+real: true
+seats: 1
+threshold_percent: 3
+census: 44415
+participation: 27514
+abstention: 16901
+nullvotes: 251
+blankvotes: 441
+candidatures:
+- id: PP
+  votes: 13788
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 11810
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: IU
+  votes: 950
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PNM
+  votes: 200
+  name: PARTIDO NACIONALISTA DE MELILLA
+  seats: 0
+- id: UC
+  votes: 74
+  name: UNION CENTRISTA
+  seats: 0

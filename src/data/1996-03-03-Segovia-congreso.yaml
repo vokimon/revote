@@ -1,0 +1,57 @@
+name: congresoSegovia-1996-03-03
+call: congreso
+circumscription: Segovia
+date: '1996-03-03'
+real: true
+seats: 3
+threshold_percent: 3
+census: 124291
+participation: 99726
+abstention: 24565
+nullvotes: 762
+blankvotes: 1514
+candidatures:
+- id: PP
+  votes: 54188
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 31903
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 8808
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UC
+  votes: 990
+  name: UNION CENTRISTA
+  seats: 0
+- id: LV-GV
+  votes: 840
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: TC-PNC
+  votes: 249
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: URCL
+  votes: 144
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: FEA
+  votes: 98
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PH
+  votes: 90
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PRT
+  votes: 84
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: CR
+  votes: 56
+  name: COALICION REPUBLICANA
+  seats: 0

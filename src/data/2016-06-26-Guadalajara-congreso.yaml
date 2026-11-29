@@ -1,0 +1,57 @@
+name: congresoGuadalajara-2016-06-26
+call: congreso
+circumscription: Guadalajara
+date: '2016-06-26'
+real: true
+seats: 3
+threshold_percent: 3
+census: 182408
+participation: 132903
+abstention: 49505
+nullvotes: 1365
+blankvotes: 822
+candidatures:
+- id: PP
+  votes: 52047
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 30282
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 23884
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: C's
+  votes: 21586
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1349
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VOX
+  votes: 541
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 413
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 245
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: FE de las JONS
+  votes: 206
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PCOE
+  votes: 126
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: SAIn
+  votes: 37
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0

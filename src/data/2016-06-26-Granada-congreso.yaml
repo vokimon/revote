@@ -1,0 +1,53 @@
+name: congresoGranada-2016-06-26
+call: congreso
+circumscription: Granada
+date: '2016-06-26'
+real: true
+seats: 7
+threshold_percent: 3
+census: 748579
+participation: 494171
+abstention: 254408
+nullvotes: 4631
+blankvotes: 3424
+candidatures:
+- id: PP
+  votes: 172721
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 151445
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 86975
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 66000
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PACMA
+  votes: 5228
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 1158
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 993
+  name: VOX
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 763
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 641
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: IZAR
+  votes: 192
+  name: IZQUIERDA ANTICAPITALISTA REVOLUCIONARIA
+  seats: 0

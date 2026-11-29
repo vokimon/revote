@@ -1,0 +1,53 @@
+name: congresoSegovia-1979-03-01
+call: congreso
+circumscription: Segovia
+date: '1979-03-01'
+real: true
+seats: 3
+threshold_percent: 3
+census: 111360
+participation: 84286
+abstention: 27074
+nullvotes: 1028
+blankvotes: 567
+candidatures:
+- id: UCD
+  votes: 49375
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 19216
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CD
+  votes: 5458
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PCE
+  votes: 3450
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PRE
+  votes: 2912
+  name: PARTIDO RURALISTA ESPAÑOL
+  seats: 0
+- id: UN
+  votes: 948
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: MC-OIC
+  votes: 532
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: PTE
+  votes: 306
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: ORT
+  votes: 299
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: FJONSA
+  votes: 195
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0

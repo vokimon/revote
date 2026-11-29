@@ -1,0 +1,77 @@
+name: congresoSalamanca-1993-06-06
+call: congreso
+circumscription: Salamanca
+date: '1993-06-06'
+real: true
+seats: 4
+threshold_percent: 3
+census: 298746
+participation: 236276
+abstention: 62470
+nullvotes: 1612
+blankvotes: 2775
+candidatures:
+- id: PP
+  votes: 114031
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 87578
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 15633
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 9041
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 2454
+  name: LOS VERDES
+  seats: 0
+- id: URCL
+  votes: 761
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: LE
+  votes: 679
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 569
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PREPAL
+  votes: 287
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: FE-JONS
+  votes: 169
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: NPS
+  votes: 157
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: TC-PNC
+  votes: 131
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PLN
+  votes: 113
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: UPL
+  votes: 110
+  name: UNION DEL PUEBLO LEONES
+  seats: 0
+- id: PH
+  votes: 93
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PB
+  votes: 83
+  name: PARTIDO DE EL BIERZO
+  seats: 0

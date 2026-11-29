@@ -1,0 +1,49 @@
+name: congresoCuenca-2016-06-26
+call: congreso
+circumscription: Cuenca
+date: '2016-06-26'
+real: true
+seats: 3
+threshold_percent: 3
+census: 157835
+participation: 117118
+abstention: 40717
+nullvotes: 1269
+blankvotes: 823
+candidatures:
+- id: PP
+  votes: 53004
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 34426
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 15263
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: C's
+  votes: 10868
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 785
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VOX
+  votes: 274
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 195
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 130
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 81
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

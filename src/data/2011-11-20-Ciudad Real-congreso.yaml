@@ -1,0 +1,57 @@
+name: congresoCiudad Real-2011-11-20
+call: congreso
+circumscription: Ciudad Real
+date: '2011-11-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 404764
+participation: 302605
+abstention: 102159
+nullvotes: 4264
+blankvotes: 4016
+candidatures:
+- id: PP
+  votes: 164776
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 95375
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU-LV
+  votes: 16116
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 13106
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 1517
+  name: EQUO
+  seats: 0
+- id: Eb
+  votes: 1225
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PACMA
+  votes: 836
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: CCD
+  votes: 469
+  name: CIUDADANOS DE CENTRO DEMOCRÁTICO
+  seats: 0
+- id: P.C.P.E.
+  votes: 423
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 381
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: UCE
+  votes: 101
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

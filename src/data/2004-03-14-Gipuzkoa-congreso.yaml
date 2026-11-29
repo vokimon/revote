@@ -1,0 +1,73 @@
+name: congresoGipuzkoa-2004-03-14
+call: congreso
+circumscription: Gipuzkoa
+date: '2004-03-14'
+real: true
+seats: 6
+threshold_percent: 3
+census: 581818
+participation: 422121
+abstention: 159697
+nullvotes: 49329
+blankvotes: 5509
+candidatures:
+- id: EAJ-PNV
+  votes: 115402
+  name: EUSKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 2
+- id: PSOE
+  votes: 98100
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 56904
+  name: PARTIDO POPULAR
+  seats: 1
+- id: EA
+  votes: 42971
+  name: EUSKO ALKARTASUNA
+  seats: 1
+- id: IU
+  votes: 28668
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: ARALAR-ZUTIK
+  votes: 22352
+  name: ARALAR-ZUTIK
+  seats: 0
+- id: PH
+  votes: 1155
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: IR
+  votes: 505
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: CDS
+  votes: 323
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: DN
+  votes: 249
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PC
+  votes: 208
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: MSR
+  votes: 161
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: FE de las JONS
+  votes: 115
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FA
+  votes: 100
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: FE
+  votes: 70
+  name: LA FALANGE
+  seats: 0

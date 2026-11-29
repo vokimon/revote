@@ -1,0 +1,61 @@
+name: congresoCórdoba-2019-04-28
+call: congreso
+circumscription: Córdoba
+date: '2019-04-28'
+real: true
+seats: 6
+threshold_percent: 3
+census: 648790
+participation: 480773
+abstention: 168017
+nullvotes: 7057
+blankvotes: 4755
+candidatures:
+- id: PSOE
+  votes: 163000
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 89203
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 79978
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 70427
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: VOX
+  votes: 56919
+  name: VOX
+  seats: 1
+- id: PACMA
+  votes: 4946
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PCOE
+  votes: 1233
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PCPA
+  votes: 816
+  name: PARTIDO COMUNISTA DEL PUEBLO ANDALUZ
+  seats: 0
+- id: EB
+  votes: 788
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 756
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 469
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 426
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

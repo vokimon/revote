@@ -1,0 +1,121 @@
+name: congresoAlicante-2008-03-09
+call: congreso
+circumscription: Alicante
+date: '2008-03-09'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1194069
+participation: 940191
+abstention: 253878
+nullvotes: 5878
+blankvotes: 7535
+candidatures:
+- id: P.P.
+  votes: 489831
+  name: PARTIDO POPULAR
+  seats: 7
+- id: P.S.O.E.
+  votes: 384156
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: I.U.
+  votes: 21087
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: BLOC-IDPV-EV-EE
+  votes: 6711
+  name: BLOC-INICIATIVA-VERDS
+  seats: 0
+- id: UPyD
+  votes: 6614
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EV-LV
+  votes: 3205
+  name: ELS VERDS-LOS VERDES
+  seats: 0
+- id: LV-GV
+  votes: 2263
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: ESQUERRA
+  votes: 1923
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: RCN-NOK
+  votes: 1837
+  name: REPRESENTACION CANNABICA NAVARRA
+  seats: 0
+- id: PACMA
+  votes: 1412
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.S.D.
+  votes: 1308
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: FE de las JONS
+  votes: 933
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: P.C.P.E.
+  votes: 708
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: C's
+  votes: 685
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: E-2000
+  votes: 601
+  name: ESPAÑA 2000
+  seats: 0
+- id: CENB
+  votes: 594
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PUM+J
+  votes: 586
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: C.D.L.
+  votes: 347
+  name: CENTRO DEMOCRATICO LIBERAL
+  seats: 0
+- id: PH
+  votes: 305
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: CVa
+  votes: 305
+  name: COALICIO VALENCIANA
+  seats: 0
+- id: F.A.
+  votes: 281
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: PFyV
+  votes: 265
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: O.N.V.
+  votes: 230
+  name: OPCIO NACIONALISTA VALENCIANA
+  seats: 0
+- id: Centristas PCTR
+  votes: 164
+  name: PARTIDO CENTRISTAS
+  seats: 0
+- id: A.u.N.
+  votes: 148
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: plRV
+  votes: 140
+  name: PER LA REPUBLICA VALENCIANA
+  seats: 0
+- id: AES
+  votes: 139
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

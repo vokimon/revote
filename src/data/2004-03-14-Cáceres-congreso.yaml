@@ -1,0 +1,77 @@
+name: congresoCáceres-2004-03-14
+call: congreso
+circumscription: Cáceres
+date: '2004-03-14'
+real: true
+seats: 4
+threshold_percent: 3
+census: 346760
+participation: 274549
+abstention: 72211
+nullvotes: 2123
+blankvotes: 3311
+candidatures:
+- id: PSOE
+  votes: 137654
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 118627
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 7569
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EU
+  votes: 2408
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: LV
+  votes: 1247
+  name: LOS VERDES DE EXTREMADURA
+  seats: 0
+- id: CDS
+  votes: 304
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: CENB
+  votes: 273
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PCPE
+  votes: 255
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PFyV
+  votes: 150
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: IR
+  votes: 120
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PH
+  votes: 114
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: DN
+  votes: 110
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 109
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FA
+  votes: 83
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: FE
+  votes: 52
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 40
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

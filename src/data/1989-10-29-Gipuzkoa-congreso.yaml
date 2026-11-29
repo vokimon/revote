@@ -1,0 +1,81 @@
+name: congresoGipuzkoa-1989-10-29
+call: congreso
+circumscription: Gipuzkoa
+date: '1989-10-29'
+real: true
+seats: 7
+threshold_percent: 3
+census: 537041
+participation: 356174
+abstention: 180867
+nullvotes: 1803
+blankvotes: 2229
+candidatures:
+- id: HB
+  votes: 78138
+  name: HERRI BATASUNA
+  seats: 2
+- id: PSOE
+  votes: 70183
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: EA
+  votes: 63569
+  name: EUSKO ALKARTASUNA
+  seats: 1
+- id: EAJ-PNV
+  votes: 57290
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: EE
+  votes: 36857
+  name: EUSKADIKO EZKERRA
+  seats: 1
+- id: PP
+  votes: 24638
+  name: PARTIDO POPULAR
+  seats: 0
+- id: CDS
+  votes: 7941
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 6935
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LVE
+  votes: 2278
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 1245
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PTE-UC
+  votes: 1192
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PST
+  votes: 700
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCPE
+  votes: 315
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 257
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 241
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PORE
+  votes: 217
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: AR
+  votes: 146
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0

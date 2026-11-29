@@ -1,0 +1,57 @@
+name: congresoLleida-2015-12-20
+call: congreso
+circumscription: Lleida
+date: '2015-12-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 313836
+participation: 200496
+abstention: 113340
+nullvotes: 1827
+blankvotes: 2124
+candidatures:
+- id: DL
+  votes: 48289
+  name: DEMOCRÀCIA I LLIBERTAT. CONVERGÈNCIA. DEMÒCRATES.
+  seats: 1
+- id: ERC-CATSI
+  votes: 44317
+  name: ESQUERRA REPUBLICANA DE CATALUNYA-CATALUNYA SÍ
+  seats: 1
+- id: EN COMÚ
+  votes: 30538
+  name: EN COMÚ PODEM
+  seats: 1
+- id: PSOE
+  votes: 24668
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 22360
+  name: PARTIDO POPULAR
+  seats: 0
+- id: C's
+  votes: 17897
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: unio.cat
+  votes: 4867
+  name: UNIÓ DEMOCRÀTICA DE CATALUNYA
+  seats: 0
+- id: PACMA
+  votes: 1743
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 687
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 465
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 398
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

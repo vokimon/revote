@@ -1,0 +1,89 @@
+name: congresoMadrid-1996-03-03
+call: congreso
+circumscription: Madrid
+date: '1996-03-03'
+real: true
+seats: 34
+threshold_percent: 3
+census: 4199799
+participation: 3342628
+abstention: 857171
+nullvotes: 10582
+blankvotes: 41927
+candidatures:
+- id: PP
+  votes: 1642489
+  name: PARTIDO POPULAR
+  seats: 17
+- id: PSOE
+  votes: 1046904
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 11
+- id: IU
+  votes: 547901
+  name: IZQUIERDA UNIDA
+  seats: 6
+- id: LV-GV
+  votes: 12975
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: UC
+  votes: 12220
+  name: UNION CENTRISTA
+  seats: 0
+- id: LV
+  votes: 8483
+  name: LOS VERDES DE MADRID
+  seats: 0
+- id: LVE
+  votes: 5492
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: AUN
+  votes: 1907
+  name: ALIANZA POR LA UNIDAD NACIONAL
+  seats: 0
+- id: PRIM
+  votes: 1671
+  name: PARTIDO REGIONAL INDEPENDIENTE MADRILEÑO
+  seats: 0
+- id: PCPE
+  votes: 1588
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 1495
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PRT
+  votes: 1339
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 1031
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PRV
+  votes: 976
+  name: PARTIDO ROJI-VERDE
+  seats: 0
+- id: FEI
+  votes: 867
+  name: FALANGE ESPAÑOLA INDEPENDIENTE
+  seats: 0
+- id: PREPAL
+  votes: 815
+  name: SALAMANCA, ZAMORA, LEON
+  seats: 0
+- id: CR
+  votes: 712
+  name: COALICION REPUBLICANA
+  seats: 0
+- id: AR
+  votes: 656
+  name: ACCION REPUBLICANA
+  seats: 0
+- id: ADEC
+  votes: 598
+  name: ACCION DEMOCRATICA CIUDADANA
+  seats: 0

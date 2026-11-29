@@ -1,0 +1,57 @@
+name: congresoZamora-1982-10-28
+call: congreso
+circumscription: Zamora
+date: '1982-10-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 180190
+participation: 139193
+abstention: 40997
+nullvotes: 6715
+blankvotes: 1368
+candidatures:
+- id: PSOE
+  votes: 47804
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP
+  votes: 47504
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: UCD
+  votes: 24725
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: CDS
+  votes: 5880
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 1368
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PREPAL
+  votes: 1322
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: FN
+  votes: 1001
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PST
+  votes: 731
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 354
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: SE
+  votes: 266
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: LCR-MC
+  votes: 155
+  name: COALICION ELECTORAL IZQUIERDA COMUNISTA
+  seats: 0

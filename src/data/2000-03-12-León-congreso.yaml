@@ -1,0 +1,65 @@
+name: congresoLeón-2000-03-12
+call: congreso
+circumscription: León
+date: '2000-03-12'
+real: true
+seats: 5
+threshold_percent: 3
+census: 451322
+participation: 314258
+abstention: 137064
+nullvotes: 1924
+blankvotes: 4206
+candidatures:
+- id: PP
+  votes: 152268
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE-PROGR.
+  votes: 99804
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 2
+- id: UPL
+  votes: 41690
+  name: UNION DEL PUEBLO LEONES
+  seats: 0
+- id: IU
+  votes: 11316
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PB
+  votes: 1191
+  name: PARTIDO DE EL BIERZO
+  seats: 0
+- id: PREPAL
+  votes: 330
+  name: SALAMANCA, ZAMORA, LEON PREPAL
+  seats: 0
+- id: UC-CDS
+  votes: 293
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PLN
+  votes: 277
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: FE
+  votes: 239
+  name: LA FALANGE
+  seats: 0
+- id: PCPE
+  votes: 224
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 216
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PADE
+  votes: 151
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: TC-PNC
+  votes: 129
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0

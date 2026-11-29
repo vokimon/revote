@@ -1,0 +1,85 @@
+name: congresoGuadalajara-2004-03-14
+call: congreso
+circumscription: Guadalajara
+date: '2004-03-14'
+real: true
+seats: 3
+threshold_percent: 3
+census: 151106
+participation: 121104
+abstention: 30002
+nullvotes: 1140
+blankvotes: 2544
+candidatures:
+- id: PP
+  votes: 57078
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 52915
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 5310
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CENB
+  votes: 504
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PRGU
+  votes: 330
+  name: PARTIDO REGIONALISTA DE GUADALAJARA
+  seats: 0
+- id: PFyV
+  votes: 172
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: CDS
+  votes: 159
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: TC-PNC
+  votes: 154
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PADE
+  votes: 119
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: DN
+  votes: 116
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: IR
+  votes: 113
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PH
+  votes: 107
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE de las JONS
+  votes: 91
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PCPE
+  votes: 73
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE
+  votes: 70
+  name: LA FALANGE
+  seats: 0
+- id: FA
+  votes: 46
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: GPHAE
+  votes: 35
+  name: GRUPO POLITICO HONRADEZ ABSOLUTA ESPAÑOLA
+  seats: 0
+- id: MSR
+  votes: 28
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

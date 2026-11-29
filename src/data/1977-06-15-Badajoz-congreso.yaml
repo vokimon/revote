@@ -1,0 +1,53 @@
+name: congresoBadajoz-1977-06-15
+call: congreso
+circumscription: Badajoz
+date: '1977-06-15'
+real: true
+seats: 7
+threshold_percent: 3
+census: 413193
+participation: 322276
+abstention: 90917
+nullvotes: 3250
+blankvotes: 632
+candidatures:
+- id: UCD
+  votes: 148697
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: PSOE
+  votes: 107797
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PCE
+  votes: 21932
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: AP
+  votes: 21880
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PSP-US
+  votes: 5578
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: AN18
+  votes: 3512
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: AET
+  votes: 3272
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: FDC-EDC
+  votes: 3141
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: ASDCI
+  votes: 1835
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: FJONSA
+  votes: 750
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0

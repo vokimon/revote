@@ -1,0 +1,73 @@
+name: congresoAsturias-1989-10-29
+call: congreso
+circumscription: Asturias
+date: '1989-10-29'
+real: true
+seats: 9
+threshold_percent: 3
+census: 896485
+participation: 617697
+abstention: 278788
+nullvotes: 4853
+blankvotes: 3728
+candidatures:
+- id: PSOE
+  votes: 248584
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 162590
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 95494
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: CDS
+  votes: 76643
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: LV-LV
+  votes: 4352
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: PAS
+  votes: 3526
+  name: PARTIU ASTURIANISTA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 3424
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LVE
+  votes: 3340
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: UNA
+  votes: 3218
+  name: UNIDA NACIONALISTA ASTURIANA
+  seats: 0
+- id: PST
+  votes: 2861
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 1854
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PCPE
+  votes: 1604
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 751
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: AR
+  votes: 469
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PH
+  votes: 406
+  name: PARTIDO HUMANISTA
+  seats: 0

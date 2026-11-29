@@ -1,0 +1,61 @@
+name: congresoCantabria-2015-12-20
+call: congreso
+circumscription: Cantabria
+date: '2015-12-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 498771
+participation: 353975
+abstention: 144796
+nullvotes: 3904
+blankvotes: 2849
+candidatures:
+- id: PP
+  votes: 129216
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 78460
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS
+  votes: 62569
+  name: PODEMOS
+  seats: 1
+- id: C's
+  votes: 53371
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: IU-UPeC
+  votes: 15488
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 2943
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 2875
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 901
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 529
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 461
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 236
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: SAIn
+  votes: 173
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0

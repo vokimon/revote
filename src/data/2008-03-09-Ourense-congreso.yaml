@@ -1,0 +1,77 @@
+name: congresoOurense-2008-03-09
+call: congreso
+circumscription: Ourense
+date: '2008-03-09'
+real: true
+seats: 4
+threshold_percent: 3
+census: 355289
+participation: 243639
+abstention: 111650
+nullvotes: 1653
+blankvotes: 1783
+candidatures:
+- id: P.P.
+  votes: 114433
+  name: PARTIDO POPULAR
+  seats: 2
+- id: P.S.O.E.
+  votes: 94315
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: B.N.G.
+  votes: 26235
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: I.U.
+  votes: 1658
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 1101
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PUM+J
+  votes: 558
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: LVE
+  votes: 508
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: P.C.P.E.
+  votes: 319
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: P.S.D.
+  votes: 288
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: C.D.L.
+  votes: 181
+  name: CENTRO DEMOCRATICO LIBERAL
+  seats: 0
+- id: PH
+  votes: 137
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE de las JONS
+  votes: 126
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: C's
+  votes: 115
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PFyV
+  votes: 104
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: D.N.
+  votes: 82
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: AES
+  votes: 43
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

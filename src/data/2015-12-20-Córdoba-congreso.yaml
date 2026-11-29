@@ -1,0 +1,61 @@
+name: congresoCórdoba-2015-12-20
+call: congreso
+circumscription: Córdoba
+date: '2015-12-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 651727
+participation: 472696
+abstention: 179031
+nullvotes: 5044
+blankvotes: 4481
+candidatures:
+- id: PSOE
+  votes: 149851
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 142101
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS
+  votes: 68740
+  name: PODEMOS
+  seats: 1
+- id: C's
+  votes: 55812
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: IU-UPeC
+  votes: 37650
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 3529
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 2069
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PCPE
+  votes: 876
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCOE
+  votes: 813
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: EB
+  votes: 631
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CE
+  votes: 605
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: FE de las J
+  votes: 494
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0

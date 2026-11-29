@@ -1,0 +1,53 @@
+name: congresoHuelva-1996-03-03
+call: congreso
+circumscription: Huelva
+date: '1996-03-03'
+real: true
+seats: 5
+threshold_percent: 3
+census: 355047
+participation: 267390
+abstention: 87657
+nullvotes: 2264
+blankvotes: 1758
+candidatures:
+- id: PSOE
+  votes: 138259
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 89882
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 27060
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 7129
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PCPE
+  votes: 246
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: NA
+  votes: 215
+  name: NACION ANDALUZA
+  seats: 0
+- id: PH
+  votes: 172
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: UC
+  votes: 167
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRT
+  votes: 143
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 95
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0

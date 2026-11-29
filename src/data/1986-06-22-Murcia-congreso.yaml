@@ -1,0 +1,65 @@
+name: congresoMurcia-1986-06-22
+call: congreso
+circumscription: Murcia
+date: '1986-06-22'
+real: true
+seats: 8
+threshold_percent: 3
+census: 729041
+participation: 544323
+abstention: 184718
+nullvotes: 8105
+blankvotes: 2624
+candidatures:
+- id: PSOE
+  votes: 261922
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: AP-PDP-PL
+  votes: 184109
+  name: COALICION POPULAR
+  seats: 3
+- id: CDS
+  votes: 44724
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 24222
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 7067
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 3005
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 1959
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FE-JONS
+  votes: 1488
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PRM
+  votes: 1401
+  name: PARTIDO REGIONALISTA MURCIANO
+  seats: 0
+- id: UCE
+  votes: 1352
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UPR
+  votes: 884
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: POSI
+  votes: 881
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PCC
+  votes: 580
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

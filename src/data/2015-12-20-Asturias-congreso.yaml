@@ -1,0 +1,61 @@
+name: congresoAsturias-2015-12-20
+call: congreso
+circumscription: Asturias
+date: '2015-12-20'
+real: true
+seats: 8
+threshold_percent: 3
+census: 985087
+participation: 628200
+abstention: 356887
+nullvotes: 5233
+blankvotes: 5591
+candidatures:
+- id: PP
+  votes: 187568
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 145113
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS
+  votes: 132984
+  name: PODEMOS
+  seats: 2
+- id: C's
+  votes: 84464
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: IU-UPeC
+  votes: 52583
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 4555
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 3855
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EB
+  votes: 1869
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: VOX
+  votes: 1715
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 1240
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CE
+  votes: 1038
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PH
+  votes: 392
+  name: PARTIDO HUMANISTA
+  seats: 0

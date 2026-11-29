@@ -1,0 +1,65 @@
+name: congresoSevilla-2019-04-28
+call: congreso
+circumscription: Sevilla
+date: '2019-04-28'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1544180
+participation: 1138563
+abstention: 405617
+nullvotes: 16056
+blankvotes: 11391
+candidatures:
+- id: PSOE
+  votes: 416543
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: Cs
+  votes: 187243
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 179497
+  name: UNIDAS PODEMOS
+  seats: 2
+- id: PP
+  votes: 162891
+  name: PARTIDO POPULAR
+  seats: 2
+- id: VOX
+  votes: 136949
+  name: VOX
+  seats: 1
+- id: PACMA
+  votes: 15073
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PACT
+  votes: 3567
+  name: ACTÚA
+  seats: 0
+- id: AxSI
+  votes: 3288
+  name: ANDALUCÍA POR SÍ
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 1592
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 1527
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCOE
+  votes: 1317
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PCTE
+  votes: 830
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PCPA
+  votes: 799
+  name: PARTIDO COMUNISTA DEL PUEBLO ANDALUZ
+  seats: 0

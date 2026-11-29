@@ -1,0 +1,69 @@
+name: congresoPontevedra-1986-06-22
+call: congreso
+circumscription: Pontevedra
+date: '1986-06-22'
+real: true
+seats: 8
+threshold_percent: 3
+census: 685901
+participation: 411663
+abstention: 274238
+nullvotes: 4570
+blankvotes: 2137
+candidatures:
+- id: AP-PDP-PL
+  votes: 162434
+  name: COALICION POPULAR
+  seats: 4
+- id: PSOE
+  votes: 143118
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: CDS
+  votes: 36292
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: PSG-EG
+  votes: 21115
+  name: PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA
+  seats: 0
+- id: CG
+  votes: 17321
+  name: COALICION GALEGA
+  seats: 0
+- id: BNG
+  votes: 7864
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 4754
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: MUC
+  votes: 4296
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 3492
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: VERDE
+  votes: 1420
+  name: VERTICE ESPAÑOL REIVINDICACION DESARROLL ECOLOGICO
+  seats: 0
+- id: UCE
+  votes: 881
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 864
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PCC
+  votes: 582
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0
+- id: UPR
+  votes: 523
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0

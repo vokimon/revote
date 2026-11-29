@@ -1,0 +1,53 @@
+name: congresoHuesca-1982-10-28
+call: congreso
+circumscription: Huesca
+date: '1982-10-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 166852
+participation: 135567
+abstention: 31285
+nullvotes: 5080
+blankvotes: 827
+candidatures:
+- id: PSOE
+  votes: 63103
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP
+  votes: 33945
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: UCD
+  votes: 19234
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 6375
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 3314
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSA
+  votes: 2116
+  name: PARTIDO SOCIALISTA DE ARAGON
+  seats: 0
+- id: PST
+  votes: 624
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 407
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: UCE
+  votes: 300
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 242
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0

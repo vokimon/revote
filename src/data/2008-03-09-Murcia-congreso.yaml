@@ -1,0 +1,101 @@
+name: congresoMurcia-2008-03-09
+call: congreso
+circumscription: Murcia
+date: '2008-03-09'
+real: true
+seats: 10
+threshold_percent: 3
+census: 969946
+participation: 771912
+abstention: 198034
+nullvotes: 5402
+blankvotes: 5649
+candidatures:
+- id: P.P.
+  votes: 469380
+  name: PARTIDO POPULAR
+  seats: 7
+- id: P.S.O.E.
+  votes: 251822
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: I.U.
+  votes: 22512
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 7172
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 3496
+  name: LOS VERDES
+  seats: 0
+- id: PACMA
+  votes: 1178
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C.D.L.
+  votes: 767
+  name: CENTRO DEMOCRATICO LIBERAL
+  seats: 0
+- id: P.S.D.
+  votes: 717
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: PUM+J
+  votes: 666
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: C's
+  votes: 432
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: P.C.P.E.
+  votes: 431
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: CENB
+  votes: 417
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: D.N.
+  votes: 333
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 318
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PFyV
+  votes: 292
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: F.A.
+  votes: 176
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: AES
+  votes: 175
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: A.u.N.
+  votes: 132
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: FRENTE
+  votes: 132
+  name: FRENTE ESPAÑOL
+  seats: 0
+- id: Centristas PCTR
+  votes: 124
+  name: PARTIDO CENTRISTAS
+  seats: 0
+- id: E-2000
+  votes: 116
+  name: ESPAÑA 2000
+  seats: 0
+- id: C.T.C.
+  votes: 76
+  name: COMUNION TRADICIONALISTA CARLISTA
+  seats: 0

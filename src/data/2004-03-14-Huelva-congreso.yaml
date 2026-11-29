@@ -1,0 +1,77 @@
+name: congresoHuelva-2004-03-14
+call: congreso
+circumscription: Huelva
+date: '2004-03-14'
+real: true
+seats: 5
+threshold_percent: 3
+census: 378428
+participation: 277028
+abstention: 101400
+nullvotes: 1907
+blankvotes: 4009
+candidatures:
+- id: PSOE
+  votes: 154579
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 84173
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 15097
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 14542
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PSA
+  votes: 1055
+  name: PARTIDO SOCIALISTA DE ANDALUCIA
+  seats: 0
+- id: CENB
+  votes: 351
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PTPRE
+  votes: 248
+  name: PARTIDO DE LOS TRABAJADORES EN PRECARIO
+  seats: 0
+- id: PH
+  votes: 190
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: CDS
+  votes: 162
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: A
+  votes: 150
+  name: ASAMBLEA DE ANDALUCIA
+  seats: 0
+- id: IR
+  votes: 145
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: DN
+  votes: 116
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE
+  votes: 93
+  name: LA FALANGE
+  seats: 0
+- id: FE de las JONS
+  votes: 91
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FA
+  votes: 68
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: MSR
+  votes: 52
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

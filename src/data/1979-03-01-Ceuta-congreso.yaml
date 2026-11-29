@@ -1,0 +1,37 @@
+name: congresoCeuta-1979-03-01
+call: congreso
+circumscription: Ceuta
+date: '1979-03-01'
+real: true
+seats: 1
+threshold_percent: 3
+census: 32831
+participation: 21484
+abstention: 11347
+nullvotes: 240
+blankvotes: 112
+candidatures:
+- id: UCD
+  votes: 11020
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: PSOE
+  votes: 7502
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: CD
+  votes: 1669
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: UN
+  votes: 735
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: ORT
+  votes: 115
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: MC-OIC
+  votes: 91
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0

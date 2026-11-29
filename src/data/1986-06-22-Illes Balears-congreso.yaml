@@ -1,0 +1,61 @@
+name: congresoIlles Balears-1986-06-22
+call: congreso
+circumscription: Illes Balears
+date: '1986-06-22'
+real: true
+seats: 6
+threshold_percent: 3
+census: 528122
+participation: 348648
+abstention: 179474
+nullvotes: 7592
+blankvotes: 2452
+candidatures:
+- id: PSOE
+  votes: 137363
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP-PL
+  votes: 117007
+  name: COALICION POPULAR
+  seats: 3
+- id: CDS
+  votes: 38510
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PRD
+  votes: 24379
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: IU
+  votes: 7942
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PSM-EN
+  votes: 7539
+  name: PSM ESQUERRA NACIONALISTA
+  seats: 0
+- id: MUC
+  votes: 1713
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: UCE
+  votes: 1105
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 1062
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UPR
+  votes: 800
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: PORE
+  votes: 601
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 583
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0

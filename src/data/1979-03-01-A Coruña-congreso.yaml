@@ -1,0 +1,73 @@
+name: congresoA Coruña-1979-03-01
+call: congreso
+circumscription: A Coruña
+date: '1979-03-01'
+real: true
+seats: 9
+threshold_percent: 3
+census: 820874
+participation: 437702
+abstention: 383172
+nullvotes: 8319
+blankvotes: 402
+candidatures:
+- id: UCD
+  votes: 200120
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 6
+- id: PSOE
+  votes: 76873
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CD
+  votes: 50588
+  name: COALICION DEMOCRATICA
+  seats: 1
+- id: PG-POG-PSG
+  votes: 28136
+  name: UNIDADE GALEGA
+  seats: 0
+- id: BNPG
+  votes: 23247
+  name: BLOQUE NACIONAL POPULAR GALLEGO
+  seats: 0
+- id: PCE
+  votes: 20213
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSOE-H
+  votes: 12368
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: UN
+  votes: 4285
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 3043
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: PCT
+  votes: 2271
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: MC-OIC
+  votes: 2254
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: IR
+  votes: 1490
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 1446
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: ORT
+  votes: 1423
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: LCR
+  votes: 1224
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0

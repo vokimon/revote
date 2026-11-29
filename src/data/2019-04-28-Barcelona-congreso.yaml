@@ -1,0 +1,69 @@
+name: congresoBarcelona-2019-04-28
+call: congreso
+circumscription: Barcelona
+date: '2019-04-28'
+real: true
+seats: 32
+threshold_percent: 3
+census: 4178927
+participation: 3134881
+abstention: 1044046
+nullvotes: 14440
+blankvotes: 16747
+candidatures:
+- id: PSOE
+  votes: 769548
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 9
+- id: ERC-SOBIRANISTES
+  votes: 716714
+  name: ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES
+  seats: 8
+- id: ECP-GUANYEM EL CANVI
+  votes: 509016
+  name: EN COMÚ PODEM - GUANYEM EL CANVI
+  seats: 6
+- id: Cs
+  votes: 373820
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 4
+- id: JxCAT-JUNTS
+  votes: 316904
+  name: JUNTS PER CATALUNYA-JUNTS
+  seats: 3
+- id: PP
+  votes: 155935
+  name: PARTIDO POPULAR
+  seats: 1
+- id: VOX
+  votes: 112019
+  name: VOX
+  seats: 1
+- id: FRONT REPUBLICÀ
+  votes: 84945
+  name: 'POBLE LLIURE - SOM ALTERNATIVA - PIRATES DE CATALUNYA: FRONT REPUBLICÀ'
+  seats: 0
+- id: PACMA
+  votes: 50505
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 5845
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPC
+  votes: 2555
+  name: PARTIT COMUNISTA DEL POBLE DE CATALUNYA
+  seats: 0
+- id: IZQP
+  votes: 2213
+  name: IZQUIERDA EN POSITIVO
+  seats: 0
+- id: PCTE
+  votes: 1882
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: CNV
+  votes: 1793
+  name: CONVERGENTS
+  seats: 0

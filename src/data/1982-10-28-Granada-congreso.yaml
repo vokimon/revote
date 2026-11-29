@@ -1,0 +1,61 @@
+name: congresoGranada-1982-10-28
+call: congreso
+circumscription: Granada
+date: '1982-10-28'
+real: true
+seats: 7
+threshold_percent: 3
+census: 532882
+participation: 409109
+abstention: 123773
+nullvotes: 3905
+blankvotes: 1079
+candidatures:
+- id: PSOE
+  votes: 234154
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: AP-PDP
+  votes: 97554
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: PCE
+  votes: 28636
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UCD
+  votes: 27897
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 7276
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PSA-PA
+  votes: 4939
+  name: PARTIDO SOCIALISTA DE ANDALUCIA - PARTIDO ANDALUZ
+  seats: 0
+- id: FN
+  votes: 2029
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: SE
+  votes: 454
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: CUC
+  votes: 369
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: MFE
+  votes: 316
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 252
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: UCE
+  votes: 249
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0

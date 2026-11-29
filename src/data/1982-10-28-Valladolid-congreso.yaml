@@ -1,0 +1,49 @@
+name: congresoValladolid-1982-10-28
+call: congreso
+circumscription: Valladolid
+date: '1982-10-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 343171
+participation: 289846
+abstention: 53325
+nullvotes: 8521
+blankvotes: 2150
+candidatures:
+- id: PSOE
+  votes: 144409
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP
+  votes: 88057
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: UCD
+  votes: 20704
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 11786
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 9622
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FN
+  votes: 2229
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PST
+  votes: 1555
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 453
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 360
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0

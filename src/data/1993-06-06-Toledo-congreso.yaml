@@ -1,0 +1,61 @@
+name: congresoToledo-1993-06-06
+call: congreso
+circumscription: Toledo
+date: '1993-06-06'
+real: true
+seats: 5
+threshold_percent: 3
+census: 386602
+participation: 322632
+abstention: 63970
+nullvotes: 2111
+blankvotes: 2305
+candidatures:
+- id: PSOE
+  votes: 142960
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 142403
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 23324
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 5607
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 1638
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 907
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 681
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: TC-PNC
+  votes: 184
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PLN
+  votes: 167
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: MCES
+  votes: 137
+  name: MONARQUIA CRISTIANA ESPAÑOLA SOCIALDEMOCRATA
+  seats: 0
+- id: NPS
+  votes: 107
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PH
+  votes: 101
+  name: PARTIDO HUMANISTA
+  seats: 0

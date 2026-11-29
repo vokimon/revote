@@ -1,0 +1,129 @@
+name: congresoAsturias-2008-03-09
+call: congreso
+circumscription: Asturias
+date: '2008-03-09'
+real: true
+seats: 8
+threshold_percent: 3
+census: 982230
+participation: 700268
+abstention: 281962
+nullvotes: 4533
+blankvotes: 8630
+candidatures:
+- id: P.S.O.E.
+  votes: 326477
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: P.P.
+  votes: 289305
+  name: PARTIDO POPULAR
+  seats: 4
+- id: I.U.
+  votes: 49936
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 9485
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LV-GV
+  votes: 1906
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: AA
+  votes: 1299
+  name: ANDECHA ASTUR
+  seats: 0
+- id: PACMA
+  votes: 1193
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 946
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UNIDA
+  votes: 848
+  name: UNIDA
+  seats: 0
+- id: P.S.D.
+  votes: 778
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: CENB
+  votes: 617
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: C's
+  votes: 575
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: D.N.
+  votes: 549
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: IR
+  votes: 529
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PUM+J
+  votes: 446
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: AMD
+  votes: 369
+  name: ALTERNATIVA MOTOR Y DEPORTES
+  seats: 0
+- id: P.O.S.I.
+  votes: 262
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: SAIn
+  votes: 250
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: FE de las JONS
+  votes: 237
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: CDAS
+  votes: 216
+  name: CONVERGENCIA DEMOCRATICA ASTURIANA
+  seats: 0
+- id: PFyV
+  votes: 159
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 151
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PUEDE
+  votes: 117
+  name: PARTIDO UNIONISTA ESTADO DE ESPAÑA
+  seats: 0
+- id: AES
+  votes: 98
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: F.A.
+  votes: 90
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: FRENTE
+  votes: 75
+  name: FRENTE ESPAÑOL
+  seats: 0
+- id: M.F.E.
+  votes: 68
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: A.u.N.
+  votes: 67
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: P.C.
+  votes: 57
+  name: PARTIDO CARLISTA
+  seats: 0

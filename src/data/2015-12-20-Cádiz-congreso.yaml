@@ -1,0 +1,57 @@
+name: congresoCádiz-2015-12-20
+call: congreso
+circumscription: Cádiz
+date: '2015-12-20'
+real: true
+seats: 9
+threshold_percent: 3
+census: 993618
+participation: 652400
+abstention: 341218
+nullvotes: 5863
+blankvotes: 6781
+candidatures:
+- id: PSOE
+  votes: 180895
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 179319
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PODEMOS
+  votes: 130734
+  name: PODEMOS
+  seats: 2
+- id: C's
+  votes: 94962
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: IU-UPeC
+  votes: 38881
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 7591
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 3637
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 1493
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 1042
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 780
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: P-LIB
+  votes: 422
+  name: PARTIDO LIBERTARIO
+  seats: 0

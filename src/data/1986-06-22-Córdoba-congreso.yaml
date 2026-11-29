@@ -1,0 +1,65 @@
+name: congresoCórdoba-1986-06-22
+call: congreso
+circumscription: Córdoba
+date: '1986-06-22'
+real: true
+seats: 7
+threshold_percent: 3
+census: 553692
+participation: 422774
+abstention: 130918
+nullvotes: 4887
+blankvotes: 2383
+candidatures:
+- id: PSOE
+  votes: 223759
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AP-PDP-PL
+  votes: 90637
+  name: COALICION POPULAR
+  seats: 2
+- id: IU
+  votes: 51007
+  name: COALICION IZQUIERDA UNIDA
+  seats: 1
+- id: CDS
+  votes: 27211
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PA
+  votes: 12211
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PRD
+  votes: 4075
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 3246
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PSPA
+  votes: 1109
+  name: PARTIDO SOCIALISTA DEL PUEBLO ANDALUZ
+  seats: 0
+- id: PST
+  votes: 903
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 534
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 327
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UPR
+  votes: 315
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: FE-JONS
+  votes: 170
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

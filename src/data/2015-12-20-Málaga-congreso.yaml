@@ -1,0 +1,65 @@
+name: congresoMálaga-2015-12-20
+call: congreso
+circumscription: Málaga
+date: '2015-12-20'
+real: true
+seats: 11
+threshold_percent: 3
+census: 1160216
+participation: 783158
+abstention: 377058
+nullvotes: 6594
+blankvotes: 5724
+candidatures:
+- id: PP
+  votes: 224745
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 208896
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PODEMOS
+  votes: 132980
+  name: PODEMOS
+  seats: 2
+- id: C's
+  votes: 132586
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: IU-UPeC
+  votes: 52772
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 8886
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 4522
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 1817
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 1029
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CE
+  votes: 974
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: mlgXSÍ
+  votes: 934
+  name: MÁLAGA POR SÍ
+  seats: 0
+- id: SOLUCIONA
+  votes: 409
+  name: SOLUCIONA
+  seats: 0
+- id: P-LIB
+  votes: 290
+  name: PARTIDO LIBERTARIO
+  seats: 0

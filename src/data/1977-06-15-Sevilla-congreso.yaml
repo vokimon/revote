@@ -1,0 +1,65 @@
+name: congresoSevilla-1977-06-15
+call: congreso
+circumscription: Sevilla
+date: '1977-06-15'
+real: true
+seats: 12
+threshold_percent: 3
+census: 842042
+participation: 692926
+abstention: 149116
+nullvotes: 8527
+blankvotes: 2032
+candidatures:
+- id: PSOE
+  votes: 251336
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: UCD
+  votes: 223252
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 5
+- id: PCE
+  votes: 91914
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 2
+- id: AP
+  votes: 42860
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PSP-US
+  votes: 33329
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: FDI
+  votes: 19008
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: FDC-EDC
+  votes: 6523
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: ASDCI
+  votes: 4064
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: URA
+  votes: 2663
+  name: UNIDAD REGIONAL ANDALUZA
+  seats: 0
+- id: AN18
+  votes: 2197
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: MS
+  votes: 1749
+  name: MOVIMIENTO SOCIALISTA
+  seats: 0
+- id: AET
+  votes: 1736
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: RSE
+  votes: 1736
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0

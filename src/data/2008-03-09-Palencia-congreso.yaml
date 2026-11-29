@@ -1,0 +1,89 @@
+name: congresoPalencia-2008-03-09
+call: congreso
+circumscription: Palencia
+date: '2008-03-09'
+real: true
+seats: 3
+threshold_percent: 3
+census: 150130
+participation: 118856
+abstention: 31274
+nullvotes: 892
+blankvotes: 1440
+candidatures:
+- id: P.P.
+  votes: 58649
+  name: PARTIDO POPULAR
+  seats: 2
+- id: P.S.O.E.
+  votes: 51426
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: I.U.
+  votes: 3069
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 1510
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: TC
+  votes: 417
+  name: TIERRA COMUNERA
+  seats: 0
+- id: VERDES
+  votes: 338
+  name: LOS VERDES
+  seats: 0
+- id: LVE
+  votes: 183
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: PACMA
+  votes: 177
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 132
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 132
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 100
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: C's
+  votes: 80
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: AMD
+  votes: 74
+  name: ALTERNATIVA MOTOR Y DEPORTES
+  seats: 0
+- id: PH
+  votes: 67
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: D.N.
+  votes: 56
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: F.A.
+  votes: 37
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: AES
+  votes: 36
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: FRENTE
+  votes: 24
+  name: FRENTE ESPAÑOL
+  seats: 0
+- id: Centristas PCTR
+  votes: 17
+  name: PARTIDO CENTRISTAS
+  seats: 0

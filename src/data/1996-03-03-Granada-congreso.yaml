@@ -1,0 +1,53 @@
+name: congresoGranada-1996-03-03
+call: congreso
+circumscription: Granada
+date: '1996-03-03'
+real: true
+seats: 7
+threshold_percent: 3
+census: 652251
+participation: 513224
+abstention: 139027
+nullvotes: 2431
+blankvotes: 3749
+candidatures:
+- id: PSOE
+  votes: 237446
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 196049
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 61214
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PA
+  votes: 9878
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PCPE
+  votes: 716
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UC
+  votes: 469
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRT
+  votes: 351
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: NA
+  votes: 329
+  name: NACION ANDALUZA
+  seats: 0
+- id: PH
+  votes: 302
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FEA
+  votes: 290
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0

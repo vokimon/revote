@@ -1,0 +1,101 @@
+name: congresoSalamanca-2008-03-09
+call: congreso
+circumscription: Salamanca
+date: '2008-03-09'
+real: true
+seats: 4
+threshold_percent: 3
+census: 311095
+participation: 238068
+abstention: 73027
+nullvotes: 1674
+blankvotes: 2914
+candidatures:
+- id: P.P.
+  votes: 127130
+  name: PARTIDO POPULAR
+  seats: 2
+- id: P.S.O.E.
+  votes: 94474
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: I.U.
+  votes: 4085
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 4083
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LVE
+  votes: 663
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: C's
+  votes: 430
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PREPAL
+  votes: 322
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: PACMA
+  votes: 312
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.S.D.
+  votes: 299
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: P.C.
+  votes: 270
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: PUM+J
+  votes: 241
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: D.N.
+  votes: 232
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: CENB
+  votes: 206
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: P.C.P.E.
+  votes: 160
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AMD
+  votes: 127
+  name: ALTERNATIVA MOTOR Y DEPORTES
+  seats: 0
+- id: PH
+  votes: 115
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE de las JONS
+  votes: 98
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: F.A.
+  votes: 64
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: AES
+  votes: 54
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: E-2000
+  votes: 43
+  name: ESPAÑA 2000
+  seats: 0
+- id: PUEDE
+  votes: 43
+  name: PARTIDO UNIONISTA ESTADO DE ESPAÑA
+  seats: 0
+- id: A.u.N.
+  votes: 29
+  name: ALIANZA NACIONAL
+  seats: 0

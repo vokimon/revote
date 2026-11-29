@@ -1,0 +1,61 @@
+name: congresoCórdoba-2011-11-20
+call: congreso
+circumscription: Córdoba
+date: '2011-11-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 652086
+participation: 473847
+abstention: 178239
+nullvotes: 5224
+blankvotes: 6490
+candidatures:
+- id: PP
+  votes: 209067
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 170367
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: IU-LV
+  votes: 46066
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 17998
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PA
+  votes: 10453
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: EQUO
+  votes: 3782
+  name: EQUO
+  seats: 0
+- id: Eb
+  votes: 1786
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: P.C.P.E.
+  votes: 982
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 701
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: FE de las JONS
+  votes: 502
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: SAIn
+  votes: 241
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: UCE
+  votes: 188
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

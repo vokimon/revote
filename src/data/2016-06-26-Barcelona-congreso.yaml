@@ -1,0 +1,49 @@
+name: congresoBarcelona-2016-06-26
+call: congreso
+circumscription: Barcelona
+date: '2016-06-26'
+real: true
+seats: 31
+threshold_percent: 3
+census: 4131319
+participation: 2659818
+abstention: 1471501
+nullvotes: 15885
+blankvotes: 21081
+candidatures:
+- id: ECP
+  votes: 694315
+  name: EN COMÚ PODEM-GUANYEM EL CANVI
+  seats: 9
+- id: PSOE
+  votes: 444812
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: ERC-CATSÍ
+  votes: 438126
+  name: ESQUERRA REPUBLICANA/CATALUNYA SÍ
+  seats: 5
+- id: PP
+  votes: 357759
+  name: PARTIDO POPULAR
+  seats: 4
+- id: CDC
+  votes: 323824
+  name: CONVERGÈNCIA DEMOCRÀTICA DE CATALUNYA
+  seats: 4
+- id: C's
+  votes: 305075
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 4
+- id: PACMA
+  votes: 47660
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 8006
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 3275
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

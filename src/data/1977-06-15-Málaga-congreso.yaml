@@ -1,0 +1,69 @@
+name: congresoMálaga-1977-06-15
+call: congreso
+circumscription: Málaga
+date: '1977-06-15'
+real: true
+seats: 8
+threshold_percent: 3
+census: 569535
+participation: 440574
+abstention: 128961
+nullvotes: 6053
+blankvotes: 912
+candidatures:
+- id: PSOE
+  votes: 185095
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: UCD
+  votes: 115390
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PCE
+  votes: 50990
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 1
+- id: AP
+  votes: 34838
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PSP-US
+  votes: 22144
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: RSE
+  votes: 7049
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0
+- id: FDI
+  votes: 5106
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: FDC-EDC
+  votes: 3942
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: MS
+  votes: 3245
+  name: MOVIMIENTO SOCIALISTA
+  seats: 0
+- id: ASDCI
+  votes: 1536
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: CIPYE
+  votes: 1480
+  name: CANDIDATOS INDEP. DE LA PEQUEÑA Y MEDIANA EMPRESA
+  seats: 0
+- id: FJONSA
+  votes: 1444
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: ANEPA-CP
+  votes: 1124
+  name: ASOC.NAL. PARA EL ESTUDIO DE PROBLEMAS ACTUALES
+  seats: 0
+- id: BAI
+  votes: 226
+  name: BLOQUE ANDALUZ DE IZQUIERDA
+  seats: 0

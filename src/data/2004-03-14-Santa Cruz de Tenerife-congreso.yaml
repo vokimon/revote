@@ -1,0 +1,85 @@
+name: congresoSanta Cruz de Tenerife-2004-03-14
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '2004-03-14'
+real: true
+seats: 7
+threshold_percent: 3
+census: 721781
+participation: 473984
+abstention: 247797
+nullvotes: 2275
+blankvotes: 4333
+candidatures:
+- id: PSOE
+  votes: 165158
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: CC
+  votes: 145801
+  name: COALICION CANARIA
+  seats: 2
+- id: PP
+  votes: 133677
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 8736
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV-GV
+  votes: 4732
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: PNC
+  votes: 4092
+  name: PARTIDO NACIONALISTA CANARIO
+  seats: 0
+- id: APCa
+  votes: 1511
+  name: ALTERNATIVA POPULAR CANARIA
+  seats: 0
+- id: CDS
+  votes: 657
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: POSI
+  votes: 582
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PCPE
+  votes: 548
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: LG
+  votes: 378
+  name: PARTIDO DE LA GENTE
+  seats: 0
+- id: PH
+  votes: 341
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: IR
+  votes: 305
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: DN
+  votes: 210
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FA
+  votes: 208
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: FE de las JONS
+  votes: 200
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 134
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 106
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

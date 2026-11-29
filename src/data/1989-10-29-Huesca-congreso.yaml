@@ -1,0 +1,73 @@
+name: congresoHuesca-1989-10-29
+call: congreso
+circumscription: Huesca
+date: '1989-10-29'
+real: true
+seats: 3
+threshold_percent: 3
+census: 169228
+participation: 118680
+abstention: 50548
+nullvotes: 1285
+blankvotes: 1051
+candidatures:
+- id: PSOE
+  votes: 47491
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 29938
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PAR
+  votes: 14260
+  name: PARTIDO ARAGONES REGIONALISTA
+  seats: 0
+- id: CDS
+  votes: 10015
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 9074
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LVE
+  votes: 1405
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 1058
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: UA-CH.A
+  votes: 875
+  name: UNION ARAGONESISTA-CHUNTA ARAGONESISTA
+  seats: 0
+- id: PST
+  votes: 870
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: CSD
+  votes: 412
+  name: COALICION SOCIALDEMOCRATA
+  seats: 0
+- id: PTE-UC
+  votes: 368
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PCPE
+  votes: 237
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AR
+  votes: 120
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PH
+  votes: 118
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE-JONS
+  votes: 103
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0

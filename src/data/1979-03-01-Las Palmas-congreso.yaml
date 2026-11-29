@@ -1,0 +1,65 @@
+name: congresoLas Palmas-1979-03-01
+call: congreso
+circumscription: Las Palmas
+date: '1979-03-01'
+real: true
+seats: 6
+threshold_percent: 3
+census: 421003
+participation: 296783
+abstention: 124220
+nullvotes: 8993
+blankvotes: 1024
+candidatures:
+- id: UCD
+  votes: 171842
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: PSOE
+  votes: 41616
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C-UPC
+  votes: 38304
+  name: UNION DEL PUEBLO CANARIO
+  seats: 1
+- id: PDPCAN
+  votes: 10099
+  name: PARTIDO DEL PAIS CANARIO
+  seats: 0
+- id: CD
+  votes: 8607
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PCE
+  votes: 8245
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 2218
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 1315
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: ORT
+  votes: 1165
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: IR
+  votes: 1019
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: LCR
+  votes: 826
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: PCARL
+  votes: 774
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: ULE
+  votes: 736
+  name: UNION PARA LA LIBERTAD DE EXPRESION
+  seats: 0

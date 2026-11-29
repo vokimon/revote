@@ -1,0 +1,69 @@
+name: congresoSalamanca-2000-03-12
+call: congreso
+circumscription: Salamanca
+date: '2000-03-12'
+real: true
+seats: 4
+threshold_percent: 3
+census: 315419
+participation: 224527
+abstention: 90892
+nullvotes: 1779
+blankvotes: 4613
+candidatures:
+- id: PP
+  votes: 130360
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE-PROGR.
+  votes: 72769
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 1
+- id: IU
+  votes: 8195
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: URCL
+  votes: 2917
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: USI
+  votes: 1416
+  name: UNION SALMANTINA INDEPENDIENTE
+  seats: 0
+- id: PREPAL
+  votes: 760
+  name: SALAMANCA, ZAMORA, LEON PREPAL
+  seats: 0
+- id: UC-CDS
+  votes: 386
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PLN
+  votes: 309
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 275
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: TC-PNC
+  votes: 260
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: FE
+  votes: 167
+  name: LA FALANGE
+  seats: 0
+- id: PADE
+  votes: 118
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: FEI-FE 2000
+  votes: 106
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-FALANGE 2000
+  seats: 0
+- id: ES2000
+  votes: 97
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0

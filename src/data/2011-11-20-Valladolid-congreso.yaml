@@ -1,0 +1,69 @@
+name: congresoValladolid-2011-11-20
+call: congreso
+circumscription: Valladolid
+date: '2011-11-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 434477
+participation: 330010
+abstention: 104467
+nullvotes: 3677
+blankvotes: 4719
+candidatures:
+- id: PP
+  votes: 172671
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 94521
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU-LV
+  votes: 24223
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 23536
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 2161
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 1244
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 581
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: U.R.C.L.
+  votes: 535
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: FE de las JONS
+  votes: 522
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: D.N.
+  votes: 426
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 380
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 344
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: CCD
+  votes: 303
+  name: CIUDADANOS DE CENTRO DEMOCRÁTICO
+  seats: 0
+- id: UCE
+  votes: 167
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

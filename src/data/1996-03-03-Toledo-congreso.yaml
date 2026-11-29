@@ -1,0 +1,53 @@
+name: congresoToledo-1996-03-03
+call: congreso
+circumscription: Toledo
+date: '1996-03-03'
+real: true
+seats: 5
+threshold_percent: 3
+census: 407464
+participation: 342874
+abstention: 64590
+nullvotes: 2296
+blankvotes: 2720
+candidatures:
+- id: PP
+  votes: 164313
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 142262
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 27904
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UC
+  votes: 1011
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRV
+  votes: 680
+  name: PARTIDO ROJI-VERDE
+  seats: 0
+- id: PRCM
+  votes: 642
+  name: PARTIDO REGIONALISTA DE CASTILLA-LA MANCHA
+  seats: 0
+- id: FEA
+  votes: 329
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: TC-PNC
+  votes: 309
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PH
+  votes: 214
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PRT
+  votes: 194
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0

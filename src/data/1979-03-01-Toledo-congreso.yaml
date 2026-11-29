@@ -1,0 +1,53 @@
+name: congresoToledo-1979-03-01
+call: congreso
+circumscription: Toledo
+date: '1979-03-01'
+real: true
+seats: 5
+threshold_percent: 3
+census: 345126
+participation: 268645
+abstention: 76481
+nullvotes: 2945
+blankvotes: 499
+candidatures:
+- id: UCD
+  votes: 110700
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 85288
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PCE
+  votes: 28961
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 19383
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: CD
+  votes: 14933
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PSOE-H
+  votes: 1753
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: PTE
+  votes: 1692
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: ORT
+  votes: 1421
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: FJONSA
+  votes: 637
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: FEA
+  votes: 433
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0

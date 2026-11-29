@@ -1,0 +1,45 @@
+name: congresoOurense-1996-03-03
+call: congreso
+circumscription: Ourense
+date: '1996-03-03'
+real: true
+seats: 4
+threshold_percent: 3
+census: 327706
+participation: 232203
+abstention: 95503
+nullvotes: 1981
+blankvotes: 1583
+candidatures:
+- id: PP
+  votes: 112326
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 83474
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: BNG
+  votes: 27779
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 3915
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LVE
+  votes: 611
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: UC
+  votes: 231
+  name: UNION CENTRISTA
+  seats: 0
+- id: FPG
+  votes: 193
+  name: FRENTE POPULAR GALEGA
+  seats: 0
+- id: PH
+  votes: 110
+  name: PARTIDO HUMANISTA
+  seats: 0

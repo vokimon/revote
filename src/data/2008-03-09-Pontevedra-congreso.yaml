@@ -1,0 +1,81 @@
+name: congresoPontevedra-2008-03-09
+call: congreso
+circumscription: Pontevedra
+date: '2008-03-09'
+real: true
+seats: 7
+threshold_percent: 3
+census: 868560
+participation: 619118
+abstention: 249442
+nullvotes: 4617
+blankvotes: 6471
+candidatures:
+- id: P.P.
+  votes: 268446
+  name: PARTIDO POPULAR
+  seats: 3
+- id: P.S.O.E.
+  votes: 249086
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: B.N.G.
+  votes: 70735
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 1
+- id: I.U.
+  votes: 9623
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 3373
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 1444
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: LV-GV
+  votes: 1030
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: LVE
+  votes: 943
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: P.S.D.
+  votes: 865
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: PUM+J
+  votes: 575
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: C's
+  votes: 396
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PH
+  votes: 386
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE de las JONS
+  votes: 380
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PFyV
+  votes: 321
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: D.N.
+  votes: 213
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FRENTE
+  votes: 114
+  name: FRENTE ESPAÑOL
+  seats: 0
+- id: AES
+  votes: 100
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

@@ -1,0 +1,61 @@
+name: congresoValencia-2019-04-28
+call: congreso
+circumscription: Valencia
+date: '2019-04-28'
+real: true
+seats: 15
+threshold_percent: 3
+census: 1964556
+participation: 1471825
+abstention: 492731
+nullvotes: 15298
+blankvotes: 9156
+candidatures:
+- id: PSOE
+  votes: 394703
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 255868
+  name: PARTIDO POPULAR
+  seats: 3
+- id: Cs
+  votes: 254360
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 3
+- id: PODEMOS-IU-EQUO
+  votes: 211527
+  name: UNIDAS PODEMOS
+  seats: 2
+- id: VOX
+  votes: 170070
+  name: VOX
+  seats: 2
+- id: COMPROMÍS 2019
+  votes: 126078
+  name: 'COMPROMÍS: BLOC-INICIATIVA-VERDSEQUO'
+  seats: 1
+- id: PACMA
+  votes: 20923
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UIG-SOM-CUIDES
+  votes: 4473
+  name: SOM VALENCIANS EN MOVIMENT
+  seats: 0
+- id: AVANT ADELANTE LOS VERDES
+  votes: 3563
+  name: AVANT ADELANTE LOS VERDES
+  seats: 0
+- id: ERPV
+  votes: 2156
+  name: ESQUERRA REPUBLICANA DEL PAÍS VALENCIÀ
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 2108
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 1542
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

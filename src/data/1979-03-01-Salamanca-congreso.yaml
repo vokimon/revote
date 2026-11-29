@@ -1,0 +1,65 @@
+name: congresoSalamanca-1979-03-01
+call: congreso
+circumscription: Salamanca
+date: '1979-03-01'
+real: true
+seats: 4
+threshold_percent: 3
+census: 277145
+participation: 198518
+abstention: 78627
+nullvotes: 3420
+blankvotes: 1210
+candidatures:
+- id: UCD
+  votes: 104328
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 51866
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CD
+  votes: 14992
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PCE
+  votes: 7837
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CIC
+  votes: 6115
+  name: CANDIDATURA INDEPENDIENTE DEL CAMPO
+  seats: 0
+- id: PSOE-H
+  votes: 2642
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: UN
+  votes: 1946
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 1133
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: ORT
+  votes: 831
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: LCR
+  votes: 692
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: IR
+  votes: 587
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: MC-OIC
+  votes: 487
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: FJONSA
+  votes: 432
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0

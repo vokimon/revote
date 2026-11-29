@@ -1,0 +1,57 @@
+name: congresoAlbacete-2019-11-10
+call: congreso
+circumscription: Albacete
+date: '2019-11-10'
+real: true
+seats: 4
+threshold_percent: 3
+census: 309996
+participation: 216917
+abstention: 93079
+nullvotes: 2613
+blankvotes: 1822
+candidatures:
+- id: PSOE
+  votes: 69848
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 58835
+  name: PARTIDO POPULAR
+  seats: 1
+- id: VOX
+  votes: 44306
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU
+  votes: 20771
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 15947
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1651
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 375
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 222
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PDSJE
+  votes: 197
+  name: PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS
+  seats: 0
+- id: PCPE
+  votes: 177
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCTE
+  votes: 153
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

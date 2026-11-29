@@ -1,0 +1,41 @@
+name: congresoLugo-2016-06-26
+call: congreso
+circumscription: Lugo
+date: '2016-06-26'
+real: true
+seats: 4
+threshold_percent: 3
+census: 348561
+participation: 196272
+abstention: 152289
+nullvotes: 3315
+blankvotes: 2088
+candidatures:
+- id: PP
+  votes: 91516
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 45796
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-EN MAREA-ANOVA-EU
+  votes: 32752
+  name: EN MAREA
+  seats: 1
+- id: C's
+  votes: 13343
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: BNG-NÓS
+  votes: 5009
+  name: BNG-NÓS CANDIDATURA GALEGA
+  seats: 0
+- id: PACMA
+  votes: 1939
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 514
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

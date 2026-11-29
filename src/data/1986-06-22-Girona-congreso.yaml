@@ -1,0 +1,77 @@
+name: congresoGirona-1986-06-22
+call: congreso
+circumscription: Girona
+date: '1986-06-22'
+real: true
+seats: 5
+threshold_percent: 3
+census: 368241
+participation: 263854
+abstention: 104387
+nullvotes: 2522
+blankvotes: 1051
+candidatures:
+- id: CIU
+  votes: 119963
+  name: CONVERGENCIA I UNIO
+  seats: 3
+- id: PSOE
+  votes: 82116
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP-PL
+  votes: 25892
+  name: COALICION POPULAR
+  seats: 0
+- id: ERC
+  votes: 9118
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: CDS
+  votes: 6705
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 6659
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: AV
+  votes: 3114
+  name: LISTA ALTERNATIVA VERDE
+  seats: 0
+- id: PST
+  votes: 1633
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCC
+  votes: 1603
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0
+- id: MUC
+  votes: 872
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PSDC
+  votes: 664
+  name: PARTIT SOCIALDEMOCRATA DE CATALUNYA
+  seats: 0
+- id: POSI
+  votes: 510
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: FE-JONS
+  votes: 377
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UPR
+  votes: 369
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: UCE
+  votes: 359
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PORE
+  votes: 327
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0

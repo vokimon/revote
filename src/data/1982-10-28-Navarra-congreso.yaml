@@ -1,0 +1,69 @@
+name: congresoNavarra-1982-10-28
+call: congreso
+circumscription: Navarra
+date: '1982-10-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 375846
+participation: 305693
+abstention: 70153
+nullvotes: 7682
+blankvotes: 1885
+candidatures:
+- id: PSOE
+  votes: 112186
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP
+  votes: 76255
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: HB
+  votes: 34744
+  name: AGRUPACION ELECTORES HERRI BATASUNA
+  seats: 0
+- id: UCD
+  votes: 31245
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: EAJ-PNV
+  votes: 16363
+  name: PARTIDO NACIONALISTA VASCO-EUZKO ALDERDI JELTZALEA
+  seats: 0
+- id: CDS
+  votes: 12278
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: EE
+  votes: 8399
+  name: EUSKADIKO EZKERRA - IZQUIERDA PARA EL SOCIALISMO
+  seats: 0
+- id: PCE
+  votes: 2144
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 1088
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 459
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PCE (M-L)
+  votes: 311
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: UCE
+  votes: 278
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CUC
+  votes: 235
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: LC (COSI)
+  votes: 141
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0

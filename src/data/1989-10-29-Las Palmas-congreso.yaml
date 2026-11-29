@@ -1,0 +1,81 @@
+name: congresoLas Palmas-1989-10-29
+call: congreso
+circumscription: Las Palmas
+date: '1989-10-29'
+real: true
+seats: 7
+threshold_percent: 3
+census: 562805
+participation: 357617
+abstention: 205188
+nullvotes: 2884
+blankvotes: 1782
+candidatures:
+- id: PSOE
+  votes: 113675
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: CDS
+  votes: 86121
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 2
+- id: PP
+  votes: 73443
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 35818
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: ACN
+  votes: 13244
+  name: ASAMBLEA CANARIA NACIONALISTA
+  seats: 0
+- id: IGC
+  votes: 6371
+  name: INDEPENDIENTES DE GRAN CANARIA
+  seats: 0
+- id: AIC
+  votes: 6333
+  name: AGRUPACIONES INDEPENDIENTES DE CANARIAS
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 6211
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LV-LV
+  votes: 2999
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: LVE
+  votes: 2576
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 1523
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: SEV
+  votes: 1411
+  name: SIETE ESTRELLAS VERDES
+  seats: 0
+- id: PCPE
+  votes: 979
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PTE-UC
+  votes: 810
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PH
+  votes: 574
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: TAGOROR
+  votes: 472
+  name: TAGOROR O ASAMBLEA CONEJERA DE LANZAROTE
+  seats: 0
+- id: FE-JONS
+  votes: 391
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0

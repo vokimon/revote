@@ -1,0 +1,53 @@
+name: congresoSalamanca-1996-03-03
+call: congreso
+circumscription: Salamanca
+date: '1996-03-03'
+real: true
+seats: 4
+threshold_percent: 3
+census: 307289
+participation: 243171
+abstention: 64118
+nullvotes: 1459
+blankvotes: 3367
+candidatures:
+- id: PP
+  votes: 130734
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 84687
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 19526
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: URCL
+  votes: 1289
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: PREPAL
+  votes: 702
+  name: SALAMANCA, ZAMORA, LEON
+  seats: 0
+- id: UC
+  votes: 600
+  name: UNION CENTRISTA
+  seats: 0
+- id: PH
+  votes: 227
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PRT
+  votes: 226
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: TC-PNC
+  votes: 183
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: FEA
+  votes: 171
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0

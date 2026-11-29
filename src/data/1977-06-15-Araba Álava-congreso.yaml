@@ -1,0 +1,73 @@
+name: congresoAraba - Álava-1977-06-15
+call: congreso
+circumscription: Araba - Álava
+date: '1977-06-15'
+real: true
+seats: 4
+threshold_percent: 3
+census: 153080
+participation: 126968
+abstention: 26112
+nullvotes: 2756
+blankvotes: 245
+candidatures:
+- id: UCD
+  votes: 38338
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 34244
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PNV
+  votes: 21708
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: AP
+  votes: 7927
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PCE
+  votes: 3906
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: DCV
+  votes: 3439
+  name: DEMOCRACIA CRISTIANA VASCA
+  seats: 0
+- id: ASDCI
+  votes: 3324
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: ESB
+  votes: 2756
+  name: PARTIDO SOCIALISTA VASCO
+  seats: 0
+- id: INDEP
+  votes: 2622
+  name: INDEPENDIENTE
+  seats: 0
+- id: INDEP
+  votes: 2347
+  name: INDEPENDIENTE
+  seats: 0
+- id: PSP-US
+  votes: 1677
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: FDI
+  votes: 791
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: INDEP
+  votes: 492
+  name: INDEPENDIENTE
+  seats: 0
+- id: FJONSA
+  votes: 216
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: PPROV
+  votes: 180
+  name: PARTIDO PROVERISTA
+  seats: 0

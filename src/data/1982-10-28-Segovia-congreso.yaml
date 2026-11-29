@@ -1,0 +1,57 @@
+name: congresoSegovia-1982-10-28
+call: congreso
+circumscription: Segovia
+date: '1982-10-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 112316
+participation: 94734
+abstention: 17582
+nullvotes: 2115
+blankvotes: 919
+candidatures:
+- id: AP-PDP
+  votes: 35483
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: PSOE
+  votes: 34375
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: UCD
+  votes: 9680
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 6967
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PRE
+  votes: 1984
+  name: PARTIDO RURALISTA ESPAÑOL
+  seats: 0
+- id: PCE
+  votes: 1348
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 1074
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 413
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: UCE
+  votes: 142
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: LC (COSI)
+  votes: 122
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0
+- id: CUC
+  votes: 112
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0

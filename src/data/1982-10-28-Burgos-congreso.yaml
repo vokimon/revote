@@ -1,0 +1,65 @@
+name: congresoBurgos-1982-10-28
+call: congreso
+circumscription: Burgos
+date: '1982-10-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 273611
+participation: 216779
+abstention: 56832
+nullvotes: 4965
+blankvotes: 1667
+candidatures:
+- id: AP-PDP
+  votes: 90969
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: PSOE
+  votes: 79626
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: UCD
+  votes: 20609
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 10404
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 3737
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 1724
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 919
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: UCE
+  votes: 660
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: SE
+  votes: 630
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: PCE (M-L)
+  votes: 366
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: CUC
+  votes: 360
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: LCR-MC
+  votes: 97
+  name: COALICION ELECTORAL IZQUIERDA COMUNISTA
+  seats: 0
+- id: FE-JONS
+  votes: 46
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

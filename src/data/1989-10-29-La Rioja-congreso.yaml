@@ -1,0 +1,57 @@
+name: congresoLa Rioja-1989-10-29
+call: congreso
+circumscription: La Rioja
+date: '1989-10-29'
+real: true
+seats: 4
+threshold_percent: 3
+census: 207009
+participation: 149134
+abstention: 57875
+nullvotes: 1326
+blankvotes: 1775
+candidatures:
+- id: PP
+  votes: 60737
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 58678
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CDS
+  votes: 10620
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 9495
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LVE
+  votes: 1893
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 1823
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PST
+  votes: 848
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: CSD
+  votes: 769
+  name: COALICION SOCIALDEMOCRATA
+  seats: 0
+- id: PTE-UC
+  votes: 679
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PCPE
+  votes: 271
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 220
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0

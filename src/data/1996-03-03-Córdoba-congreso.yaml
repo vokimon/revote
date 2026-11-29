@@ -1,0 +1,53 @@
+name: congresoCórdoba-1996-03-03
+call: congreso
+circumscription: Córdoba
+date: '1996-03-03'
+real: true
+seats: 7
+threshold_percent: 3
+census: 603879
+participation: 497080
+abstention: 106799
+nullvotes: 2796
+blankvotes: 3415
+candidatures:
+- id: PSOE
+  votes: 220659
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 163155
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 91773
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PA
+  votes: 13194
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PCPE
+  votes: 711
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PRT
+  votes: 295
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: NA
+  votes: 290
+  name: NACION ANDALUZA
+  seats: 0
+- id: UC
+  votes: 281
+  name: UNION CENTRISTA
+  seats: 0
+- id: FEA
+  votes: 266
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PH
+  votes: 245
+  name: PARTIDO HUMANISTA
+  seats: 0

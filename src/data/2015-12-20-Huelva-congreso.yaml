@@ -1,0 +1,57 @@
+name: congresoHuelva-2015-12-20
+call: congreso
+circumscription: Huelva
+date: '2015-12-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 396415
+participation: 262151
+abstention: 134264
+nullvotes: 3061
+blankvotes: 2409
+candidatures:
+- id: PSOE
+  votes: 95637
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 74353
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS
+  votes: 39435
+  name: PODEMOS
+  seats: 1
+- id: C's
+  votes: 30776
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 11786
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 2385
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 1014
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 460
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 336
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 307
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: DN
+  votes: 192
+  name: DEMOCRACIA NACIONAL
+  seats: 0

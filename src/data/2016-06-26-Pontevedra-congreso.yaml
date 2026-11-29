@@ -1,0 +1,53 @@
+name: congresoPontevedra-2016-06-26
+call: congreso
+circumscription: Pontevedra
+date: '2016-06-26'
+real: true
+seats: 7
+threshold_percent: 3
+census: 901233
+participation: 551762
+abstention: 349471
+nullvotes: 7089
+blankvotes: 4418
+candidatures:
+- id: PP
+  votes: 208921
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PODEMOS-EN MAREA-ANOVA-EU
+  votes: 137088
+  name: EN MAREA
+  seats: 2
+- id: PSOE
+  votes: 118816
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: C's
+  votes: 48302
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: BNG-NÓS
+  votes: 16793
+  name: BNG-NÓS CANDIDATURA GALEGA
+  seats: 0
+- id: PACMA
+  votes: 6497
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1360
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: UPyD
+  votes: 975
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EB
+  votes: 785
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PCPE
+  votes: 718
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

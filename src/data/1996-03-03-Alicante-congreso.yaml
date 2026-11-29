@@ -1,0 +1,73 @@
+name: congresoAlicante-1996-03-03
+call: congreso
+circumscription: Alicante
+date: '1996-03-03'
+real: true
+seats: 11
+threshold_percent: 3
+census: 1027866
+participation: 841562
+abstention: 186304
+nullvotes: 4712
+blankvotes: 6997
+candidatures:
+- id: PP
+  votes: 382321
+  name: PARTIDO POPULAR
+  seats: 5
+- id: PSOE
+  votes: 335149
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: IU
+  votes: 88772
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: LVE
+  votes: 6707
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: UPV-BN
+  votes: 5586
+  name: UNITAT DEL POBLE VALENCIA-BLOC NACIONALISTA
+  seats: 0
+- id: UV
+  votes: 4292
+  name: UNIO VALENCIANA
+  seats: 0
+- id: PCPE
+  votes: 1825
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UC
+  votes: 1239
+  name: UNION CENTRISTA
+  seats: 0
+- id: ERC
+  votes: 1034
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: FEA
+  votes: 818
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: UPRA
+  votes: 651
+  name: UNION PROVINCIAL ALICANTINA
+  seats: 0
+- id: PRT
+  votes: 473
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: PH
+  votes: 370
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AR
+  votes: 324
+  name: ACCION REPUBLICANA
+  seats: 0
+- id: ENV
+  votes: 292
+  name: ESQUERRA NACIONALISTA VALENCIANA
+  seats: 0

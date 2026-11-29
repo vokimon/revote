@@ -1,0 +1,61 @@
+name: congresoMadrid-2019-11-10
+call: congreso
+circumscription: Madrid
+date: '2019-11-10'
+real: true
+seats: 37
+threshold_percent: 3
+census: 5088093
+participation: 3591464
+abstention: 1496629
+nullvotes: 28317
+blankvotes: 28783
+candidatures:
+- id: PSOE
+  votes: 957401
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 10
+- id: PP
+  votes: 887474
+  name: PARTIDO POPULAR
+  seats: 10
+- id: VOX
+  votes: 653476
+  name: VOX
+  seats: 7
+- id: PODEMOS-IU
+  votes: 463629
+  name: UNIDAS PODEMOS
+  seats: 5
+- id: Cs
+  votes: 323076
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 3
+- id: MÁS PAÍS-EQUO
+  votes: 201389
+  name: MÁS PAÍS-EQUO
+  seats: 2
+- id: PACMA
+  votes: 31983
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 5129
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 4305
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PH
+  votes: 2508
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PCPE
+  votes: 2099
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCTE
+  votes: 1895
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

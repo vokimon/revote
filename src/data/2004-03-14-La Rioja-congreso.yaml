@@ -1,0 +1,57 @@
+name: congresoLa Rioja-2004-03-14
+call: congreso
+circumscription: La Rioja
+date: '2004-03-14'
+real: true
+seats: 4
+threshold_percent: 3
+census: 234776
+participation: 186545
+abstention: 48231
+nullvotes: 1446
+blankvotes: 3827
+candidatures:
+- id: PP
+  votes: 92441
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 81390
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 5115
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CENB
+  votes: 926
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PFyV
+  votes: 434
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: CDS
+  votes: 272
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IR
+  votes: 253
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: FE
+  votes: 154
+  name: LA FALANGE
+  seats: 0
+- id: DN
+  votes: 123
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: MSR
+  votes: 101
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: PC
+  votes: 63
+  name: PARTIDO CARLISTA
+  seats: 0

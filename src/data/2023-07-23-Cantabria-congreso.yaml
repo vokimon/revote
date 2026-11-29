@@ -1,7 +1,7 @@
-name: congresoCantabria-2023-07
+name: congresoCantabria-2023-07-23
 call: congreso
 circumscription: Cantabria
-date: 2023-07
+date: '2023-07-23'
 real: true
 seats: 5
 threshold_percent: 3
@@ -29,17 +29,17 @@ candidatures:
   seats: 0
 - id: PACMA
   votes: 2089
-  name: PACMA
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
   seats: 0
 - id: FO
   votes: 790
-  name: FORO
+  name: FRENTE OBRERO
   seats: 0
 - id: PCTE
   votes: 598
   name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
   seats: 0
-- id: Recortes0
+- id: RECORTES CERO
   votes: 533
-  name: Recortes 0
+  name: RECORTES CERO
   seats: 0

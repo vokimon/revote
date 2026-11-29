@@ -1,0 +1,57 @@
+name: congresoLeón-2019-11-10
+call: congreso
+circumscription: León
+date: '2019-11-10'
+real: true
+seats: 4
+threshold_percent: 3
+census: 432073
+participation: 265711
+abstention: 166362
+nullvotes: 3032
+blankvotes: 2710
+candidatures:
+- id: PSOE
+  votes: 87896
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 74672
+  name: PARTIDO POPULAR
+  seats: 1
+- id: VOX
+  votes: 40884
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU
+  votes: 27478
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 16731
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: UPL
+  votes: 9588
+  name: UNIÓN DEL PUEBLO LEONÉS
+  seats: 0
+- id: PACMA
+  votes: 1505
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PCTE
+  votes: 379
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PREPAL
+  votes: 341
+  name: PARTIDO REGIONALISTA DEL PAÍS LEONÉS
+  seats: 0
+- id: PUM+J
+  votes: 317
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 178
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

@@ -1,0 +1,73 @@
+name: congresoSevilla-1982-10-28
+call: congreso
+circumscription: Sevilla
+date: '1982-10-28'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1002070
+participation: 813317
+abstention: 188753
+nullvotes: 12322
+blankvotes: 2271
+candidatures:
+- id: PSOE
+  votes: 496543
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 8
+- id: AP-PDP
+  votes: 176054
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 3
+- id: PCE
+  votes: 57272
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 1
+- id: UCD
+  votes: 30004
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PSA-PA
+  votes: 23375
+  name: PARTIDO SOCIALISTA DE ANDALUCIA - PARTIDO ANDALUZ
+  seats: 0
+- id: CDS
+  votes: 5775
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PST
+  votes: 2568
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 2227
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PCOE
+  votes: 2017
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: SE
+  votes: 718
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: LC (COSI)
+  votes: 599
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0
+- id: PCE (M-L)
+  votes: 520
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: MFE
+  votes: 376
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: FE-I
+  votes: 341
+  name: FALANGE ESPAÑOLA INDEPENDIENTE
+  seats: 0
+- id: UCE
+  votes: 335
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0

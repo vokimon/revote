@@ -1,0 +1,57 @@
+name: congresoAlbacete-2015-12-20
+call: congreso
+circumscription: Albacete
+date: '2015-12-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 310674
+participation: 233882
+abstention: 76792
+nullvotes: 2300
+blankvotes: 1727
+candidatures:
+- id: PP
+  votes: 85241
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 65205
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C's
+  votes: 33755
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PODEMOS
+  votes: 32320
+  name: PODEMOS
+  seats: 0
+- id: IU-UPeC
+  votes: 9306
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 1583
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 1146
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 538
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 305
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 251
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PLD
+  votes: 205
+  name: PARTIDO LIBERAL DE DERECHAS
+  seats: 0

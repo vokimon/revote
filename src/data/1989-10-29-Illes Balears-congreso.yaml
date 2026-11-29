@@ -1,0 +1,73 @@
+name: congresoIlles Balears-1989-10-29
+call: congreso
+circumscription: Illes Balears
+date: '1989-10-29'
+real: true
+seats: 6
+threshold_percent: 3
+census: 548939
+participation: 348779
+abstention: 200160
+nullvotes: 4098
+blankvotes: 2976
+candidatures:
+- id: PP
+  votes: 140163
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 118833
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: CDS
+  votes: 31671
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 17555
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV-LV
+  votes: 8762
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 8709
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PSM-ENE
+  votes: 7989
+  name: COALICION ELECTORAL ESQUERRA NACIONALISTA
+  seats: 0
+- id: UB
+  votes: 2883
+  name: UNIO BALEAR
+  seats: 0
+- id: PST
+  votes: 1621
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCPE
+  votes: 1050
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PTE-UC
+  votes: 772
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: FE-JONS
+  votes: 541
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PORE
+  votes: 431
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: PRB
+  votes: 398
+  name: PARTIDO RADICAL BALEAR
+  seats: 0
+- id: AR
+  votes: 327
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0

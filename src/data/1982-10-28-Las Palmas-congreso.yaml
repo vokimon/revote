@@ -1,0 +1,73 @@
+name: congresoLas Palmas-1982-10-28
+call: congreso
+circumscription: Las Palmas
+date: '1982-10-28'
+real: true
+seats: 6
+threshold_percent: 3
+census: 451580
+participation: 346873
+abstention: 104707
+nullvotes: 11574
+blankvotes: 1748
+candidatures:
+- id: PSOE
+  votes: 109366
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP
+  votes: 97701
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: UCD
+  votes: 45905
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: CC
+  votes: 25792
+  name: CONVERGENCIA CANARIA
+  seats: 0
+- id: CDS
+  votes: 19705
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: UPC
+  votes: 16241
+  name: UNION DEL PUEBLO CANARIO
+  seats: 0
+- id: AC-CC
+  votes: 12625
+  name: ASAMBLEA CANARIA - COORDINADORA CANARIA
+  seats: 0
+- id: PST
+  votes: 1746
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PNC
+  votes: 1051
+  name: PARTIDO NACIONALISTA CANARIO
+  seats: 0
+- id: FN
+  votes: 758
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PCE (M-L)
+  votes: 625
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: UCE
+  votes: 602
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: SE
+  votes: 574
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: LCR-MC
+  votes: 443
+  name: COALICION ELECTORAL IZQUIERDA COMUNISTA
+  seats: 0
+- id: LC (COSI)
+  votes: 417
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0

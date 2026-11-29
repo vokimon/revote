@@ -1,0 +1,53 @@
+name: congresoLeón-2011-11-20
+call: congreso
+circumscription: León
+date: '2011-11-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 447708
+participation: 297906
+abstention: 149802
+nullvotes: 4616
+blankvotes: 5470
+candidatures:
+- id: PP
+  votes: 152672
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 100210
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU-LV
+  votes: 15598
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 13672
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 2154
+  name: EQUO
+  seats: 0
+- id: PREPAL
+  votes: 1221
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: PACMA
+  votes: 1074
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 565
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 502
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UCE
+  votes: 152
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

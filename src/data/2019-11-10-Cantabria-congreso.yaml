@@ -1,0 +1,65 @@
+name: congresoCantabria-2019-11-10
+call: congreso
+circumscription: Cantabria
+date: '2019-11-10'
+real: true
+seats: 5
+threshold_percent: 3
+census: 501676
+participation: 329821
+abstention: 171855
+nullvotes: 2732
+blankvotes: 1667
+candidatures:
+- id: PP
+  votes: 84583
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 76028
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PRC
+  votes: 68830
+  name: PARTIDO REGIONALISTA DE CANTABRIA
+  seats: 1
+- id: VOX
+  votes: 48827
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU
+  votes: 28376
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 15609
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1856
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PCPE
+  votes: 262
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: EB
+  votes: 259
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PCTE
+  votes: 247
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 232
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 187
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: P-LIB
+  votes: 126
+  name: PARTIDO LIBERTARIO
+  seats: 0

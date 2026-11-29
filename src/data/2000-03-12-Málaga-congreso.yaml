@@ -1,0 +1,77 @@
+name: congresoMálaga-2000-03-12
+call: congreso
+circumscription: Málaga
+date: '2000-03-12'
+real: true
+seats: 10
+threshold_percent: 3
+census: 1006029
+participation: 654099
+abstention: 351930
+nullvotes: 4814
+blankvotes: 9250
+candidatures:
+- id: PP
+  votes: 282229
+  name: PARTIDO POPULAR
+  seats: 5
+- id: PSOE-PROGR.
+  votes: 253630
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 4
+- id: IU
+  votes: 52723
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PA
+  votes: 33566
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: GIL
+  votes: 10570
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: IA
+  votes: 1599
+  name: IZQUIERDA ANDALUZA
+  seats: 0
+- id: PCPE
+  votes: 1292
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 780
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: NA
+  votes: 721
+  name: NACION ANDALUZA
+  seats: 0
+- id: A
+  votes: 666
+  name: ASAMBLEA DE ANDALUCIA
+  seats: 0
+- id: PLN
+  votes: 482
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: FE
+  votes: 479
+  name: LA FALANGE
+  seats: 0
+- id: UC-CDS
+  votes: 441
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: UN
+  votes: 314
+  name: UNION NACIONAL
+  seats: 0
+- id: PADE
+  votes: 300
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: ES2000
+  votes: 243
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0

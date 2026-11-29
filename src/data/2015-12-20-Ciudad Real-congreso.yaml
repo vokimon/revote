@@ -1,0 +1,53 @@
+name: congresoCiudad Real-2015-12-20
+call: congreso
+circumscription: Ciudad Real
+date: '2015-12-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 401885
+participation: 299003
+abstention: 102882
+nullvotes: 3427
+blankvotes: 2282
+candidatures:
+- id: PP
+  votes: 113451
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 91959
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS
+  votes: 36879
+  name: PODEMOS
+  seats: 0
+- id: C's
+  votes: 36477
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 9834
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 1949
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 1625
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 560
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 386
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: DN
+  votes: 174
+  name: DEMOCRACIA NACIONAL
+  seats: 0

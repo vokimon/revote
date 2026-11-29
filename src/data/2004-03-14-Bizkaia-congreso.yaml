@@ -1,0 +1,77 @@
+name: congresoBizkaia-2004-03-14
+call: congreso
+circumscription: Bizkaia
+date: '2004-03-14'
+real: true
+seats: 9
+threshold_percent: 3
+census: 974742
+participation: 739164
+abstention: 235578
+nullvotes: 45979
+blankvotes: 8754
+candidatures:
+- id: EAJ-PNV
+  votes: 258488
+  name: EUSKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 4
+- id: PSOE
+  votes: 185514
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 129889
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 59493
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EA
+  votes: 30096
+  name: EUSKO ALKARTASUNA
+  seats: 0
+- id: ARALAR-ZUTIK
+  votes: 12791
+  name: ARALAR-ZUTIK
+  seats: 0
+- id: PKD
+  votes: 2300
+  name: PARTIDO DEL KARMA DEMOCRATICO
+  seats: 0
+- id: PH
+  votes: 1846
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: POSI
+  votes: 1682
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: CDS
+  votes: 789
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IR
+  votes: 407
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: DN
+  votes: 348
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: MSR
+  votes: 264
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: PC
+  votes: 243
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: FE
+  votes: 147
+  name: LA FALANGE
+  seats: 0
+- id: FE de las JONS
+  votes: 134
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

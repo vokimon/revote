@@ -1,0 +1,81 @@
+name: congresoZamora-2008-03-09
+call: congreso
+circumscription: Zamora
+date: '2008-03-09'
+real: true
+seats: 3
+threshold_percent: 3
+census: 179355
+participation: 134297
+abstention: 45058
+nullvotes: 1526
+blankvotes: 1580
+candidatures:
+- id: P.P.
+  votes: 68276
+  name: PARTIDO POPULAR
+  seats: 2
+- id: P.S.O.E.
+  votes: 56793
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: I.U.
+  votes: 3002
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 1234
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PREPAL
+  votes: 491
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: LVE
+  votes: 381
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: PACMA
+  votes: 211
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 152
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: FE de las JONS
+  votes: 92
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: P.C.P.E.
+  votes: 90
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: C's
+  votes: 89
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: D.N.
+  votes: 80
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: UCL
+  votes: 80
+  name: UNION CENTRISTA LIBERAL
+  seats: 0
+- id: PH
+  votes: 76
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: TC
+  votes: 68
+  name: TIERRA COMUNERA
+  seats: 0
+- id: Centristas PCTR
+  votes: 40
+  name: PARTIDO CENTRISTAS
+  seats: 0
+- id: AES
+  votes: 36
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

@@ -1,7 +1,7 @@
-name: congresoBarcelona-2008-03
+name: congresoBarcelona-2008-03-09
 call: congreso
 circumscription: Barcelona
-date: 2008-03
+date: '2008-03-09'
 real: true
 seats: 31
 threshold_percent: 3
@@ -11,29 +11,29 @@ abstention: 1168119
 nullvotes: 12834
 blankvotes: 42672
 candidatures:
-- id: PSC-PSOE
+- id: P.S.O.E.
   votes: 1309171
-  name: PARTIT DELS SOCIALISTES DE CATALUNYA
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
   seats: 16
 - id: CiU
   votes: 547993
   name: CONVERGENCIA I UNIO
   seats: 6
-- id: PP
+- id: P.P.
   votes: 470677
-  name: PARTIT POPULAR/PARTIDO POPULAR
+  name: PARTIDO POPULAR
   seats: 6
 - id: ESQUERRA
   votes: 184558
   name: ESQUERRA REPUBLICANA DE CATALUNYA
   seats: 2
-- id: ICV-EUiA
+- id: I.U.
   votes: 155674
-  name: INICIATIVA PER CATALUNYA VERDS-ESQUERRA UNIDA I ALTERNATIVA
+  name: IZQUIERDA UNIDA
   seats: 1
 - id: C's
   votes: 24220
-  name: CIUTADANS-PARTIDO DE LA CIUDADANIA
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
   seats: 0
 - id: EV-AE
   votes: 12561
@@ -43,9 +43,9 @@ candidatures:
   votes: 8153
   name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
   seats: 0
-- id: EV-LV
+- id: VERDES
   votes: 7324
-  name: ELS VERDS-LOS VERDES
+  name: LOS VERDES
   seats: 0
 - id: UPyD
   votes: 5179
@@ -59,9 +59,9 @@ candidatures:
   votes: 3733
   name: EI ESCONS INSUBMISOS-ALTERNATIVA DELS DEMOCRATES DESCONTENTS
   seats: 0
-- id: PCPC
+- id: P.C.P.E.
   votes: 3100
-  name: PARTIDO COMUNISTA DEL PUEBLO DE CATALUNYA
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
   seats: 0
 - id: PDLPEA
   votes: 3050
@@ -77,19 +77,19 @@ candidatures:
   seats: 0
 - id: P.O.S.I.
   votes: 1486
-  name: PARTIT OBRER SOCIALISTA INTERNACIONALISTA
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
   seats: 0
-- id: IR-PRE
+- id: IR
   votes: 1387
-  name: IZQUIERDA REPUBLICANA-PARTIT REPUBLICA D'ESQUERRA
+  name: IZQUIERDA REPUBLICANA
   seats: 0
 - id: D.N.
   votes: 1326
   name: DEMOCRACIA NACIONAL
   seats: 0
-- id: PFiV
+- id: PFyV
   votes: 1279
-  name: PARTIT FAMILIA I VIDA
+  name: FAMILIA Y VIDA
   seats: 0
 - id: FE de las JONS
   votes: 1102
@@ -105,7 +105,7 @@ candidatures:
   seats: 0
 - id: PH
   votes: 627
-  name: PARTIT HUMANISTA DE CATALUNYA
+  name: PARTIDO HUMANISTA
   seats: 0
 - id: PLCI
   votes: 594
@@ -127,13 +127,13 @@ candidatures:
   votes: 359
   name: ALIANZA NACIONAL
   seats: 0
-- id: L.I.(LIT-CI)
+- id: LI-LITCI
   votes: 321
-  name: LLUITA INTERNACIONALISTA
+  name: LUCHA INTERNACIONALISTA
   seats: 0
-- id: P. C. de C.
+- id: P.C.
   votes: 301
-  name: PARTIT CARLI DE CATALUNYA
+  name: PARTIDO CARLISTA
   seats: 0
 - id: SAIn
   votes: 293

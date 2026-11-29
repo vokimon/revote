@@ -1,0 +1,53 @@
+name: congresoZamora-1996-03-03
+call: congreso
+circumscription: Zamora
+date: '1996-03-03'
+real: true
+seats: 3
+threshold_percent: 3
+census: 181733
+participation: 140307
+abstention: 41426
+nullvotes: 1035
+blankvotes: 1677
+candidatures:
+- id: PP
+  votes: 75223
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 51509
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 7824
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UC
+  votes: 1473
+  name: UNION CENTRISTA
+  seats: 0
+- id: PREPAL
+  votes: 850
+  name: SALAMANCA, ZAMORA, LEON
+  seats: 0
+- id: PIZ
+  votes: 215
+  name: PARTIDO INTERZAMORANO
+  seats: 0
+- id: URCL
+  votes: 184
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: PH
+  votes: 132
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PRT
+  votes: 108
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: TC-PNC
+  votes: 77
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0

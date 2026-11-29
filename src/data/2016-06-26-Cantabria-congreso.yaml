@@ -1,0 +1,61 @@
+name: congresoCantabria-2016-06-26
+call: congreso
+circumscription: Cantabria
+date: '2016-06-26'
+real: true
+seats: 5
+threshold_percent: 3
+census: 498203
+participation: 341348
+abstention: 156855
+nullvotes: 3781
+blankvotes: 2454
+candidatures:
+- id: PP
+  votes: 140252
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 79407
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 59845
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 48626
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PACMA
+  votes: 3369
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 1051
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 713
+  name: VOX
+  seats: 0
+- id: EB
+  votes: 596
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 483
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 468
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 156
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0
+- id: P-LIB
+  votes: 147
+  name: PARTIDO LIBERTARIO
+  seats: 0

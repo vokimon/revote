@@ -1,0 +1,77 @@
+name: congresoGirona-1979-03-01
+call: congreso
+circumscription: Girona
+date: '1979-03-01'
+real: true
+seats: 5
+threshold_percent: 3
+census: 336539
+participation: 240636
+abstention: 95903
+nullvotes: 4042
+blankvotes: 728
+candidatures:
+- id: PSOE
+  votes: 66328
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: UCD
+  votes: 58939
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: CIU
+  votes: 58735
+  name: COALICION CONVERGENCIA Y UNIO
+  seats: 1
+- id: PCE
+  votes: 22261
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: ERFN
+  votes: 9964
+  name: ESQUERRA REPUBLICANA DE CATALUNYA - FRONT NACIONAL
+  seats: 0
+- id: CD
+  votes: 7927
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: UN
+  votes: 2372
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: BEAN
+  votes: 1939
+  name: BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL
+  seats: 0
+- id: OCEBR-UCE
+  votes: 1455
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: PCT
+  votes: 1440
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: IR
+  votes: 1374
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PTE
+  votes: 1229
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: PCARL
+  votes: 517
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: ORT
+  votes: 513
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: MC-OIC
+  votes: 457
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: LCR
+  votes: 416
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0

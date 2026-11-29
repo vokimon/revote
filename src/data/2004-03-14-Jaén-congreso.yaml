@@ -1,0 +1,77 @@
+name: congresoJaén-2004-03-14
+call: congreso
+circumscription: Jaén
+date: '2004-03-14'
+real: true
+seats: 6
+threshold_percent: 3
+census: 525955
+participation: 422857
+abstention: 103098
+nullvotes: 2725
+blankvotes: 4951
+candidatures:
+- id: PSOE
+  votes: 228611
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 143288
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 24483
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 15493
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PSA
+  votes: 1068
+  name: PARTIDO SOCIALISTA DE ANDALUCIA
+  seats: 0
+- id: PH
+  votes: 507
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: CENB
+  votes: 380
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 225
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PFyV
+  votes: 221
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: A
+  votes: 201
+  name: ASAMBLEA DE ANDALUCIA
+  seats: 0
+- id: IR
+  votes: 150
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: DN
+  votes: 134
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 134
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 109
+  name: ESPAÑA 2000
+  seats: 0
+- id: FE
+  votes: 105
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 72
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

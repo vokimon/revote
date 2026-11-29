@@ -1,0 +1,57 @@
+name: congresoMadrid-2023-07-23
+call: congreso
+circumscription: Madrid
+date: '2023-07-23'
+real: true
+seats: 37
+threshold_percent: 3
+census: 5224561
+participation: 3639500
+abstention: 1585061
+nullvotes: 30827
+blankvotes: 28960
+candidatures:
+- id: PP
+  votes: 1463183
+  name: PARTIDO POPULAR
+  seats: 16
+- id: PSOE
+  votes: 1004599
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 10
+- id: SUMAR
+  votes: 557780
+  name: SUMAR
+  seats: 6
+- id: VOX
+  votes: 506164
+  name: VOX
+  seats: 5
+- id: PACMA
+  votes: 21742
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 7652
+  name: FRENTE OBRERO
+  seats: 0
+- id: PUM+J
+  votes: 6749
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO
+  votes: 3784
+  name: RECORTES CERO
+  seats: 0
+- id: PCTE
+  votes: 3407
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 2902
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE de las JONS
+  votes: 1751
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0

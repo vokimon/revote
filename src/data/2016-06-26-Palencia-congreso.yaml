@@ -1,0 +1,53 @@
+name: congresoPalencia-2016-06-26
+call: congreso
+circumscription: Palencia
+date: '2016-06-26'
+real: true
+seats: 3
+threshold_percent: 3
+census: 143769
+participation: 101838
+abstention: 41931
+nullvotes: 1212
+blankvotes: 838
+candidatures:
+- id: PP
+  votes: 45965
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 24751
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 15077
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: C's
+  votes: 12428
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 761
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 273
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 202
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: FE de las JONS
+  votes: 184
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PCPE
+  votes: 90
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 57
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0

@@ -1,0 +1,57 @@
+name: congresoBizkaia-2023-07-23
+call: congreso
+circumscription: Bizkaia
+date: '2023-07-23'
+real: true
+seats: 8
+threshold_percent: 3
+census: 942983
+participation: 614944
+abstention: 328039
+nullvotes: 5251
+blankvotes: 3391
+candidatures:
+- id: EAJ-PNV
+  votes: 164188
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 2
+- id: PSOE
+  votes: 157448
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: EH Bildu
+  votes: 125867
+  name: EUSKAL HERRIA BILDU
+  seats: 2
+- id: PP
+  votes: 70533
+  name: PARTIDO POPULAR
+  seats: 1
+- id: SUMAR
+  votes: 66592
+  name: SUMAR
+  seats: 1
+- id: VOX
+  votes: 16069
+  name: VOX
+  seats: 0
+- id: PACMA
+  votes: 2729
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 929
+  name: FRENTE OBRERO
+  seats: 0
+- id: PUM+J
+  votes: 804
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 618
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO
+  votes: 525
+  name: RECORTES CERO
+  seats: 0

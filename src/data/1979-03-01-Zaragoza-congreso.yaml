@@ -1,0 +1,81 @@
+name: congresoZaragoza-1979-03-01
+call: congreso
+circumscription: Zaragoza
+date: '1979-03-01'
+real: true
+seats: 8
+threshold_percent: 3
+census: 609306
+participation: 431657
+abstention: 177649
+nullvotes: 6926
+blankvotes: 1635
+candidatures:
+- id: UCD
+  votes: 153457
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: PSOE
+  votes: 113600
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PAR
+  votes: 38042
+  name: PARTIDO ARAGONES REGIONALISTA
+  seats: 1
+- id: PCE
+  votes: 34000
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CD
+  votes: 22969
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PTE
+  votes: 19883
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: PSAR - PSDA
+  votes: 17242
+  name: COALICION POR ARAGON
+  seats: 0
+- id: UN
+  votes: 7843
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PSOE-H
+  votes: 4022
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: MC-OIC
+  votes: 2780
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: ORT
+  votes: 2432
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: IR
+  votes: 2086
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PCT
+  votes: 1416
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FJONSA
+  votes: 908
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: PCARL
+  votes: 872
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: LCR
+  votes: 788
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 756
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0

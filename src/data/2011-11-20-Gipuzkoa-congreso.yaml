@@ -1,0 +1,53 @@
+name: congresoGipuzkoa-2011-11-20
+call: congreso
+circumscription: Gipuzkoa
+date: '2011-11-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 575334
+participation: 377119
+abstention: 198215
+nullvotes: 3152
+blankvotes: 4239
+candidatures:
+- id: AMAIUR
+  votes: 130055
+  name: AMAIUR
+  seats: 3
+- id: EAJ-PNV
+  votes: 83703
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: PSOE
+  votes: 78462
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 51362
+  name: PARTIDO POPULAR
+  seats: 1
+- id: IU-LV
+  votes: 12595
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 5734
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 4390
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 1990
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 1038
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: UCE
+  votes: 399
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

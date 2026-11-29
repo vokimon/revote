@@ -1,0 +1,69 @@
+name: congresoLleida-1993-06-06
+call: congreso
+circumscription: Lleida
+date: '1993-06-06'
+real: true
+seats: 4
+threshold_percent: 3
+census: 290983
+participation: 212533
+abstention: 78450
+nullvotes: 1316
+blankvotes: 1618
+candidatures:
+- id: CIU
+  votes: 83092
+  name: CONVERGENCIA I UNIO
+  seats: 2
+- id: PSOE
+  votes: 57218
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 41744
+  name: PARTIDO POPULAR
+  seats: 1
+- id: ERC
+  votes: 15742
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: IU
+  votes: 6798
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 1563
+  name: LOS VERDES
+  seats: 0
+- id: CDS
+  votes: 1310
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PST
+  votes: 614
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: LE
+  votes: 530
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 520
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: POR
+  votes: 155
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: PLN
+  votes: 143
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 98
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: NPS
+  votes: 72
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

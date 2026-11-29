@@ -1,0 +1,37 @@
+name: congresoCeuta-1977-06-15
+call: congreso
+circumscription: Ceuta
+date: '1977-06-15'
+real: true
+seats: 1
+threshold_percent: 3
+census: 31672
+participation: 24578
+abstention: 7094
+nullvotes: 288
+blankvotes: 67
+candidatures:
+- id: UCD
+  votes: 8808
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: PSOE
+  votes: 7886
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: AP
+  votes: 2915
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PSP-US
+  votes: 2763
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: ADEC
+  votes: 1099
+  name: ASOCIACION DE ELECTORES DE CEUTA
+  seats: 0
+- id: RSE
+  votes: 752
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoIlles Balears-1996-03-03
+call: congreso
+circumscription: Illes Balears
+date: '1996-03-03'
+real: true
+seats: 7
+threshold_percent: 3
+census: 606329
+participation: 434288
+abstention: 172041
+nullvotes: 2503
+blankvotes: 4318
+candidatures:
+- id: PP
+  votes: 194859
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 155244
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: IU
+  votes: 33224
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PSM-ENE
+  votes: 24644
+  name: COALICION ELECTORAL PSM-ENE
+  seats: 0
+- id: LVE
+  votes: 9539
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: UM
+  votes: 6943
+  name: UNIO MALLORQUINA
+  seats: 0
+- id: ERC
+  votes: 1802
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: UC
+  votes: 449
+  name: UNION CENTRISTA
+  seats: 0
+- id: CR
+  votes: 384
+  name: COALICION REPUBLICANA
+  seats: 0
+- id: ABA
+  votes: 379
+  name: ALIANCA BALEAR
+  seats: 0

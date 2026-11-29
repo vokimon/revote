@@ -1,0 +1,69 @@
+name: congresoPontevedra-1993-06-06
+call: congreso
+circumscription: Pontevedra
+date: '1993-06-06'
+real: true
+seats: 8
+threshold_percent: 3
+census: 718666
+participation: 510120
+abstention: 208546
+nullvotes: 2999
+blankvotes: 4388
+candidatures:
+- id: PP
+  votes: 239286
+  name: PARTIDO POPULAR
+  seats: 5
+- id: PSOE
+  votes: 175307
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: BNG
+  votes: 43806
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 28948
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 7539
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: LE
+  votes: 1804
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 1759
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: VERDES
+  votes: 1600
+  name: LOS VERDES
+  seats: 0
+- id: PCPE
+  votes: 849
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AG
+  votes: 642
+  name: ALTERNATIVA GALEGA
+  seats: 0
+- id: PH
+  votes: 338
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PB
+  votes: 291
+  name: PARTIDO DE EL BIERZO
+  seats: 0
+- id: NPS
+  votes: 285
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PLN
+  votes: 279
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0

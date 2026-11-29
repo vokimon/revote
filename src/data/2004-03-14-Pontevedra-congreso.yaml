@@ -1,0 +1,69 @@
+name: congresoPontevedra-2004-03-14
+call: congreso
+circumscription: Pontevedra
+date: '2004-03-14'
+real: true
+seats: 7
+threshold_percent: 3
+census: 848707
+participation: 612137
+abstention: 236570
+nullvotes: 4521
+blankvotes: 10009
+candidatures:
+- id: PP
+  votes: 279454
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 228016
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: BNG
+  votes: 70763
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 1
+- id: IU
+  votes: 13158
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PH
+  votes: 1121
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FPG
+  votes: 1067
+  name: FRENTE POPULAR GALEGA
+  seats: 0
+- id: CDS
+  votes: 991
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: AU.TO.NO.MO
+  votes: 911
+  name: PARTIDO DE LOS AUTONOMOS Y PROFESIONALES
+  seats: 0
+- id: CG
+  votes: 611
+  name: COALICION GALEGA
+  seats: 0
+- id: IR
+  votes: 378
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: DN
+  votes: 366
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 308
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 252
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 211
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

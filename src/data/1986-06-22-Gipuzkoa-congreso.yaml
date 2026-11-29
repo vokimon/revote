@@ -1,0 +1,61 @@
+name: congresoGipuzkoa-1986-06-22
+call: congreso
+circumscription: Gipuzkoa
+date: '1986-06-22'
+real: true
+seats: 7
+threshold_percent: 3
+census: 535607
+participation: 350582
+abstention: 185025
+nullvotes: 3336
+blankvotes: 1681
+candidatures:
+- id: EAJ-PNV
+  votes: 99515
+  name: PARTIDO NACIONALISTA VASCO
+  seats: 2
+- id: PSOE
+  votes: 80336
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: HB
+  votes: 80032
+  name: HERRI BATASUNA
+  seats: 2
+- id: EE
+  votes: 37237
+  name: EUSKADIKO EZKERRA
+  seats: 1
+- id: AP-PDP-PL
+  votes: 28155
+  name: COALICION POPULAR
+  seats: 0
+- id: CDS
+  votes: 12487
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 2890
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: MUC
+  votes: 2578
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 1105
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UPR
+  votes: 482
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: UCE
+  votes: 449
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 299
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0

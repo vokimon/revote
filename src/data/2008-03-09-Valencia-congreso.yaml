@@ -1,0 +1,125 @@
+name: congresoValencia-2008-03-09
+call: congreso
+circumscription: Valencia
+date: '2008-03-09'
+real: true
+seats: 16
+threshold_percent: 3
+census: 1899263
+participation: 1502871
+abstention: 396392
+nullvotes: 10318
+blankvotes: 12279
+candidatures:
+- id: P.P.
+  votes: 770413
+  name: PARTIDO POPULAR
+  seats: 9
+- id: P.S.O.E.
+  votes: 599954
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 7
+- id: I.U.
+  votes: 46683
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: BLOC-IDPV-EV-EE
+  votes: 19826
+  name: BLOC-INICIATIVA-VERDS
+  seats: 0
+- id: UPyD
+  votes: 10890
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: CVa
+  votes: 4906
+  name: COALICIO VALENCIANA
+  seats: 0
+- id: EV-LV
+  votes: 3869
+  name: ELS VERDS-LOS VERDES
+  seats: 0
+- id: ESQUERRA
+  votes: 3602
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: LV-GV
+  votes: 2987
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: RCN-NOK
+  votes: 2489
+  name: REPRESENTACION CANNABICA NAVARRA
+  seats: 0
+- id: PACMA
+  votes: 2257
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: E-2000
+  votes: 2220
+  name: ESPAÑA 2000
+  seats: 0
+- id: P.S.D.
+  votes: 1512
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: C's
+  votes: 1177
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: O.N.V.
+  votes: 1077
+  name: OPCIO NACIONALISTA VALENCIANA
+  seats: 0
+- id: PUM+J
+  votes: 1006
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 749
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: CENB
+  votes: 729
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: D.N.
+  votes: 525
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PFyV
+  votes: 511
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: FE de las JONS
+  votes: 502
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: P.O.S.I.
+  votes: 478
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: plRV
+  votes: 429
+  name: PER LA REPUBLICA VALENCIANA
+  seats: 0
+- id: PH
+  votes: 390
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: IRV
+  votes: 387
+  name: IDENTITAT REGNE DE VALENCIA
+  seats: 0
+- id: AES
+  votes: 250
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: F.A.
+  votes: 230
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: A.u.N.
+  votes: 226
+  name: ALIANZA NACIONAL
+  seats: 0

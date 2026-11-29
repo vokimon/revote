@@ -1,0 +1,73 @@
+name: congresoCastellón-2019-11-10
+call: congreso
+circumscription: Castellón
+date: '2019-11-10'
+real: true
+seats: 5
+threshold_percent: 3
+census: 420741
+participation: 297492
+abstention: 123249
+nullvotes: 3023
+blankvotes: 2238
+candidatures:
+- id: PSOE
+  votes: 84078
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 70176
+  name: PARTIDO POPULAR
+  seats: 1
+- id: VOX
+  votes: 54849
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU
+  votes: 39251
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: Cs
+  votes: 20302
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: MÉS COMPROMÍS
+  votes: 18140
+  name: MÉS COMPROMÍS
+  seats: 0
+- id: PACMA
+  votes: 2483
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: ERPV
+  votes: 1106
+  name: ESQUERRA REPUBLICANA DEL PAÍS VALENCIÀ
+  seats: 0
+- id: AVANT ADELANTE LOS VERDES
+  votes: 405
+  name: AVANT ADELANTE LOS VERDES
+  seats: 0
+- id: PCOE
+  votes: 379
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PUM+J
+  votes: 370
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 257
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 194
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 137
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: AUNACV
+  votes: 104
+  name: AUNA COMUNITAT VALENCIANA
+  seats: 0

@@ -1,0 +1,61 @@
+name: congresoZaragoza-2015-12-20
+call: congreso
+circumscription: Zaragoza
+date: '2015-12-20'
+real: true
+seats: 7
+threshold_percent: 3
+census: 735079
+participation: 537626
+abstention: 197453
+nullvotes: 3894
+blankvotes: 4657
+candidatures:
+- id: PP
+  votes: 161662
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 118936
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS
+  votes: 102596
+  name: PODEMOS
+  seats: 1
+- id: C's
+  votes: 95130
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: IU-UPeC
+  votes: 34869
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: UPYD
+  votes: 4514
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 4057
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 2967
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: VOX
+  votes: 1849
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 1088
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 845
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: Independien
+  votes: 562
+  name: INDEPENDIENTES POR ARAGÓN
+  seats: 0

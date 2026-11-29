@@ -1,0 +1,65 @@
+name: congresoÁvila-1993-06-06
+call: congreso
+circumscription: Ávila
+date: '1993-06-06'
+real: true
+seats: 3
+threshold_percent: 3
+census: 144127
+participation: 115248
+abstention: 28879
+nullvotes: 1035
+blankvotes: 894
+candidatures:
+- id: PP
+  votes: 57324
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 34806
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CDS
+  votes: 13444
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 6227
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 654
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 283
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 181
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: URCL
+  votes: 136
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: TC-PNC
+  votes: 103
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PLN
+  votes: 51
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: NPS
+  votes: 50
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PB
+  votes: 41
+  name: PARTIDO DE EL BIERZO
+  seats: 0
+- id: PH
+  votes: 37
+  name: PARTIDO HUMANISTA
+  seats: 0

@@ -1,0 +1,45 @@
+name: congresoBadajoz-2016-06-26
+call: congreso
+circumscription: Badajoz
+date: '2016-06-26'
+real: true
+seats: 6
+threshold_percent: 3
+census: 558228
+participation: 382981
+abstention: 175247
+nullvotes: 5032
+blankvotes: 2719
+candidatures:
+- id: PP
+  votes: 149603
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 133392
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 47182
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 40417
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 2766
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 639
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 617
+  name: VOX
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 614
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

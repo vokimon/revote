@@ -1,0 +1,53 @@
+name: congresoGuadalajara-2023-07-23
+call: congreso
+circumscription: Guadalajara
+date: '2023-07-23'
+real: true
+seats: 3
+threshold_percent: 3
+census: 196983
+participation: 142744
+abstention: 54239
+nullvotes: 1831
+blankvotes: 1143
+candidatures:
+- id: PP
+  votes: 51195
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 46479
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: VOX
+  votes: 27126
+  name: VOX
+  seats: 1
+- id: SUMAR
+  votes: 12907
+  name: SUMAR
+  seats: 0
+- id: PACMA
+  votes: 1039
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 304
+  name: FRENTE OBRERO
+  seats: 0
+- id: PUM+J
+  votes: 249
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 191
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO
+  votes: 162
+  name: RECORTES CERO
+  seats: 0
+- id: FE de las JONS
+  votes: 118
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0

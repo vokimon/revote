@@ -1,0 +1,105 @@
+name: congresoMadrid-1989-10-29
+call: congreso
+circumscription: Madrid
+date: '1989-10-29'
+real: true
+seats: 33
+threshold_percent: 3
+census: 3713941
+participation: 2700942
+abstention: 1012999
+nullvotes: 14227
+blankvotes: 27303
+candidatures:
+- id: PP
+  votes: 919357
+  name: PARTIDO POPULAR
+  seats: 12
+- id: PSOE
+  votes: 899723
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 12
+- id: IU
+  votes: 414392
+  name: IZQUIERDA UNIDA
+  seats: 5
+- id: CDS
+  votes: 295189
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 4
+- id: LV-LV
+  votes: 30495
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 25539
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LVE
+  votes: 23996
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PTE-UC
+  votes: 11621
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PST
+  votes: 8427
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: VERDE
+  votes: 4963
+  name: VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO
+  seats: 0
+- id: FE-JONS
+  votes: 3657
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PAM
+  votes: 3396
+  name: PARTIDO REGIONAL DE MADRID
+  seats: 0
+- id: GRM
+  votes: 3330
+  name: GRUPO DE RADICALES EN MADRID
+  seats: 0
+- id: PCPE
+  votes: 3002
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 1973
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: CSD
+  votes: 1888
+  name: COALICION SOCIALDEMOCRATA
+  seats: 0
+- id: PORE
+  votes: 1847
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: AR
+  votes: 1632
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: ACI
+  votes: 1359
+  name: AGRUPACION CIUDADANA INDEPENDIENTE
+  seats: 0
+- id: PED
+  votes: 1057
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0
+- id: ARDE
+  votes: 975
+  name: ACCION REPUBLICANA DEMOCRATICA ESPAÑOLA
+  seats: 0
+- id: FE (I)
+  votes: 827
+  name: FALANGE ESPAÑOLA INDEPENDIENTE
+  seats: 0
+- id: PAS
+  votes: 767
+  name: PARTIU ASTURIANISTA
+  seats: 0

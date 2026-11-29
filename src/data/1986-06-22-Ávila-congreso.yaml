@@ -1,0 +1,57 @@
+name: congresoÁvila-1986-06-22
+call: congreso
+circumscription: Ávila
+date: '1986-06-22'
+real: true
+seats: 3
+threshold_percent: 3
+census: 146246
+participation: 112206
+abstention: 34040
+nullvotes: 2566
+blankvotes: 502
+candidatures:
+- id: CDS
+  votes: 45283
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: AP-PDP-PL
+  votes: 32295
+  name: COALICION POPULAR
+  seats: 1
+- id: PSOE
+  votes: 26927
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 2202
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 572
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 558
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 432
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 284
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 222
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UPR
+  votes: 187
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: POSI
+  votes: 176
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0

@@ -1,0 +1,45 @@
+name: congresoCuenca-1982-10-28
+call: congreso
+circumscription: Cuenca
+date: '1982-10-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 162631
+participation: 135175
+abstention: 27456
+nullvotes: 2397
+blankvotes: 717
+candidatures:
+- id: PSOE
+  votes: 59676
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP
+  votes: 42274
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: UCD
+  votes: 20119
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PCE
+  votes: 4257
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FN
+  votes: 2868
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: CDS
+  votes: 2399
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: SE
+  votes: 325
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: UCE
+  votes: 143
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0

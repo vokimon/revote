@@ -1,0 +1,49 @@
+name: congresoHuelva-2016-06-26
+call: congreso
+circumscription: Huelva
+date: '2016-06-26'
+real: true
+seats: 5
+threshold_percent: 3
+census: 396117
+participation: 249269
+abstention: 146848
+nullvotes: 3450
+blankvotes: 2526
+candidatures:
+- id: PSOE
+  votes: 88100
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 81959
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 40023
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 28685
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 2850
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 470
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: UPyD
+  votes: 464
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 398
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 344
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

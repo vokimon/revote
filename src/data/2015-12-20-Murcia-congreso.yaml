@@ -1,0 +1,65 @@
+name: congresoMurcia-2015-12-20
+call: congreso
+circumscription: Murcia
+date: '2015-12-20'
+real: true
+seats: 10
+threshold_percent: 3
+census: 1031733
+participation: 733997
+abstention: 297736
+nullvotes: 6382
+blankvotes: 4511
+candidatures:
+- id: PP
+  votes: 293943
+  name: PARTIDO POPULAR
+  seats: 5
+- id: PSOE
+  votes: 147883
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: C's
+  votes: 128570
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: PODEMOS
+  votes: 110601
+  name: PODEMOS
+  seats: 1
+- id: IU-UPeC
+  votes: 22767
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 6591
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 5442
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 3282
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 1268
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: EB
+  votes: 1063
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PCPE
+  votes: 1051
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 330
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0
+- id: +MAS+
+  votes: 313
+  name: MUERTE AL SISTEMA
+  seats: 0

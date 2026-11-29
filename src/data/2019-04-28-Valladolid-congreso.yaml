@@ -1,0 +1,61 @@
+name: congresoValladolid-2019-04-28
+call: congreso
+circumscription: Valladolid
+date: '2019-04-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 432563
+participation: 340286
+abstention: 92277
+nullvotes: 3732
+blankvotes: 2801
+candidatures:
+- id: PSOE
+  votes: 97244
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 78433
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 67775
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 45965
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 39305
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 2699
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 545
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: UNIÓN REGIONALISTA
+  votes: 490
+  name: UNIÓN REGIONALISTA DE CASTILLA Y LEÓN
+  seats: 0
+- id: PUM+J
+  votes: 473
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCPE
+  votes: 313
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCTE
+  votes: 282
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 229
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

@@ -1,0 +1,65 @@
+name: congresoSanta Cruz de Tenerife-1982-10-28
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '1982-10-28'
+real: true
+seats: 7
+threshold_percent: 3
+census: 434270
+participation: 326334
+abstention: 107936
+nullvotes: 7901
+blankvotes: 1446
+candidatures:
+- id: PSOE
+  votes: 130249
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AP-PDP
+  votes: 78174
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: UCD
+  votes: 61436
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: UPC
+  votes: 18772
+  name: UNION DEL PUEBLO CANARIO
+  seats: 0
+- id: CDS
+  votes: 12587
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: AC-CC
+  votes: 6132
+  name: ASAMBLEA CANARIA - COORDINADORA CANARIA
+  seats: 0
+- id: PST
+  votes: 3469
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PNC
+  votes: 2206
+  name: PARTIDO NACIONALISTA CANARIO
+  seats: 0
+- id: FN
+  votes: 1315
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: ASDC
+  votes: 1131
+  name: ASOCIACION SOCIALDEMOCRATA CANARIA
+  seats: 0
+- id: PCE (M-L)
+  votes: 799
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: LC (COSI)
+  votes: 632
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0
+- id: UCE
+  votes: 85
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0

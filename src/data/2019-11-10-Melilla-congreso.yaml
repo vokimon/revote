@@ -1,0 +1,49 @@
+name: congresoMelilla-2019-11-10
+call: congreso
+circumscription: Melilla
+date: '2019-11-10'
+real: true
+seats: 1
+threshold_percent: 3
+census: 59497
+participation: 31172
+abstention: 28325
+nullvotes: 240
+blankvotes: 185
+candidatures:
+- id: PP
+  votes: 9136
+  name: PARTIDO POPULAR
+  seats: 1
+- id: CpM
+  votes: 8955
+  name: COALICIÓN POR MELILLA
+  seats: 0
+- id: VOX
+  votes: 5692
+  name: VOX
+  seats: 0
+- id: PSOE
+  votes: 5087
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: Cs
+  votes: 917
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS-IU
+  votes: 809
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: VERDES
+  votes: 101
+  name: LOS VERDES
+  seats: 0
+- id: PUM+J
+  votes: 31
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 19
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

@@ -1,0 +1,77 @@
+name: congresoSegovia-2004-03-14
+call: congreso
+circumscription: Segovia
+date: '2004-03-14'
+real: true
+seats: 3
+threshold_percent: 3
+census: 124638
+participation: 101091
+abstention: 23547
+nullvotes: 995
+blankvotes: 2183
+candidatures:
+- id: PP
+  votes: 52500
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 39976
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 3470
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: TC-PNC
+  votes: 464
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: CENB
+  votes: 433
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 241
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PFyV
+  votes: 191
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 119
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: IR
+  votes: 104
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PADE
+  votes: 95
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: PCPE
+  votes: 89
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 67
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: DN
+  votes: 49
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE
+  votes: 48
+  name: LA FALANGE
+  seats: 0
+- id: FA
+  votes: 34
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: MSR
+  votes: 33
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

@@ -1,0 +1,73 @@
+name: congresoCantabria-1989-10-29
+call: congreso
+circumscription: Cantabria
+date: '1989-10-29'
+real: true
+seats: 5
+threshold_percent: 3
+census: 405381
+participation: 301118
+abstention: 104263
+nullvotes: 3245
+blankvotes: 2824
+candidatures:
+- id: PSOE
+  votes: 119352
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 114403
+  name: PARTIDO POPULAR
+  seats: 2
+- id: CDS
+  votes: 28976
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 19058
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LVE
+  votes: 2481
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 2208
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LV-LV
+  votes: 1860
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: PST
+  votes: 1727
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 1291
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PCPE
+  votes: 1132
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: R. X C.
+  votes: 904
+  name: RADICALES POR CANTABRIA
+  seats: 0
+- id: FE-JONS
+  votes: 868
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 347
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AR
+  votes: 256
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PAS
+  votes: 186
+  name: PARTIU ASTURIANISTA
+  seats: 0

@@ -1,0 +1,97 @@
+name: congresoBizkaia-2008-03-09
+call: congreso
+circumscription: Bizkaia
+date: '2008-03-09'
+real: true
+seats: 8
+threshold_percent: 3
+census: 956709
+participation: 637094
+abstention: 319615
+nullvotes: 6177
+blankvotes: 10581
+candidatures:
+- id: P.S.O.E.
+  votes: 233371
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: EAJ-PNV
+  votes: 196242
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 3
+- id: P.P.
+  votes: 116110
+  name: PARTIDO POPULAR
+  seats: 1
+- id: I.U.
+  votes: 27471
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EA
+  votes: 19605
+  name: EUSKO ALKARTASUNA
+  seats: 0
+- id: aralar
+  votes: 9740
+  name: ARALAR
+  seats: 0
+- id: UPyD
+  votes: 5997
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 3351
+  name: LOS VERDES
+  seats: 0
+- id: PACMA
+  votes: 2343
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 1466
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.O.S.I.
+  votes: 998
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: P.C.P.E.
+  votes: 799
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AMD
+  votes: 617
+  name: ALTERNATIVA MOTOR Y DEPORTES
+  seats: 0
+- id: PFyV
+  votes: 589
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 435
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: C's
+  votes: 426
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: FE de las JONS
+  votes: 219
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: D.N.
+  votes: 191
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: P.C.
+  votes: 166
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: AES
+  votes: 113
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: A.u.N.
+  votes: 87
+  name: ALIANZA NACIONAL
+  seats: 0

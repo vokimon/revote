@@ -1,0 +1,65 @@
+name: congresoSanta Cruz de Tenerife-1993-06-06
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '1993-06-06'
+real: true
+seats: 7
+threshold_percent: 3
+census: 586516
+participation: 391996
+abstention: 194520
+nullvotes: 2667
+blankvotes: 2076
+candidatures:
+- id: PSOE
+  votes: 137281
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 114535
+  name: PARTIDO POPULAR
+  seats: 2
+- id: CC
+  votes: 104164
+  name: COALICION CANARIA
+  seats: 2
+- id: IU
+  votes: 17932
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 5846
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: LE
+  votes: 2801
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 1569
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: ATF
+  votes: 1159
+  name: ASAMBLEA TINERFEÑA
+  seats: 0
+- id: NPS
+  votes: 454
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: ARM-ADE
+  votes: 448
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: LG
+  votes: 385
+  name: LA GENTE
+  seats: 0
+- id: PLN
+  votes: 374
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 305
+  name: PARTIDO HUMANISTA
+  seats: 0

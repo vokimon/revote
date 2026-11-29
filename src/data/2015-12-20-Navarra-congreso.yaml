@@ -1,0 +1,61 @@
+name: congresoNavarra-2015-12-20
+call: congreso
+circumscription: Navarra
+date: '2015-12-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 502520
+participation: 356462
+abstention: 146058
+nullvotes: 3114
+blankvotes: 3714
+candidatures:
+- id: PP
+  votes: 102244
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS
+  votes: 81216
+  name: PODEMOS
+  seats: 2
+- id: PSOE
+  votes: 54856
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: EH Bildu
+  votes: 34939
+  name: EUSKAL HERRIA BILDU
+  seats: 0
+- id: GBAI
+  votes: 30642
+  name: GEROA BAI
+  seats: 0
+- id: C's
+  votes: 24969
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 14528
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 2343
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 1452
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CE
+  votes: 956
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: SAIn
+  votes: 913
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0
+- id: Ln
+  votes: 576
+  name: LIBERTAD NAVARRA, LIBERTATE NAFARRA
+  seats: 0

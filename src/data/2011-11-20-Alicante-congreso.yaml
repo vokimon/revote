@@ -1,0 +1,57 @@
+name: congresoAlicante-2011-11-20
+call: congreso
+circumscription: Alicante
+date: '2011-11-20'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1222109
+participation: 898402
+abstention: 323707
+nullvotes: 10975
+blankvotes: 10124
+candidatures:
+- id: PP
+  votes: 489946
+  name: PARTIDO POPULAR
+  seats: 8
+- id: PSOE
+  votes: 239318
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: IU-LV
+  votes: 57677
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 49662
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: COMPROMÍS-Q
+  votes: 27619
+  name: BLOC-INICIATIVA-VERDS-EQUO-COALICIÓ COMPROMÍS
+  seats: 0
+- id: PACMA
+  votes: 4904
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: ESQUERRA
+  votes: 2301
+  name: ESQUERRA REPUBLICANA
+  seats: 0
+- id: P.C.P.E.
+  votes: 2122
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 1782
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: RPS
+  votes: 1078
+  name: REPUBLICANOS
+  seats: 0
+- id: UCE
+  votes: 894
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

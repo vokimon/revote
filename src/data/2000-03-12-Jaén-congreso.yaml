@@ -1,0 +1,73 @@
+name: congresoJaén-2000-03-12
+call: congreso
+circumscription: Jaén
+date: '2000-03-12'
+real: true
+seats: 6
+threshold_percent: 3
+census: 524813
+participation: 402625
+abstention: 122188
+nullvotes: 2676
+blankvotes: 4033
+candidatures:
+- id: PSOE-PROGR.
+  votes: 190958
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 3
+- id: PP
+  votes: 161285
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 28450
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 13038
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: IA
+  votes: 437
+  name: IZQUIERDA ANDALUZA
+  seats: 0
+- id: PCPE
+  votes: 349
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: NA
+  votes: 250
+  name: NACION ANDALUZA
+  seats: 0
+- id: FE
+  votes: 196
+  name: LA FALANGE
+  seats: 0
+- id: PH
+  votes: 186
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 168
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: A
+  votes: 150
+  name: ASAMBLEA DE ANDALUCIA
+  seats: 0
+- id: UC-CDS
+  votes: 146
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: ES2000
+  votes: 102
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0
+- id: PADE
+  votes: 102
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: FEI-FE 2000
+  votes: 99
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-FALANGE 2000
+  seats: 0

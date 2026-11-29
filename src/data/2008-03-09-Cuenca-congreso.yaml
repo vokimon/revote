@@ -1,0 +1,89 @@
+name: congresoCuenca-2008-03-09
+call: congreso
+circumscription: Cuenca
+date: '2008-03-09'
+real: true
+seats: 3
+threshold_percent: 3
+census: 164387
+participation: 134004
+abstention: 30383
+nullvotes: 1015
+blankvotes: 1259
+candidatures:
+- id: P.P.
+  votes: 66282
+  name: PARTIDO POPULAR
+  seats: 2
+- id: P.S.O.E.
+  votes: 60108
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: I.U.
+  votes: 3168
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 1011
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LVE
+  votes: 313
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: P.S.D.
+  votes: 123
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: ixC
+  votes: 100
+  name: INDEPENDIENTES POR CUENCA
+  seats: 0
+- id: CENB
+  votes: 95
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PUM+J
+  votes: 86
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: TC
+  votes: 83
+  name: TIERRA COMUNERA
+  seats: 0
+- id: P.C.P.E.
+  votes: 60
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 60
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: C's
+  votes: 58
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: AES
+  votes: 41
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: PFyV
+  votes: 38
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: D.N.
+  votes: 29
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PH
+  votes: 28
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: F.A.
+  votes: 25
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: E-2000
+  votes: 22
+  name: ESPAÑA 2000
+  seats: 0

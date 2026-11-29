@@ -1,0 +1,125 @@
+name: congresoMadrid-2004-03-14
+call: congreso
+circumscription: Madrid
+date: '2004-03-14'
+real: true
+seats: 35
+threshold_percent: 3
+census: 4458540
+participation: 3519243
+abstention: 939297
+nullvotes: 17465
+blankvotes: 72038
+candidatures:
+- id: PP
+  votes: 1576636
+  name: PARTIDO POPULAR
+  seats: 17
+- id: PSOE
+  votes: 1544676
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 16
+- id: IU
+  votes: 225109
+  name: IZQUIERDA UNIDA
+  seats: 2
+- id: LVCM
+  votes: 19600
+  name: LOS VERDES DE LA COMUNIDAD DE MADRID
+  seats: 0
+- id: LV-E
+  votes: 15984
+  name: LOS VERDES-ECOPACIFISTAS
+  seats: 0
+- id: CENB
+  votes: 9990
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 7528
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: DN
+  votes: 4036
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PFyV
+  votes: 2888
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: FE de las JONS
+  votes: 2676
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: ADN
+  votes: 2215
+  name: ALIANZA PARA EL DESARROLLO Y LA NATURALEZA
+  seats: 0
+- id: PAE
+  votes: 2082
+  name: PARTIDO DE LOS AUTONOMOS JUBILADOS Y VIUDAS
+  seats: 0
+- id: FE
+  votes: 1943
+  name: LA FALANGE
+  seats: 0
+- id: PH
+  votes: 1770
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PCPE
+  votes: 1746
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: IR
+  votes: 1530
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: OtraDem
+  votes: 1302
+  name: OTRA DEMOCRACIA ES POSIBLE
+  seats: 0
+- id: PMAR
+  votes: 1211
+  name: PARTIDO DEL MUTUO APOYO ROMANTICO
+  seats: 0
+- id: TC-PNC
+  votes: 1029
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PADE
+  votes: 1024
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: AUN
+  votes: 923
+  name: ALIANZA POR LA UNIDAD NACIONAL
+  seats: 0
+- id: FA
+  votes: 909
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: POSI
+  votes: 892
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: MSR
+  votes: 684
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 528
+  name: ESPAÑA 2000
+  seats: 0
+- id: UCL
+  votes: 410
+  name: UNION CENTRISTA LIBERAL
+  seats: 0
+- id: PC
+  votes: 238
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: L.I. (LIT-CI)
+  votes: 181
+  name: LUCHA INTERNACIONALISTA
+  seats: 0

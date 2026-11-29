@@ -1,0 +1,77 @@
+name: congresoHuelva-1979-03-01
+call: congreso
+circumscription: Huelva
+date: '1979-03-01'
+real: true
+seats: 5
+threshold_percent: 3
+census: 282075
+participation: 186498
+abstention: 95577
+nullvotes: 2094
+blankvotes: 332
+candidatures:
+- id: UCD
+  votes: 68756
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 65302
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PSA-PA
+  votes: 17720
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PCE
+  votes: 12913
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CD
+  votes: 6080
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: ORT
+  votes: 4330
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: UN
+  votes: 3010
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PSOE-H
+  votes: 2009
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: PTE
+  votes: 1099
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: LCR
+  votes: 718
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: PCT
+  votes: 539
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: MC-OIC
+  votes: 505
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 393
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: PCARL
+  votes: 375
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: FJONSA
+  votes: 314
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: ULE
+  votes: 9
+  name: UNION PARA LA LIBERTAD DE EXPRESION
+  seats: 0

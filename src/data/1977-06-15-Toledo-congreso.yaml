@@ -1,0 +1,45 @@
+name: congresoToledo-1977-06-15
+call: congreso
+circumscription: Toledo
+date: '1977-06-15'
+real: true
+seats: 5
+threshold_percent: 3
+census: 309595
+participation: 268225
+abstention: 41370
+nullvotes: 2296
+blankvotes: 393
+candidatures:
+- id: UCD
+  votes: 101891
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 83956
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP
+  votes: 44091
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: PCE
+  votes: 21942
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: AN18
+  votes: 6656
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: PSP-US
+  votes: 4253
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: FJONSA
+  votes: 1427
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: FDI
+  votes: 1320
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0

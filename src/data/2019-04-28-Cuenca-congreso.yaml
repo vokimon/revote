@@ -1,0 +1,53 @@
+name: congresoCuenca-2019-04-28
+call: congreso
+circumscription: Cuenca
+date: '2019-04-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 155014
+participation: 121127
+abstention: 33887
+nullvotes: 1597
+blankvotes: 1015
+candidatures:
+- id: PSOE
+  votes: 42654
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 31997
+  name: PARTIDO POPULAR
+  seats: 1
+- id: VOX
+  votes: 16755
+  name: VOX
+  seats: 0
+- id: Cs
+  votes: 16467
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 9482
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 776
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 135
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 109
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 84
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: P-LIB
+  votes: 56
+  name: PARTIDO LIBERTARIO
+  seats: 0

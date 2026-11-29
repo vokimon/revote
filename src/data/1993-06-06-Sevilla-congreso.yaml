@@ -1,0 +1,81 @@
+name: congresoSevilla-1993-06-06
+call: congreso
+circumscription: Sevilla
+date: '1993-06-06'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1233678
+participation: 974294
+abstention: 259384
+nullvotes: 3993
+blankvotes: 6106
+candidatures:
+- id: PSOE
+  votes: 543651
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 8
+- id: PP
+  votes: 252241
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 113316
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PA
+  votes: 30421
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: CDS
+  votes: 5597
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 5507
+  name: LOS VERDES
+  seats: 0
+- id: PAP
+  votes: 3884
+  name: PARTIDO ANDALUZ DE PROGRESO
+  seats: 0
+- id: LE
+  votes: 2506
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PCPE
+  votes: 1718
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 1713
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: ARM-ADE
+  votes: 1090
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: GIL
+  votes: 775
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: PLN
+  votes: 608
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: FE-JONS
+  votes: 440
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: NPS
+  votes: 270
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PH
+  votes: 255
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE (I)
+  votes: 203
+  name: FALANGE ESPAÑOLA INDEPENDIENTE
+  seats: 0

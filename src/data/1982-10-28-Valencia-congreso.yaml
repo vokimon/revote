@@ -1,0 +1,81 @@
+name: congresoValencia-1982-10-28
+call: congreso
+circumscription: Valencia
+date: '1982-10-28'
+real: true
+seats: 15
+threshold_percent: 3
+census: 1462208
+participation: 1219394
+abstention: 242814
+nullvotes: 27549
+blankvotes: 4552
+candidatures:
+- id: PSOE
+  votes: 635522
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 10
+- id: AP-PDP
+  votes: 350281
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 5
+- id: PCE
+  votes: 63026
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UCD
+  votes: 52768
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 28111
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: UPV
+  votes: 14513
+  name: UNITAT DEL POBLE VALENCIA
+  seats: 0
+- id: FN
+  votes: 12431
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PST
+  votes: 7396
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: ENV-URV
+  votes: 6738
+  name: ESQUERRA NACIONALISTA VALENCIANA
+  seats: 0
+- id: EUPV
+  votes: 6109
+  name: ESQUERRA UNIDA DEL PAIS VALENCIA
+  seats: 0
+- id: PCOE
+  votes: 3579
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: CUC
+  votes: 1468
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: SE
+  votes: 1305
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: UCE
+  votes: 1284
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 1057
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: MFE
+  votes: 916
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: FE-I
+  votes: 789
+  name: FALANGE ESPAÑOLA INDEPENDIENTE
+  seats: 0

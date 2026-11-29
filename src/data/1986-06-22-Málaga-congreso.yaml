@@ -1,0 +1,57 @@
+name: congresoMálaga-1986-06-22
+call: congreso
+circumscription: Málaga
+date: '1986-06-22'
+real: true
+seats: 9
+threshold_percent: 3
+census: 752831
+participation: 504378
+abstention: 248453
+nullvotes: 8058
+blankvotes: 2531
+candidatures:
+- id: PSOE
+  votes: 284757
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: AP-PDP-PL
+  votes: 108640
+  name: COALICION POPULAR
+  seats: 2
+- id: IU
+  votes: 44595
+  name: COALICION IZQUIERDA UNIDA
+  seats: 1
+- id: CDS
+  votes: 29925
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PA
+  votes: 11933
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PRD
+  votes: 4438
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 4097
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PSPA
+  votes: 2589
+  name: PARTIDO SOCIALISTA DEL PUEBLO ANDALUZ
+  seats: 0
+- id: FE-JONS
+  votes: 964
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UCE
+  votes: 957
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UPR
+  votes: 894
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0

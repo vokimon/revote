@@ -1,0 +1,61 @@
+name: congresoPontevedra-2019-11-10
+call: congreso
+circumscription: Pontevedra
+date: '2019-11-10'
+real: true
+seats: 7
+threshold_percent: 3
+census: 906111
+participation: 530077
+abstention: 376034
+nullvotes: 7080
+blankvotes: 5142
+candidatures:
+- id: PSOE
+  votes: 166377
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 151961
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PODEMOS-EU
+  votes: 81041
+  name: EN COMÚN-UNIDAS PODEMOS
+  seats: 1
+- id: BNG
+  votes: 39125
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: VOX
+  votes: 38119
+  name: VOX
+  seats: 0
+- id: Cs
+  votes: 23984
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: MÁS PAÍS-EQUO
+  votes: 10207
+  name: MÁS PAÍS-EQUO
+  seats: 0
+- id: PACMA
+  votes: 4619
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 790
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: EB
+  votes: 692
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PCTE
+  votes: 493
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 447
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

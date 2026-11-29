@@ -1,0 +1,57 @@
+name: congresoNavarra-2016-06-26
+call: congreso
+circumscription: Navarra
+date: '2016-06-26'
+real: true
+seats: 5
+threshold_percent: 3
+census: 502530
+participation: 338720
+abstention: 163810
+nullvotes: 3385
+blankvotes: 3468
+candidatures:
+- id: PP
+  votes: 106976
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 94972
+  name: UNIDOS PODEMOS
+  seats: 2
+- id: PSOE
+  votes: 58173
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: EH Bildu
+  votes: 31374
+  name: EUSKAL HERRIA BILDU
+  seats: 0
+- id: C's
+  votes: 20505
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: GBAI
+  votes: 14343
+  name: GEROA BAI
+  seats: 0
+- id: PACMA
+  votes: 2757
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1089
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: UPyD
+  votes: 591
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: Ln
+  votes: 548
+  name: LIBERTAD NAVARRA, LIBERTATE NAFARRA
+  seats: 0
+- id: SAIn
+  votes: 539
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0

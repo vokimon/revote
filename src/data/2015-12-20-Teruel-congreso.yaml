@@ -1,0 +1,53 @@
+name: congresoTeruel-2015-12-20
+call: congreso
+circumscription: Teruel
+date: '2015-12-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 109984
+participation: 78784
+abstention: 31200
+nullvotes: 1082
+blankvotes: 883
+candidatures:
+- id: PP
+  votes: 28282
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 19938
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS
+  votes: 11895
+  name: PODEMOS
+  seats: 0
+- id: C's
+  votes: 11427
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 3897
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: UPYD
+  votes: 456
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 375
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 313
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CE
+  votes: 139
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 97
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

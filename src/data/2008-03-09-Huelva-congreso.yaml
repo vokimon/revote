@@ -1,0 +1,81 @@
+name: congresoHuelva-2008-03-09
+call: congreso
+circumscription: Huelva
+date: '2008-03-09'
+real: true
+seats: 5
+threshold_percent: 3
+census: 386672
+participation: 270335
+abstention: 116337
+nullvotes: 1804
+blankvotes: 2603
+candidatures:
+- id: P.S.O.E.
+  votes: 149494
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: P.P.
+  votes: 93984
+  name: PARTIDO POPULAR
+  seats: 2
+- id: I.U.
+  votes: 13210
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CA
+  votes: 4110
+  name: COALICION ANDALUCISTA
+  seats: 0
+- id: UPyD
+  votes: 2319
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 721
+  name: LOS VERDES
+  seats: 0
+- id: P.S.D.
+  votes: 433
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: PACMA
+  votes: 350
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 210
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 207
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: D.N.
+  votes: 200
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: C's
+  votes: 167
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PFyV
+  votes: 121
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: FE de las JONS
+  votes: 113
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 109
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: E-2000
+  votes: 99
+  name: ESPAÑA 2000
+  seats: 0
+- id: AES
+  votes: 81
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

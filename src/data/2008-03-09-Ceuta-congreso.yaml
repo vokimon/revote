@@ -1,0 +1,57 @@
+name: congresoCeuta-2008-03-09
+call: congreso
+circumscription: Ceuta
+date: '2008-03-09'
+real: true
+seats: 1
+threshold_percent: 3
+census: 57805
+participation: 36605
+abstention: 21200
+nullvotes: 241
+blankvotes: 342
+candidatures:
+- id: P.P.
+  votes: 20040
+  name: PARTIDO POPULAR
+  seats: 1
+- id: P.S.O.E.
+  votes: 14716
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: UPyD
+  votes: 481
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: I.U.
+  votes: 244
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV-GV
+  votes: 220
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: PACMA
+  votes: 104
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.S.D.
+  votes: 67
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: FE de las JONS
+  votes: 58
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PUM+J
+  votes: 42
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: C's
+  votes: 32
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: AES
+  votes: 18
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

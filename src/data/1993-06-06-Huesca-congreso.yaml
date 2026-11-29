@@ -1,0 +1,53 @@
+name: congresoHuesca-1993-06-06
+call: congreso
+circumscription: Huesca
+date: '1993-06-06'
+real: true
+seats: 3
+threshold_percent: 3
+census: 173325
+participation: 134165
+abstention: 39160
+nullvotes: 865
+blankvotes: 1033
+candidatures:
+- id: PSOE
+  votes: 50720
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 43059
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PAR
+  votes: 23784
+  name: PARTIDO ARAGONES
+  seats: 0
+- id: IU
+  votes: 9756
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 2840
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: CHA
+  votes: 1229
+  name: CHUNTA ARAGONESISTA
+  seats: 0
+- id: PLN
+  votes: 364
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: ARM-ADE
+  votes: 309
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: POR
+  votes: 125
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: NPS
+  votes: 81
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

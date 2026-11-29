@@ -1,0 +1,53 @@
+name: congresoCuenca-2015-12-20
+call: congreso
+circumscription: Cuenca
+date: '2015-12-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 158886
+participation: 122477
+abstention: 36409
+nullvotes: 1382
+blankvotes: 931
+candidatures:
+- id: PP
+  votes: 50736
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 37019
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS
+  votes: 14113
+  name: PODEMOS
+  seats: 0
+- id: C's
+  votes: 13049
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 3628
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 537
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 464
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 356
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 165
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 97
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

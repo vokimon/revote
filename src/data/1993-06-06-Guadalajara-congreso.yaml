@@ -1,0 +1,65 @@
+name: congresoGuadalajara-1993-06-06
+call: congreso
+circumscription: Guadalajara
+date: '1993-06-06'
+real: true
+seats: 3
+threshold_percent: 3
+census: 119565
+participation: 96721
+abstention: 22844
+nullvotes: 630
+blankvotes: 1072
+candidatures:
+- id: PP
+  votes: 46908
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 35163
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 8826
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 2300
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 647
+  name: LOS VERDES
+  seats: 0
+- id: ARM-ADE
+  votes: 311
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: LE
+  votes: 308
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PRGU
+  votes: 267
+  name: PARTIDO REGIONALISTA DE GUADALAJARA
+  seats: 0
+- id: TC-PNC
+  votes: 104
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: FE-JONS
+  votes: 75
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: NPS
+  votes: 39
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PH
+  votes: 37
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 34
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0

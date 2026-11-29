@@ -1,0 +1,61 @@
+name: congresoBurgos-2000-03-12
+call: congreso
+circumscription: Burgos
+date: '2000-03-12'
+real: true
+seats: 4
+threshold_percent: 3
+census: 303453
+participation: 223332
+abstention: 80121
+nullvotes: 1449
+blankvotes: 5704
+candidatures:
+- id: PP
+  votes: 129501
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE-PROGR.
+  votes: 64358
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 1
+- id: IU
+  votes: 10153
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: TC-PNC
+  votes: 9862
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PLN
+  votes: 521
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: URCL
+  votes: 464
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: PADE
+  votes: 355
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: UC-CDS
+  votes: 318
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PH
+  votes: 252
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE
+  votes: 143
+  name: LA FALANGE
+  seats: 0
+- id: ES2000
+  votes: 139
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0
+- id: FEI-FE 2000
+  votes: 113
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-FALANGE 2000
+  seats: 0

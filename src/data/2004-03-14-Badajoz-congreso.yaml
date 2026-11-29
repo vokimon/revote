@@ -1,0 +1,77 @@
+name: congresoBadajoz-2004-03-14
+call: congreso
+circumscription: Badajoz
+date: '2004-03-14'
+real: true
+seats: 6
+threshold_percent: 3
+census: 538650
+participation: 427261
+abstention: 111389
+nullvotes: 3041
+blankvotes: 5578
+candidatures:
+- id: PSOE
+  votes: 219172
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 176699
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 16589
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV
+  votes: 1886
+  name: LOS VERDES DE EXTREMADURA
+  seats: 0
+- id: EU
+  votes: 1508
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: PCPE
+  votes: 617
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: CENB
+  votes: 496
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 423
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IR
+  votes: 264
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PFyV
+  votes: 201
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 180
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: DN
+  votes: 173
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 138
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FA
+  votes: 120
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: MSR
+  votes: 99
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: FE
+  votes: 77
+  name: LA FALANGE
+  seats: 0

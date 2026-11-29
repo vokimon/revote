@@ -1,0 +1,45 @@
+name: congresoCeuta-1993-06-06
+call: congreso
+circumscription: Ceuta
+date: '1993-06-06'
+real: true
+seats: 1
+threshold_percent: 3
+census: 48517
+participation: 30145
+abstention: 18372
+nullvotes: 152
+blankvotes: 231
+candidatures:
+- id: PP
+  votes: 15276
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 12170
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PSPC
+  votes: 1155
+  name: PARTIDO SOCIALISTA DEL PUEBLO DE CEUTA
+  seats: 0
+- id: VERDES
+  votes: 491
+  name: LOS VERDES
+  seats: 0
+- id: CDS
+  votes: 485
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PST
+  votes: 100
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PLN
+  votes: 43
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: INCE
+  votes: 42
+  name: INICIATIVA POR CEUTA
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoGipuzkoa-1996-03-03
+call: congreso
+circumscription: Gipuzkoa
+date: '1996-03-03'
+real: true
+seats: 6
+threshold_percent: 3
+census: 571516
+participation: 397562
+abstention: 173954
+nullvotes: 2549
+blankvotes: 7998
+candidatures:
+- id: PSOE
+  votes: 89645
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: EAJ-PNV
+  votes: 77976
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: HB
+  votes: 72829
+  name: HERRI BATASUNA
+  seats: 1
+- id: EA
+  votes: 58030
+  name: EUSKO ALKARTASUNA
+  seats: 1
+- id: PP
+  votes: 56651
+  name: PARTIDO POPULAR
+  seats: 1
+- id: IU
+  votes: 28644
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LVE
+  votes: 2199
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: PRT
+  votes: 431
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: PH
+  votes: 374
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: UC
+  votes: 236
+  name: UNION CENTRISTA
+  seats: 0

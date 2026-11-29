@@ -1,0 +1,73 @@
+name: congresoMurcia-2019-11-10
+call: congreso
+circumscription: Murcia
+date: '2019-11-10'
+real: true
+seats: 10
+threshold_percent: 3
+census: 1061841
+participation: 722345
+abstention: 339496
+nullvotes: 7418
+blankvotes: 5253
+candidatures:
+- id: VOX
+  votes: 199829
+  name: VOX
+  seats: 3
+- id: PP
+  votes: 189500
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 177154
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PODEMOS-IU
+  votes: 63461
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: Cs
+  votes: 53201
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: MÁS PAÍS-EQUO
+  votes: 13439
+  name: MÁS PAÍS-EQUO
+  seats: 0
+- id: PACMA
+  votes: 7005
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: SOMOS REGIÓN
+  votes: 2328
+  name: SOMOS REGIÓN
+  seats: 0
+- id: PCOE
+  votes: 990
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 881
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 490
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: IZQP
+  votes: 434
+  name: IZQUIERDA EN POSITIVO
+  seats: 0
+- id: PUM+J
+  votes: 431
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: CONTIGO
+  votes: 317
+  name: CONTIGO SOMOS DEMOCRACIA
+  seats: 0
+- id: DPL
+  votes: 214
+  name: DEMOCRACIA PLURAL
+  seats: 0

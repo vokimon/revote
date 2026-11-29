@@ -1,0 +1,49 @@
+name: congresoBadajoz-2015-12-20
+call: congreso
+circumscription: Badajoz
+date: '2015-12-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 559247
+participation: 404576
+abstention: 154671
+nullvotes: 5224
+blankvotes: 3117
+candidatures:
+- id: PSOE
+  votes: 148493
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 137640
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS
+  votes: 47368
+  name: PODEMOS
+  seats: 1
+- id: C's
+  votes: 45350
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 12338
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 2041
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 1546
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EU-eX
+  votes: 951
+  name: EXTREMADURA UNIDA-EXTREMEÑOS
+  seats: 0
+- id: RECORTES CE
+  votes: 508
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

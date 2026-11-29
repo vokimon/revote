@@ -1,0 +1,53 @@
+name: congresoGuadalajara-1996-03-03
+call: congreso
+circumscription: Guadalajara
+date: '1996-03-03'
+real: true
+seats: 3
+threshold_percent: 3
+census: 128352
+participation: 104222
+abstention: 24130
+nullvotes: 726
+blankvotes: 1380
+candidatures:
+- id: PP
+  votes: 53683
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 36156
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 11080
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PRGU
+  votes: 338
+  name: PARTIDO REGIONALISTA DE GUADALAJARA
+  seats: 0
+- id: UC
+  votes: 333
+  name: UNION CENTRISTA
+  seats: 0
+- id: FEA
+  votes: 138
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PH
+  votes: 121
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PRT
+  votes: 96
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: TC-PNC
+  votes: 87
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PRCM
+  votes: 84
+  name: PARTIDO REGIONALISTA DE CASTILLA-LA MANCHA
+  seats: 0

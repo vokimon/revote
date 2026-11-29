@@ -1,0 +1,73 @@
+name: congresoBizkaia-2015-12-20
+call: congreso
+circumscription: Bizkaia
+date: '2015-12-20'
+real: true
+seats: 8
+threshold_percent: 3
+census: 949177
+participation: 658824
+abstention: 290353
+nullvotes: 4647
+blankvotes: 4840
+candidatures:
+- id: EAJ-PNV
+  votes: 182604
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 3
+- id: PODEMOS
+  votes: 170728
+  name: PODEMOS
+  seats: 2
+- id: PSOE
+  votes: 84893
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: EH Bildu
+  votes: 81704
+  name: EUSKAL HERRIA BILDU
+  seats: 1
+- id: PP
+  votes: 74560
+  name: PARTIDO POPULAR
+  seats: 1
+- id: C's
+  votes: 25148
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 18466
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 4342
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 2012
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: X LA IZQUIE
+  votes: 1447
+  name: X LA IZQUIERDA-LOS VERDES
+  seats: 0
+- id: RECORTES CE
+  votes: 1089
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: EB
+  votes: 1045
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PUM+J
+  votes: 479
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCPE
+  votes: 414
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: JS,PC
+  votes: 406
+  name: JUSTIZIA SOCIAL, PARTICIPACIÓN CIUDADANA
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoValladolid-1996-03-03
+call: congreso
+circumscription: Valladolid
+date: '1996-03-03'
+real: true
+seats: 5
+threshold_percent: 3
+census: 416340
+participation: 339224
+abstention: 77116
+nullvotes: 1786
+blankvotes: 4844
+candidatures:
+- id: PP
+  votes: 164840
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 120941
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 42622
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UC
+  votes: 942
+  name: UNION CENTRISTA
+  seats: 0
+- id: TC-PNC
+  votes: 925
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: URCL
+  votes: 867
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: PH
+  votes: 543
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PCPE
+  votes: 350
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FEA
+  votes: 301
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PRT
+  votes: 263
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0

@@ -1,0 +1,65 @@
+name: congresoAlmería-1979-03-01
+call: congreso
+circumscription: Almería
+date: '1979-03-01'
+real: true
+seats: 5
+threshold_percent: 3
+census: 278280
+participation: 184489
+abstention: 93791
+nullvotes: 1590
+blankvotes: 360
+candidatures:
+- id: UCD
+  votes: 80854
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 67782
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PCE
+  votes: 13534
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CD
+  votes: 8067
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PSA-PA
+  votes: 5074
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: UN
+  votes: 3097
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PLIB
+  votes: 1484
+  name: PARTIDO LIBERAL
+  seats: 0
+- id: PTE
+  votes: 872
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: MC-OIC
+  votes: 731
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: IR
+  votes: 413
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: ORT
+  votes: 302
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: ULE
+  votes: 185
+  name: UNION PARA LA LIBERTAD DE EXPRESION
+  seats: 0
+- id: PCARL
+  votes: 144
+  name: PARTIDO CARLISTA
+  seats: 0

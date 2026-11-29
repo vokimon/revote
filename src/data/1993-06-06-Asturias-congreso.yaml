@@ -1,0 +1,77 @@
+name: congresoAsturias-1993-06-06
+call: congreso
+circumscription: Asturias
+date: '1993-06-06'
+real: true
+seats: 9
+threshold_percent: 3
+census: 920390
+participation: 694243
+abstention: 226147
+nullvotes: 2862
+blankvotes: 6306
+candidatures:
+- id: PSOE
+  votes: 271877
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 258355
+  name: PARTIDO POPULAR
+  seats: 4
+- id: IU
+  votes: 106757
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: CDS
+  votes: 25351
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PAS
+  votes: 11088
+  name: PARTIU ASTURIANISTA
+  seats: 0
+- id: VERDES
+  votes: 4532
+  name: LOS VERDES
+  seats: 0
+- id: PST
+  votes: 2249
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: LE
+  votes: 1408
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 920
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: AA
+  votes: 787
+  name: ANDECHA ASTUR
+  seats: 0
+- id: CONCEYU
+  votes: 528
+  name: CONCEYU INDEPENDIENTE D'ASTURIES
+  seats: 0
+- id: FE-JONS
+  votes: 355
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PLN
+  votes: 261
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: UPL
+  votes: 243
+  name: UNION DEL PUEBLO LEONES
+  seats: 0
+- id: NPS
+  votes: 186
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PH
+  votes: 178
+  name: PARTIDO HUMANISTA
+  seats: 0

@@ -1,0 +1,69 @@
+name: congresoValencia-2016-06-26
+call: congreso
+circumscription: Valencia
+date: '2016-06-26'
+real: true
+seats: 16
+threshold_percent: 3
+census: 1946046
+participation: 1431843
+abstention: 514203
+nullvotes: 12322
+blankvotes: 8508
+candidatures:
+- id: PP
+  votes: 482855
+  name: PARTIDO POPULAR
+  seats: 6
+- id: PODEMOS-COMPROMÍS-EUPV
+  votes: 394227
+  name: 'COMPROMÍS-PODEMOS-EUPV: A LA VALENCIANA'
+  seats: 5
+- id: PSOE
+  votes: 285732
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: C's
+  votes: 205489
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: PACMA
+  votes: 18994
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: SOMVAL
+  votes: 5678
+  name: SOM VALENCIANS
+  seats: 0
+- id: CCD
+  votes: 4561
+  name: CIUDADANOS DE CENTRO DEMOCRÁTICO
+  seats: 0
+- id: VOX
+  votes: 3381
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 2962
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 2944
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 1566
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 1465
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: P-LIB
+  votes: 589
+  name: PARTIDO LIBERTARIO
+  seats: 0
+- id: REPO
+  votes: 570
+  name: RENOVACIO POLITICA
+  seats: 0

@@ -1,0 +1,125 @@
+name: congresoGirona-2008-03-09
+call: congreso
+circumscription: Girona
+date: '2008-03-09'
+real: true
+seats: 6
+threshold_percent: 3
+census: 489572
+participation: 336617
+abstention: 152955
+nullvotes: 2736
+blankvotes: 5714
+candidatures:
+- id: P.S.O.E.
+  votes: 131994
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: CiU
+  votes: 90836
+  name: CONVERGENCIA I UNIO
+  seats: 2
+- id: ESQUERRA
+  votes: 44030
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 1
+- id: P.P.
+  votes: 40722
+  name: PARTIDO POPULAR
+  seats: 0
+- id: I.U.
+  votes: 10727
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: E.V.-A.V.
+  votes: 2028
+  name: ELS VERDS-ALTERNATIVA VERDA
+  seats: 0
+- id: RC
+  votes: 1141
+  name: PARTIT REPUBLICA CATALA
+  seats: 0
+- id: PACMA
+  votes: 937
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C's
+  votes: 924
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: P.O.S.I.
+  votes: 923
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: Ei
+  votes: 617
+  name: EI ESCONS INSUBMISOS-ALTERNATIVA DELS DEMOCRATES DESCONTENTS
+  seats: 0
+- id: IR
+  votes: 569
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: CENB
+  votes: 438
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: P.C.P.E.
+  votes: 417
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UPyD
+  votes: 376
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PxCat
+  votes: 231
+  name: PARTIT PER CATALUNYA
+  seats: 0
+- id: PUM+J
+  votes: 201
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: FE de las JONS
+  votes: 188
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PFyV
+  votes: 146
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: D.N.
+  votes: 144
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: LI-LITCI
+  votes: 123
+  name: LUCHA INTERNACIONALISTA
+  seats: 0
+- id: PH
+  votes: 110
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: E-2000
+  votes: 75
+  name: ESPAÑA 2000
+  seats: 0
+- id: AES
+  votes: 57
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: FRENTE
+  votes: 57
+  name: FRENTE ESPAÑOL
+  seats: 0
+- id: P.C.
+  votes: 54
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: PLCI
+  votes: 52
+  name: PARTIDO DE LAS LIBERTADES CIVILES
+  seats: 0
+- id: A.u.N.
+  votes: 50
+  name: ALIANZA NACIONAL
+  seats: 0

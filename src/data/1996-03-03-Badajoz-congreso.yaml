@@ -1,0 +1,49 @@
+name: congresoBadajoz-1996-03-03
+call: congreso
+circumscription: Badajoz
+date: '1996-03-03'
+real: true
+seats: 6
+threshold_percent: 3
+census: 516297
+participation: 428785
+abstention: 87512
+nullvotes: 1694
+blankvotes: 3081
+candidatures:
+- id: PSOE
+  votes: 208287
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 167254
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 42434
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CEX
+  votes: 3389
+  name: COALICION EXTREMEÑA
+  seats: 0
+- id: SIEX
+  votes: 1073
+  name: SOCIALISTAS INDEPENDIENTES DE EXTREMADURA
+  seats: 0
+- id: PCPE
+  votes: 584
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UC
+  votes: 502
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRT
+  votes: 288
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEI
+  votes: 199
+  name: FALANGE ESPAÑOLA INDEPENDIENTE
+  seats: 0

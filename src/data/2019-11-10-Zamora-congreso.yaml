@@ -1,0 +1,57 @@
+name: congresoZamora-2019-11-10
+call: congreso
+circumscription: Zamora
+date: '2019-11-10'
+real: true
+seats: 3
+threshold_percent: 3
+census: 168268
+participation: 101334
+abstention: 66934
+nullvotes: 1543
+blankvotes: 1206
+candidatures:
+- id: PP
+  votes: 33495
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 32747
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: VOX
+  votes: 17036
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU
+  votes: 7001
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 6835
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 432
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPL
+  votes: 369
+  name: UNIÓN DEL PUEBLO LEONÉS
+  seats: 0
+- id: PREPAL
+  votes: 278
+  name: PARTIDO REGIONALISTA DEL PAÍS LEONÉS
+  seats: 0
+- id: PUM+J
+  votes: 143
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 129
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCTE
+  votes: 120
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

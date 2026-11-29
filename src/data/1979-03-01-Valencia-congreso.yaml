@@ -1,0 +1,93 @@
+name: congresoValencia-1979-03-01
+call: congreso
+circumscription: Valencia
+date: '1979-03-01'
+real: true
+seats: 15
+threshold_percent: 3
+census: 1460284
+participation: 1092469
+abstention: 367815
+nullvotes: 13991
+blankvotes: 3308
+candidatures:
+- id: PSOE
+  votes: 394813
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 7
+- id: UCD
+  votes: 364175
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 6
+- id: PCE
+  votes: 145141
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 2
+- id: CD
+  votes: 47017
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: UN
+  votes: 27447
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: URV
+  votes: 15694
+  name: UNIO REGIONAL VALENCIANISTA
+  seats: 0
+- id: PNPV
+  votes: 13828
+  name: PARTIT NACIONALISTA DEL PAIS VALENCIA
+  seats: 0
+- id: PSOE-H
+  votes: 11774
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: MC-OIC
+  votes: 8900
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: PCT
+  votes: 6657
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: ORT
+  votes: 6636
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: IR
+  votes: 6350
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: BEAN
+  votes: 5992
+  name: BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL
+  seats: 0
+- id: PTE
+  votes: 5076
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: ARDE
+  votes: 4119
+  name: ACCION REPUBLICANA DEMOCRATICA ESPAÑOLA
+  seats: 0
+- id: PLIB
+  votes: 2947
+  name: PARTIDO LIBERAL
+  seats: 0
+- id: PCARL
+  votes: 2329
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: FJONSA
+  votes: 2324
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: LCR
+  votes: 2119
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 1832
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0

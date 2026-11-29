@@ -1,7 +1,7 @@
-name: congresoBarcelona-1986-06
+name: congresoBarcelona-1986-06-22
 call: congreso
 circumscription: Barcelona
-date: 1986-06
+date: '1986-06-22'
 real: true
 seats: 33
 threshold_percent: 3
@@ -11,9 +11,9 @@ abstention: 1116712
 nullvotes: 19897
 blankvotes: 9905
 candidatures:
-- id: PSC-PSOE
+- id: PSOE
   votes: 1054135
-  name: PARTIT DELS SOCIALISTES DE CATALUNYA
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
   seats: 16
 - id: CIU
   votes: 728372
@@ -27,9 +27,9 @@ candidatures:
   votes: 106434
   name: CENTRO DEMOCRATICO Y SOCIAL
   seats: 1
-- id: PSUC-ENE
+- id: IU
   votes: 101654
-  name: UNIO DE L'ESQUERRA CATALANA
+  name: COALICION IZQUIERDA UNIDA
   seats: 1
 - id: ERC
   votes: 62390
@@ -47,9 +47,9 @@ candidatures:
   votes: 14788
   name: LISTA ALTERNATIVA VERDE
   seats: 0
-- id: PEC-VERDE
+- id: VERDE
   votes: 11746
-  name: PARTIDO ECOLOGISTA DE CATALUÑA-VERDE
+  name: VERTICE ESPAÑOL REIVINDICACION DESARROLL ECOLOGICO
   seats: 0
 - id: PST
   votes: 7964
@@ -69,7 +69,7 @@ candidatures:
   seats: 0
 - id: UPR
   votes: 2658
-  name: UNIDAD POPULAR REPUBLICANA
+  name: UNIDAD  POPULAR REPUBLICANA
   seats: 0
 - id: POSI
   votes: 2386
@@ -87,7 +87,7 @@ candidatures:
   votes: 1169
   name: PARTIDO ESPAÑOL DEMOCRATA
   seats: 0
-- id: PPC
+- id: PROV
   votes: 756
   name: PARTIDO PROVERISTA
   seats: 0

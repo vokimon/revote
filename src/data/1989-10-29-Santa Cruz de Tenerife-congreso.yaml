@@ -1,0 +1,69 @@
+name: congresoSanta Cruz de Tenerife-1989-10-29
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '1989-10-29'
+real: true
+seats: 7
+threshold_percent: 3
+census: 526128
+participation: 319129
+abstention: 206999
+nullvotes: 3323
+blankvotes: 1566
+candidatures:
+- id: PSOE
+  votes: 128360
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AIC
+  votes: 58434
+  name: AGRUPACIONES INDEPENDIENTES DE CANARIAS
+  seats: 1
+- id: PP
+  votes: 56600
+  name: PARTIDO POPULAR
+  seats: 1
+- id: CDS
+  votes: 31776
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: IU
+  votes: 17546
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: ACN
+  votes: 8295
+  name: ASAMBLEA CANARIA NACIONALISTA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 3906
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LV-LV
+  votes: 3139
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: LVE
+  votes: 2117
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 1990
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 844
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PCPE
+  votes: 521
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 376
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 336
+  name: PARTIDO HUMANISTA
+  seats: 0

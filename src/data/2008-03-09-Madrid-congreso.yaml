@@ -1,0 +1,157 @@
+name: congresoMadrid-2008-03-09
+call: congreso
+circumscription: Madrid
+date: '2008-03-09'
+real: true
+seats: 35
+threshold_percent: 3
+census: 4490040
+participation: 3550858
+abstention: 939182
+nullvotes: 18477
+blankvotes: 33539
+candidatures:
+- id: P.P.
+  votes: 1737688
+  name: PARTIDO POPULAR
+  seats: 18
+- id: P.S.O.E.
+  votes: 1401785
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 15
+- id: I.U.
+  votes: 164595
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: UPyD
+  votes: 132095
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 1
+- id: LV-GV
+  votes: 10875
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: LVE
+  votes: 9925
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: PACMA
+  votes: 4755
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C's
+  votes: 3996
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: FE de las JONS
+  votes: 3250
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: D.N.
+  votes: 3087
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: CENB
+  votes: 2687
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PUM+J
+  votes: 2516
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 2130
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AES
+  votes: 2082
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: ABLA
+  votes: 1876
+  name: ALTERNATIVA EN BLANCO
+  seats: 0
+- id: PNF (NO-FUMADORES)
+  votes: 1616
+  name: PARTIDO DE LOS NO-FUMADORES
+  seats: 0
+- id: ULEG
+  votes: 1566
+  name: UNION POR LEGANES
+  seats: 0
+- id: P.S.D.
+  votes: 1350
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: P.O.S.I.
+  votes: 1340
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: C.D.S.
+  votes: 1248
+  name: CENTRO DEMOCRATICO SOCIAL
+  seats: 0
+- id: PFyV
+  votes: 998
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 901
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: C.D.Es.
+  votes: 828
+  name: CENTRO DEMOCRATICO ESPAÑOL
+  seats: 0
+- id: P.L.E.V.E.
+  votes: 786
+  name: PARTIDO LIBERAL DEL EMPLEO Y LA VIVIENDA ESTATAL
+  seats: 0
+- id: F.A.
+  votes: 776
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: E-2000
+  votes: 764
+  name: ESPAÑA 2000
+  seats: 0
+- id: TC
+  votes: 611
+  name: TIERRA COMUNERA
+  seats: 0
+- id: FRENTE
+  votes: 552
+  name: FRENTE ESPAÑOL
+  seats: 0
+- id: SAIn
+  votes: 434
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: A.u.N.
+  votes: 406
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: P.C.
+  votes: 291
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: PREPAL
+  votes: 250
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: PUEDE
+  votes: 214
+  name: PARTIDO UNIONISTA ESTADO DE ESPAÑA
+  seats: 0
+- id: PLCI
+  votes: 212
+  name: PARTIDO DE LAS LIBERTADES CIVILES
+  seats: 0
+- id: LI-LITCI
+  votes: 183
+  name: LUCHA INTERNACIONALISTA
+  seats: 0
+- id: PAIE
+  votes: 174
+  name: PARTIDO DE ALIANZA IBEROAMERICANA EUROPEA
+  seats: 0

@@ -1,0 +1,57 @@
+name: congresoTarragona-1996-03-03
+call: congreso
+circumscription: Tarragona
+date: '1996-03-03'
+real: true
+seats: 6
+threshold_percent: 3
+census: 463682
+participation: 351089
+abstention: 112593
+nullvotes: 1829
+blankvotes: 2152
+candidatures:
+- id: PSOE
+  votes: 133000
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: CIU
+  votes: 107473
+  name: CONVERGENCIA I UNIO
+  seats: 2
+- id: PP
+  votes: 70045
+  name: PARTIDO POPULAR
+  seats: 1
+- id: IU
+  votes: 17558
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: ERC
+  votes: 17187
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: LVE
+  votes: 967
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: PRT
+  votes: 242
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 206
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: UC
+  votes: 158
+  name: UNION CENTRISTA
+  seats: 0
+- id: PICC
+  votes: 145
+  name: PLATAFORMA INDEPENDENT CIUTADANA DE CATALUNYA
+  seats: 0
+- id: PH
+  votes: 127
+  name: PARTIDO HUMANISTA
+  seats: 0

@@ -1,0 +1,49 @@
+name: congresoTeruel-1977-06-15
+call: congreso
+circumscription: Teruel
+date: '1977-06-15'
+real: true
+seats: 3
+threshold_percent: 3
+census: 112376
+participation: 95055
+abstention: 17321
+nullvotes: 1783
+blankvotes: 479
+candidatures:
+- id: UCD
+  votes: 46820
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 16423
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AP
+  votes: 15180
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: INDEP
+  votes: 6158
+  name: INDEPENDIENTE
+  seats: 0
+- id: PSP-US
+  votes: 3387
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: PCE
+  votes: 2442
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: RSE
+  votes: 1842
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0
+- id: AN18
+  votes: 332
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: PLI
+  votes: 209
+  name: PARTIDO LIBERAL INDEPENDIENTE
+  seats: 0

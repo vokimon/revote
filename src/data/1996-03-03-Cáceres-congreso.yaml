@@ -1,0 +1,53 @@
+name: congresoCáceres-1996-03-03
+call: congreso
+circumscription: Cáceres
+date: '1996-03-03'
+real: true
+seats: 5
+threshold_percent: 3
+census: 339901
+participation: 276120
+abstention: 63781
+nullvotes: 1328
+blankvotes: 2000
+candidatures:
+- id: PSOE
+  votes: 131616
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 115444
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 20068
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CEX
+  votes: 3923
+  name: COALICION EXTREMEÑA
+  seats: 0
+- id: SIEX
+  votes: 605
+  name: SOCIALISTAS INDEPENDIENTES DE EXTREMADURA
+  seats: 0
+- id: UC
+  votes: 505
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRT
+  votes: 193
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 174
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PH
+  votes: 140
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: CR
+  votes: 124
+  name: COALICION REPUBLICANA
+  seats: 0

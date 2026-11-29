@@ -1,0 +1,89 @@
+name: congresoAlicante-1989-10-29
+call: congreso
+circumscription: Alicante
+date: '1989-10-29'
+real: true
+seats: 10
+threshold_percent: 3
+census: 902237
+participation: 668432
+abstention: 233805
+nullvotes: 4372
+blankvotes: 3331
+candidatures:
+- id: PSOE
+  votes: 290886
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: PP
+  votes: 195031
+  name: PARTIDO POPULAR
+  seats: 3
+- id: CDS
+  votes: 66230
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: IU
+  votes: 59491
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: LV-LV
+  votes: 10312
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 7784
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: UPV
+  votes: 6985
+  name: UNITAT DEL POBLE VALENCIA
+  seats: 0
+- id: LVE
+  votes: 6348
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: UV
+  votes: 3960
+  name: UNIO VALENCIANA
+  seats: 0
+- id: PTE-UC
+  votes: 3162
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PST
+  votes: 2420
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: CSD
+  votes: 1871
+  name: COALICION SOCIALDEMOCRATA
+  seats: 0
+- id: PCPE
+  votes: 1632
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 1359
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: COA
+  votes: 1041
+  name: COALICION ALICANTINISTA ALICANTON
+  seats: 0
+- id: VERDE
+  votes: 889
+  name: VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO
+  seats: 0
+- id: AR
+  votes: 570
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PH
+  votes: 398
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: ENV-URV
+  votes: 360
+  name: ESQUERRA NACIONALISTA VALENCIANA - URV
+  seats: 0

@@ -1,0 +1,73 @@
+name: congresoCórdoba-1993-06-06
+call: congreso
+circumscription: Córdoba
+date: '1993-06-06'
+real: true
+seats: 7
+threshold_percent: 3
+census: 582624
+participation: 469223
+abstention: 113401
+nullvotes: 1625
+blankvotes: 2301
+candidatures:
+- id: PSOE
+  votes: 230258
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 128898
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 80977
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PA
+  votes: 12564
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: CDS
+  votes: 4648
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PAP
+  votes: 2264
+  name: PARTIDO ANDALUZ DE PROGRESO
+  seats: 0
+- id: VERDES
+  votes: 1530
+  name: LOS VERDES
+  seats: 0
+- id: GIL
+  votes: 1298
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: LE
+  votes: 956
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PCPE
+  votes: 885
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: ARM-ADE
+  votes: 457
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: FE-JONS
+  votes: 195
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PLN
+  votes: 134
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 123
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: NPS
+  votes: 110
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

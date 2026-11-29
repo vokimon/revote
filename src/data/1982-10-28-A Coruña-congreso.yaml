@@ -1,0 +1,73 @@
+name: congresoA Coruña-1982-10-28
+call: congreso
+circumscription: A Coruña
+date: '1982-10-28'
+real: true
+seats: 9
+threshold_percent: 3
+census: 804461
+participation: 523019
+abstention: 281442
+nullvotes: 9281
+blankvotes: 2708
+candidatures:
+- id: PSOE
+  votes: 196359
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AP-PDP
+  votes: 180619
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 4
+- id: UCD
+  votes: 66689
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: B-PSG
+  votes: 16469
+  name: BLOQUE PSG
+  seats: 0
+- id: CDS
+  votes: 14146
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 9113
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: EG
+  votes: 8350
+  name: ESQUERDA GALEGA
+  seats: 0
+- id: PST
+  votes: 5912
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: AEGI
+  votes: 5512
+  name: AGRUPACION ELECTORAL GALLEGA INDEPENDIENTE
+  seats: 0
+- id: IDG
+  votes: 2236
+  name: INDEPENDIENTES Y EMIGRANTES DE GALICIA
+  seats: 0
+- id: PCOE
+  votes: 1653
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: FN
+  votes: 1216
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: SE
+  votes: 1036
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: UCE
+  votes: 980
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 740
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0

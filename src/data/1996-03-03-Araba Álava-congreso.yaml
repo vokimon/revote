@@ -1,0 +1,53 @@
+name: congresoAraba - Álava-1996-03-03
+call: congreso
+circumscription: Araba - Álava
+date: '1996-03-03'
+real: true
+seats: 4
+threshold_percent: 3
+census: 233572
+participation: 168884
+abstention: 64688
+nullvotes: 1458
+blankvotes: 2490
+candidatures:
+- id: PP
+  votes: 45731
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 42561
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: EAJ-PNV
+  votes: 33761
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: IU
+  votes: 19535
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: HB
+  votes: 12552
+  name: HERRI BATASUNA
+  seats: 0
+- id: EA
+  votes: 9364
+  name: EUSKO ALKARTASUNA
+  seats: 0
+- id: LVE
+  votes: 774
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: PRT
+  votes: 255
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: UC
+  votes: 213
+  name: UNION CENTRISTA
+  seats: 0
+- id: PH
+  votes: 190
+  name: PARTIDO HUMANISTA
+  seats: 0

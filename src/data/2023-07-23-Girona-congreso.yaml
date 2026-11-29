@@ -1,0 +1,61 @@
+name: congresoGirona-2023-07-23
+call: congreso
+circumscription: Girona
+date: '2023-07-23'
+real: true
+seats: 6
+threshold_percent: 3
+census: 546370
+participation: 327159
+abstention: 219211
+nullvotes: 4171
+blankvotes: 2981
+candidatures:
+- id: PSOE
+  votes: 93448
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: JxCAT - JUNTS
+  votes: 63251
+  name: JUNTS PER CATALUNYA - JUNTS
+  seats: 2
+- id: ERC
+  votes: 47531
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 1
+- id: SUMAR
+  votes: 35344
+  name: SUMAR
+  seats: 1
+- id: PP
+  votes: 31341
+  name: PARTIDO POPULAR
+  seats: 0
+- id: VOX
+  votes: 22706
+  name: VOX
+  seats: 0
+- id: CUP-PR
+  votes: 18229
+  name: CANDIDATURA D'UNITAT POPULAR-PER LA RUPTURA
+  seats: 0
+- id: PACMA
+  votes: 3531
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: PDeCAT-E-CiU
+  votes: 3388
+  name: PARTIT DEMÒCRATA EUROPEU CATALÀ-ESPAI CIU
+  seats: 0
+- id: FO
+  votes: 570
+  name: FRENTE OBRERO
+  seats: 0
+- id: PCTE
+  votes: 420
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO
+  votes: 248
+  name: RECORTES CERO
+  seats: 0

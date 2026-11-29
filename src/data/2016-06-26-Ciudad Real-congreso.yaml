@@ -1,0 +1,41 @@
+name: congresoCiudad Real-2016-06-26
+call: congreso
+circumscription: Ciudad Real
+date: '2016-06-26'
+real: true
+seats: 5
+threshold_percent: 3
+census: 400552
+participation: 282634
+abstention: 117918
+nullvotes: 3238
+blankvotes: 1939
+candidatures:
+- id: PP
+  votes: 121622
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 81728
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 37510
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: C's
+  votes: 33126
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 2334
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 679
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 458
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

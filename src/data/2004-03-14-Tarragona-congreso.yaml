@@ -1,0 +1,105 @@
+name: congresoTarragona-2004-03-14
+call: congreso
+circumscription: Tarragona
+date: '2004-03-14'
+real: true
+seats: 6
+threshold_percent: 3
+census: 516584
+participation: 386841
+abstention: 129743
+nullvotes: 1828
+blankvotes: 3398
+candidatures:
+- id: PSOE
+  votes: 136660
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: CiU
+  votes: 82954
+  name: CONVERGENCIA i UNIO
+  seats: 1
+- id: ERC
+  votes: 76330
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 1
+- id: PP
+  votes: 65528
+  name: PARTIDO POPULAR
+  seats: 1
+- id: IU
+  votes: 14694
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EV-AE
+  votes: 2618
+  name: ELS VERDS-L'ALTERNATIVA ECOLOGISTA
+  seats: 0
+- id: PCPE
+  votes: 396
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 377
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: CENB
+  votes: 350
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: IR
+  votes: 227
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: CDS
+  votes: 200
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: Ei
+  votes: 169
+  name: ESCONS INSUBMISOS-ALT. DELS DEMOCRATES DESCONTENTS
+  seats: 0
+- id: PH
+  votes: 160
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PFyV
+  votes: 155
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: DN
+  votes: 151
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE
+  votes: 122
+  name: LA FALANGE
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 117
+  name: ESPAÑA 2000
+  seats: 0
+- id: FE de las JONS
+  votes: 116
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PADE
+  votes: 83
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: PC
+  votes: 61
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: PNCA
+  votes: 58
+  name: PARTIDO NACIONALISTA CALO
+  seats: 0
+- id: MSR
+  votes: 56
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: L.I. (LIT-CI)
+  votes: 33
+  name: LUCHA INTERNACIONALISTA
+  seats: 0

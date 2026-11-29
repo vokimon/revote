@@ -1,0 +1,49 @@
+name: congresoSoria-1986-06-22
+call: congreso
+circumscription: Soria
+date: '1986-06-22'
+real: true
+seats: 3
+threshold_percent: 3
+census: 81511
+participation: 58751
+abstention: 22760
+nullvotes: 1888
+blankvotes: 592
+candidatures:
+- id: AP-PDP-PL
+  votes: 23949
+  name: COALICION POPULAR
+  seats: 2
+- id: PSOE
+  votes: 20373
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CDS
+  votes: 8014
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 1500
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 1237
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 400
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 354
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 277
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCC
+  votes: 167
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

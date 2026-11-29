@@ -1,0 +1,45 @@
+name: congresoMelilla-2023-07-23
+call: congreso
+circumscription: Melilla
+date: '2023-07-23'
+real: true
+seats: 1
+threshold_percent: 3
+census: 61118
+participation: 27649
+abstention: 33469
+nullvotes: 300
+blankvotes: 253
+candidatures:
+- id: PP
+  votes: 13446
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 6943
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: VOX
+  votes: 4359
+  name: VOX
+  seats: 0
+- id: CpM
+  votes: 1298
+  name: COALICIÓN POR MELILLA
+  seats: 0
+- id: SUMAR
+  votes: 827
+  name: SUMAR
+  seats: 0
+- id: PACMA
+  votes: 160
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: PUM+J
+  votes: 40
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO
+  votes: 23
+  name: RECORTES CERO
+  seats: 0

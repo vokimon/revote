@@ -1,0 +1,61 @@
+name: congresoCantabria-1986-06-22
+call: congreso
+circumscription: Cantabria
+date: '1986-06-22'
+real: true
+seats: 5
+threshold_percent: 3
+census: 404757
+participation: 297228
+abstention: 107529
+nullvotes: 6164
+blankvotes: 2371
+candidatures:
+- id: PSOE
+  votes: 129041
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP-PL
+  votes: 99149
+  name: COALICION POPULAR
+  seats: 2
+- id: CDS
+  votes: 37710
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 8997
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 3866
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 3664
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 1713
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FE-JONS
+  votes: 1503
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UPR
+  votes: 988
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: UCE
+  votes: 948
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 783
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PCC
+  votes: 331
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

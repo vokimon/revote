@@ -1,0 +1,57 @@
+name: congresoAsturias-1986-06-22
+call: congreso
+circumscription: Asturias
+date: '1986-06-22'
+real: true
+seats: 9
+threshold_percent: 3
+census: 910447
+participation: 617444
+abstention: 293003
+nullvotes: 10930
+blankvotes: 3477
+candidatures:
+- id: PSOE
+  votes: 278946
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: AP-PDP-PL
+  votes: 165071
+  name: COALICION POPULAR
+  seats: 2
+- id: CDS
+  votes: 79788
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: IU
+  votes: 55881
+  name: COALICION IZQUIERDA UNIDA
+  seats: 1
+- id: MUC
+  votes: 9607
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PRD
+  votes: 5105
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: PST
+  votes: 3688
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 1821
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 1497
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: POSI
+  votes: 889
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UPR
+  votes: 744
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0

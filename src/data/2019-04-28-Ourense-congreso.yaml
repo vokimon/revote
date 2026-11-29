@@ -1,0 +1,65 @@
+name: congresoOurense-2019-04-28
+call: congreso
+circumscription: Ourense
+date: '2019-04-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 361188
+participation: 194913
+abstention: 166275
+nullvotes: 2390
+blankvotes: 1804
+candidatures:
+- id: PP
+  votes: 67020
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 63304
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: Cs
+  votes: 20689
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS-EU-MAREAS EN COMÚN-EQUO
+  votes: 17213
+  name: EN COMÚN-UNIDAS PODEMOS
+  seats: 0
+- id: VOX
+  votes: 9984
+  name: VOX
+  seats: 0
+- id: BNG
+  votes: 7548
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: EN MAREA
+  votes: 2220
+  name: EN MAREA
+  seats: 0
+- id: PACMA
+  votes: 1576
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VOU
+  votes: 335
+  name: VIVIR OURENSE
+  seats: 0
+- id: CxG
+  votes: 272
+  name: COMPROMISO POR GALICIA
+  seats: 0
+- id: PUM+J
+  votes: 213
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 202
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCTE
+  votes: 143
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

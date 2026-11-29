@@ -1,0 +1,69 @@
+name: congresoBizkaia-1996-03-03
+call: congreso
+circumscription: Bizkaia
+date: '1996-03-03'
+real: true
+seats: 9
+threshold_percent: 3
+census: 970592
+participation: 703629
+abstention: 266963
+nullvotes: 4770
+blankvotes: 9063
+candidatures:
+- id: EAJ-PNV
+  votes: 204056
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 3
+- id: PSOE
+  votes: 166293
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 128904
+  name: PARTIDO POPULAR
+  seats: 2
+- id: HB
+  votes: 69472
+  name: HERRI BATASUNA
+  seats: 1
+- id: IU
+  votes: 67954
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: EA
+  votes: 36234
+  name: EUSKO ALKARTASUNA
+  seats: 0
+- id: ICV-GORORDO
+  votes: 11833
+  name: INIC.CIUDADANA VASCA/EUSKAL HURITARREN EGITEKOAK
+  seats: 0
+- id: LVE
+  votes: 3058
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: PRT
+  votes: 560
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: UC
+  votes: 430
+  name: UNION CENTRISTA
+  seats: 0
+- id: PH
+  votes: 394
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: CR
+  votes: 331
+  name: COALICION REPUBLICANA
+  seats: 0
+- id: FEA
+  votes: 139
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: FEI
+  votes: 138
+  name: FALANGE ESPAÑOLA INDEPENDIENTE
+  seats: 0

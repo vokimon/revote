@@ -1,0 +1,61 @@
+name: congresoMadrid-2019-04-28
+call: congreso
+circumscription: Madrid
+date: '2019-04-28'
+real: true
+seats: 37
+threshold_percent: 3
+census: 5054955
+participation: 3814359
+abstention: 1240596
+nullvotes: 32112
+blankvotes: 24631
+candidatures:
+- id: PSOE
+  votes: 1031534
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 11
+- id: Cs
+  votes: 792203
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 8
+- id: PP
+  votes: 705119
+  name: PARTIDO POPULAR
+  seats: 7
+- id: PODEMOS-IU-EQUO
+  votes: 613911
+  name: UNIDAS PODEMOS
+  seats: 6
+- id: VOX
+  votes: 524176
+  name: VOX
+  seats: 5
+- id: PACMA
+  votes: 50909
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PACT
+  votes: 19208
+  name: ACTÚA
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 7512
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 5221
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PH
+  votes: 3456
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PCTE
+  votes: 2329
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PCPE
+  votes: 2038
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

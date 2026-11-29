@@ -1,0 +1,65 @@
+name: congresoZamora-1986-06-22
+call: congreso
+circumscription: Zamora
+date: '1986-06-22'
+real: true
+seats: 4
+threshold_percent: 3
+census: 188615
+participation: 132161
+abstention: 56454
+nullvotes: 2970
+blankvotes: 1181
+candidatures:
+- id: AP-PDP-PL
+  votes: 52844
+  name: COALICION POPULAR
+  seats: 2
+- id: PSOE
+  votes: 48436
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CDS
+  votes: 19444
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 2440
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 1405
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 771
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 704
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PREPAL
+  votes: 574
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: UCE
+  votes: 391
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 312
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: CL
+  votes: 271
+  name: COALICION CONVERGENCIA LEONESISTA
+  seats: 0
+- id: UPR
+  votes: 238
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: PCC
+  votes: 180
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

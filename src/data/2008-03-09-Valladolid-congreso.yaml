@@ -1,0 +1,97 @@
+name: congresoValladolid-2008-03-09
+call: congreso
+circumscription: Valladolid
+date: '2008-03-09'
+real: true
+seats: 5
+threshold_percent: 3
+census: 433204
+participation: 350959
+abstention: 82245
+nullvotes: 1733
+blankvotes: 3795
+candidatures:
+- id: P.P.
+  votes: 172085
+  name: PARTIDO POPULAR
+  seats: 3
+- id: P.S.O.E.
+  votes: 148878
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: I.U.
+  votes: 11065
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 6858
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 892
+  name: LOS VERDES
+  seats: 0
+- id: LVE
+  votes: 788
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: P.S.D.
+  votes: 656
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: TC
+  votes: 656
+  name: TIERRA COMUNERA
+  seats: 0
+- id: PACMA
+  votes: 535
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C's
+  votes: 471
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: U.R.C.L.
+  votes: 423
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: P.C.P.E.
+  votes: 386
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 334
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: CENB
+  votes: 283
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: FE de las JONS
+  votes: 248
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: D.N.
+  votes: 243
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: SAIn
+  votes: 198
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: PH
+  votes: 138
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AES
+  votes: 118
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: A.u.N.
+  votes: 89
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: F.A.
+  votes: 87
+  name: FALANGE AUTENTICA
+  seats: 0

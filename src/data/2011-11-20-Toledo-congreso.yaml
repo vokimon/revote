@@ -1,0 +1,53 @@
+name: congresoToledo-2011-11-20
+call: congreso
+circumscription: Toledo
+date: '2011-11-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 514208
+participation: 391154
+abstention: 123054
+nullvotes: 6211
+blankvotes: 4422
+candidatures:
+- id: PP
+  votes: 220474
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 112568
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU-LV
+  votes: 22373
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 19089
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 2178
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 1473
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: HARTOS.ORG
+  votes: 789
+  name: HARTOS.ORG
+  seats: 0
+- id: U.C.I.T.
+  votes: 785
+  name: UNION DE CIUDADANOS INDEPENDIENTES DE TOLEDO
+  seats: 0
+- id: P.C.P.E.
+  votes: 629
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UCE
+  votes: 163
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

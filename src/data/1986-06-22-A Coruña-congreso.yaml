@@ -1,0 +1,73 @@
+name: congresoA Coruña-1986-06-22
+call: congreso
+circumscription: A Coruña
+date: '1986-06-22'
+real: true
+seats: 9
+threshold_percent: 3
+census: 872878
+participation: 520329
+abstention: 352549
+nullvotes: 8188
+blankvotes: 3017
+candidatures:
+- id: PSOE
+  votes: 200522
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AP-PDP-PL
+  votes: 184681
+  name: COALICION POPULAR
+  seats: 4
+- id: CDS
+  votes: 51763
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: PSG-EG
+  votes: 18669
+  name: PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA
+  seats: 0
+- id: CG
+  votes: 18662
+  name: COALICION GALEGA
+  seats: 0
+- id: BNG
+  votes: 13092
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 6639
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: MUC
+  votes: 6042
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 3130
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 1528
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 975
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UPR
+  votes: 953
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: FE-JONS
+  votes: 942
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PCC
+  votes: 834
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0
+- id: CUN
+  votes: 692
+  name: COALICION DE UNIDAD NACIONAL
+  seats: 0

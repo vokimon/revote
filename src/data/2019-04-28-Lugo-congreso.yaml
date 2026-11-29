@@ -1,0 +1,61 @@
+name: congresoLugo-2019-04-28
+call: congreso
+circumscription: Lugo
+date: '2019-04-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 345038
+participation: 203751
+abstention: 141287
+nullvotes: 3753
+blankvotes: 2320
+candidatures:
+- id: PP
+  votes: 67191
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 66441
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-EU-MAREAS EN COMÚN-EQUO
+  votes: 20282
+  name: EN COMÚN-UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 17812
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: VOX
+  votes: 11450
+  name: VOX
+  seats: 0
+- id: BNG
+  votes: 9658
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: EN MAREA
+  votes: 2168
+  name: EN MAREA
+  seats: 0
+- id: PACMA
+  votes: 1602
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: CxG
+  votes: 391
+  name: COMPROMISO POR GALICIA
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 306
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCTE
+  votes: 304
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: C 21
+  votes: 73
+  name: CONVERXENCIA 21
+  seats: 0

@@ -1,0 +1,69 @@
+name: congresoMálaga-1993-06-06
+call: congreso
+circumscription: Málaga
+date: '1993-06-06'
+real: true
+seats: 10
+threshold_percent: 3
+census: 873777
+participation: 638267
+abstention: 235510
+nullvotes: 3366
+blankvotes: 3093
+candidatures:
+- id: PSOE
+  votes: 304745
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: PP
+  votes: 196911
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 89498
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PA
+  votes: 12548
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: GIL
+  votes: 8004
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: CDS
+  votes: 5911
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 4976
+  name: LOS VERDES
+  seats: 0
+- id: PAP
+  votes: 4403
+  name: PARTIDO ANDALUZ DE PROGRESO
+  seats: 0
+- id: LE
+  votes: 2069
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 915
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PCPE
+  votes: 591
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SEES
+  votes: 578
+  name: SALUD Y ECOLOGIA EN SOLIDARIDAD
+  seats: 0
+- id: FE-JONS
+  votes: 444
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 215
+  name: PARTIDO HUMANISTA
+  seats: 0

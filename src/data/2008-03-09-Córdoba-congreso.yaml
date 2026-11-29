@@ -1,0 +1,85 @@
+name: congresoCórdoba-2008-03-09
+call: congreso
+circumscription: Córdoba
+date: '2008-03-09'
+real: true
+seats: 6
+threshold_percent: 3
+census: 643313
+participation: 487681
+abstention: 155632
+nullvotes: 2970
+blankvotes: 5460
+candidatures:
+- id: P.S.O.E.
+  votes: 246470
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: P.P.
+  votes: 182307
+  name: PARTIDO POPULAR
+  seats: 2
+- id: I.U.
+  votes: 34131
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CA
+  votes: 7972
+  name: COALICION ANDALUCISTA
+  seats: 0
+- id: UPyD
+  votes: 2797
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 1229
+  name: LOS VERDES
+  seats: 0
+- id: PUM+J
+  votes: 815
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: PACMA
+  votes: 591
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.S.D.
+  votes: 517
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: P.C.P.E.
+  votes: 418
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AES
+  votes: 371
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: C's
+  votes: 356
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: SAIn
+  votes: 321
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: FE de las JONS
+  votes: 259
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PFyV
+  votes: 219
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 207
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: D.N.
+  votes: 194
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: A.u.N.
+  votes: 77
+  name: ALIANZA NACIONAL
+  seats: 0

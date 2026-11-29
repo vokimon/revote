@@ -1,0 +1,57 @@
+name: congresoLas Palmas-1996-03-03
+call: congreso
+circumscription: Las Palmas
+date: '1996-03-03'
+real: true
+seats: 7
+threshold_percent: 3
+census: 648047
+participation: 461598
+abstention: 186449
+nullvotes: 2205
+blankvotes: 2919
+candidatures:
+- id: PP
+  votes: 194812
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 118769
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CC
+  votes: 110338
+  name: COALICION CANARIA
+  seats: 2
+- id: IU
+  votes: 26305
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV-GV
+  votes: 1823
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: FREPIC
+  votes: 1496
+  name: FRENTE POPULAR POR LA INDEPENDENCIA DE CANARIAS
+  seats: 0
+- id: PCPE
+  votes: 765
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCN
+  votes: 722
+  name: PARTIDO CANARIO NACIONALISTA
+  seats: 0
+- id: LVE
+  votes: 609
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: PH
+  votes: 473
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: UC
+  votes: 362
+  name: UNION CENTRISTA
+  seats: 0

@@ -1,0 +1,85 @@
+name: congresoValencia-1993-06-06
+call: congreso
+circumscription: Valencia
+date: '1993-06-06'
+real: true
+seats: 16
+threshold_percent: 3
+census: 1681763
+participation: 1375837
+abstention: 305926
+nullvotes: 7124
+blankvotes: 8144
+candidatures:
+- id: PP
+  votes: 518089
+  name: PARTIDO POPULAR
+  seats: 7
+- id: PSOE
+  votes: 508819
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: IU
+  votes: 156340
+  name: IZQUIERDA UNIDA
+  seats: 2
+- id: UV
+  votes: 102999
+  name: UNIO VALENCIANA
+  seats: 1
+- id: UPV
+  votes: 27429
+  name: UNITAT DEL POBLE VALENCIA
+  seats: 0
+- id: CDS
+  votes: 18844
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 14403
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 3760
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 3111
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PST
+  votes: 1631
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: ENV
+  votes: 1026
+  name: ESQUERRA NACIONALISTA VALENCIANA
+  seats: 0
+- id: POR
+  votes: 873
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: ARDE
+  votes: 843
+  name: A.R.D.E. FEDERACION REPUBLICANA
+  seats: 0
+- id: FE-JONS
+  votes: 652
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PLN
+  votes: 533
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PC
+  votes: 457
+  name: PARTIDO CANTONALISTA
+  seats: 0
+- id: PH
+  votes: 421
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: NPS
+  votes: 339
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

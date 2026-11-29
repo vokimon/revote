@@ -1,0 +1,81 @@
+name: congresoLleida-1979-03-01
+call: congreso
+circumscription: Lleida
+date: '1979-03-01'
+real: true
+seats: 4
+threshold_percent: 3
+census: 267584
+participation: 174656
+abstention: 92928
+nullvotes: 2486
+blankvotes: 679
+candidatures:
+- id: UCD
+  votes: 54540
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 42937
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CIU
+  votes: 27399
+  name: COALICION CONVERGENCIA Y UNIO
+  seats: 1
+- id: PCE
+  votes: 18340
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: ERFN
+  votes: 13336
+  name: ESQUERRA REPUBLICANA DE CATALUNYA - FRONT NACIONAL
+  seats: 0
+- id: CD
+  votes: 5509
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PTE
+  votes: 1914
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 1875
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: BEAN
+  votes: 1476
+  name: BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL
+  seats: 0
+- id: IR
+  votes: 1066
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 618
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: MC-OIC
+  votes: 562
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: E CATALA
+  votes: 561
+  name: ESTAT CATALA
+  seats: 0
+- id: PCARL
+  votes: 461
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: LCR
+  votes: 371
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: ORT
+  votes: 355
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: ULE
+  votes: 171
+  name: UNION PARA LA LIBERTAD DE EXPRESION
+  seats: 0

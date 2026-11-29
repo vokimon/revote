@@ -1,0 +1,53 @@
+name: congresoCuenca-1979-03-01
+call: congreso
+circumscription: Cuenca
+date: '1979-03-01'
+real: true
+seats: 4
+threshold_percent: 3
+census: 167946
+participation: 124450
+abstention: 43496
+nullvotes: 1732
+blankvotes: 518
+candidatures:
+- id: UCD
+  votes: 64273
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 38654
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PCE
+  votes: 10049
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CD
+  votes: 7388
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: FEA
+  votes: 698
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: ORT
+  votes: 319
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE
+  votes: 265
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: MC-OIC
+  votes: 196
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 181
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: PCARL
+  votes: 177
+  name: PARTIDO CARLISTA
+  seats: 0

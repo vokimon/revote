@@ -1,0 +1,73 @@
+name: congresoLugo-2004-03-14
+call: congreso
+circumscription: Lugo
+date: '2004-03-14'
+real: true
+seats: 4
+threshold_percent: 3
+census: 347433
+participation: 251243
+abstention: 96190
+nullvotes: 1809
+blankvotes: 2935
+candidatures:
+- id: PP
+  votes: 123986
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 92708
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: BNG
+  votes: 25313
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 2570
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: AU.TO.NO.MO
+  votes: 323
+  name: PARTIDO DE LOS AUTONOMOS Y PROFESIONALES
+  seats: 0
+- id: PH
+  votes: 274
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: CDS
+  votes: 271
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: FPG
+  votes: 220
+  name: FRENTE POPULAR GALEGA
+  seats: 0
+- id: CG
+  votes: 211
+  name: COALICION GALEGA
+  seats: 0
+- id: DN
+  votes: 150
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PADE
+  votes: 132
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: IR
+  votes: 122
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: FE de las JONS
+  votes: 81
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 70
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 68
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

@@ -1,0 +1,45 @@
+name: congresoSegovia-1977-06-15
+call: congreso
+circumscription: Segovia
+date: '1977-06-15'
+real: true
+seats: 3
+threshold_percent: 3
+census: 99408
+participation: 87097
+abstention: 12311
+nullvotes: 1542
+blankvotes: 364
+candidatures:
+- id: UCD
+  votes: 50270
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 18210
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AP
+  votes: 7407
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PSP-US
+  votes: 5330
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: PCE
+  votes: 2101
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FJONSA
+  votes: 913
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: MS
+  votes: 599
+  name: MOVIMIENTO SOCIALISTA
+  seats: 0
+- id: FDI
+  votes: 361
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoHuelva-1986-06-22
+call: congreso
+circumscription: Huelva
+date: '1986-06-22'
+real: true
+seats: 5
+threshold_percent: 3
+census: 314246
+participation: 212966
+abstention: 101280
+nullvotes: 3425
+blankvotes: 931
+candidatures:
+- id: PSOE
+  votes: 130386
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AP-PDP-PL
+  votes: 44778
+  name: COALICION POPULAR
+  seats: 1
+- id: CDS
+  votes: 12034
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 11068
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 4910
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: MUC
+  votes: 1889
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PRD
+  votes: 1698
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: PSPA
+  votes: 1041
+  name: PARTIDO SOCIALISTA DEL PUEBLO ANDALUZ
+  seats: 0
+- id: UCE
+  votes: 445
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 361
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

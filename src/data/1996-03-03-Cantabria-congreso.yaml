@@ -1,0 +1,45 @@
+name: congresoCantabria-1996-03-03
+call: congreso
+circumscription: Cantabria
+date: '1996-03-03'
+real: true
+seats: 5
+threshold_percent: 3
+census: 441934
+participation: 350477
+abstention: 91457
+nullvotes: 2477
+blankvotes: 5578
+candidatures:
+- id: PP
+  votes: 175651
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 123940
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 39541
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UC
+  votes: 1408
+  name: UNION CENTRISTA
+  seats: 0
+- id: PCPE
+  votes: 640
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 608
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PRT
+  votes: 377
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: AR
+  votes: 257
+  name: ACCION REPUBLICANA
+  seats: 0

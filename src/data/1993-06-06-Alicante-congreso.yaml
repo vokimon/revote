@@ -1,0 +1,101 @@
+name: congresoAlicante-1993-06-06
+call: congreso
+circumscription: Alicante
+date: '1993-06-06'
+real: true
+seats: 10
+threshold_percent: 3
+census: 962642
+participation: 786995
+abstention: 175647
+nullvotes: 4074
+blankvotes: 4163
+candidatures:
+- id: PP
+  votes: 340312
+  name: PARTIDO POPULAR
+  seats: 5
+- id: PSOE
+  votes: 312754
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: IU
+  votes: 80339
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: CDS
+  votes: 15212
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: UPV
+  votes: 7488
+  name: UNITAT DEL POBLE VALENCIA
+  seats: 0
+- id: VERDES
+  votes: 6274
+  name: LOS VERDES
+  seats: 0
+- id: UV
+  votes: 4328
+  name: UNIO VALENCIANA
+  seats: 0
+- id: LE
+  votes: 2311
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 2117
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PVPA
+  votes: 1375
+  name: LOS VERDES DEL PAIS ALICANTINO
+  seats: 0
+- id: PCPE
+  votes: 1148
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SEES
+  votes: 821
+  name: SALUD Y ECOLOGIA EN SOLIDARIDAD
+  seats: 0
+- id: FE-JONS
+  votes: 729
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: UNI.D.A
+  votes: 715
+  name: UNION DEMOCRATICA ALICANTINA
+  seats: 0
+- id: PC
+  votes: 685
+  name: PARTIDO CANTONALISTA
+  seats: 0
+- id: POR
+  votes: 522
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: ENV
+  votes: 327
+  name: ESQUERRA NACIONALISTA VALENCIANA
+  seats: 0
+- id: ACI
+  votes: 294
+  name: A.C.I. PANTERAS GRISES DE ESPAÑA
+  seats: 0
+- id: ARDE
+  votes: 292
+  name: A.R.D.E. FEDERACION REPUBLICANA
+  seats: 0
+- id: NPS
+  votes: 271
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PH
+  votes: 244
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 200
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0

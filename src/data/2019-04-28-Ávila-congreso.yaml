@@ -1,0 +1,53 @@
+name: congresoÁvila-2019-04-28
+call: congreso
+circumscription: Ávila
+date: '2019-04-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 137119
+participation: 103501
+abstention: 33618
+nullvotes: 1422
+blankvotes: 722
+candidatures:
+- id: PP
+  votes: 32001
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 26503
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: Cs
+  votes: 19102
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 14623
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 7730
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 673
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PACT
+  votes: 347
+  name: ACTÚA
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 169
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 113
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: FE de las JONS
+  votes: 96
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

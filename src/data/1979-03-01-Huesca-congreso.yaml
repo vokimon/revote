@@ -1,0 +1,73 @@
+name: congresoHuesca-1979-03-01
+call: congreso
+circumscription: Huesca
+date: '1979-03-01'
+real: true
+seats: 3
+threshold_percent: 3
+census: 168014
+participation: 119654
+abstention: 48360
+nullvotes: 1872
+blankvotes: 462
+candidatures:
+- id: UCD
+  votes: 56449
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 40885
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PCE
+  votes: 7724
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CD
+  votes: 5280
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PSAR - PSDA
+  votes: 1363
+  name: COALICION POR ARAGON
+  seats: 0
+- id: IR
+  votes: 1308
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PSOE-H
+  votes: 1017
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: UN
+  votes: 900
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 665
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: MC-OIC
+  votes: 629
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: ORT
+  votes: 263
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: OCEBR-UCE
+  votes: 247
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: FJONSA
+  votes: 247
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: LCR
+  votes: 177
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: PCARL
+  votes: 166
+  name: PARTIDO CARLISTA
+  seats: 0

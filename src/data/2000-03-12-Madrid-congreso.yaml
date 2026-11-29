@@ -1,0 +1,117 @@
+name: congresoMadrid-2000-03-12
+call: congreso
+circumscription: Madrid
+date: '2000-03-12'
+real: true
+seats: 34
+threshold_percent: 3
+census: 4317146
+participation: 3111662
+abstention: 1205484
+nullvotes: 16195
+blankvotes: 58114
+candidatures:
+- id: PP
+  votes: 1625831
+  name: PARTIDO POPULAR
+  seats: 19
+- id: PSOE-PROGR.
+  votes: 1023212
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 12
+- id: IU
+  votes: 282180
+  name: IZQUIERDA UNIDA
+  seats: 3
+- id: GIL
+  votes: 32432
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: VERDES
+  votes: 24372
+  name: LOS VERDES
+  seats: 0
+- id: LV-CM
+  votes: 21087
+  name: LOS VERDES-COMUNIDAD DE MADRID
+  seats: 0
+- id: UC-CDS
+  votes: 3557
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCPE
+  votes: 2836
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: EL-PAPI
+  votes: 2336
+  name: PARTIDO DE AUTONOMOS, PENSIONISTAS E INDEPENDIENT.
+  seats: 0
+- id: PH
+  votes: 2050
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FE
+  votes: 1955
+  name: LA FALANGE
+  seats: 0
+- id: POSI
+  votes: 1757
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PAVIEL
+  votes: 1690
+  name: PARTIDO DE ASOCIACION DE VIUDAS Y ESPOSAS LEGALES
+  seats: 0
+- id: FEI-FE 2000
+  votes: 1469
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-FALANGE 2000
+  seats: 0
+- id: PRIM
+  votes: 1363
+  name: PARTIDO REGIONAL INDEPENDIENTE MADRILEÑO
+  seats: 0
+- id: PADE
+  votes: 1306
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: TC-PNC
+  votes: 1264
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PLN
+  votes: 1263
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PAE
+  votes: 1194
+  name: PARTIDO DE LOS AUTONOMOS ESPAÑOLES PENSIONISTAS
+  seats: 0
+- id: AR
+  votes: 1089
+  name: ACCION REPUBLICANA
+  seats: 0
+- id: ES2000
+  votes: 773
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0
+- id: CSD-L
+  votes: 650
+  name: COALICION SOCIAL DEMOCRATA Y LIBERAL
+  seats: 0
+- id: PF
+  votes: 609
+  name: PROGRESISTAS FEDERALES
+  seats: 0
+- id: UNIB
+  votes: 388
+  name: UNION IBERICA
+  seats: 0
+- id: PC
+  votes: 384
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: LI (LIT-CI)
+  votes: 306
+  name: LUCHA INTERNACIONALISTA
+  seats: 0

@@ -1,0 +1,97 @@
+name: congresoTeruel-2008-03-09
+call: congreso
+circumscription: Teruel
+date: '2008-03-09'
+real: true
+seats: 3
+threshold_percent: 3
+census: 114212
+participation: 87453
+abstention: 26759
+nullvotes: 667
+blankvotes: 944
+candidatures:
+- id: P.S.O.E.
+  votes: 38617
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: P.P.
+  votes: 34386
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PAR
+  votes: 7440
+  name: PARTIDO ARAGONES
+  seats: 0
+- id: I.U.
+  votes: 2270
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CHA
+  votes: 2029
+  name: CHUNTA ARAGONESISTA
+  seats: 0
+- id: UPyD
+  votes: 388
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LV-GV
+  votes: 170
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: C's
+  votes: 113
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PACMA
+  votes: 93
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: FE de las JONS
+  votes: 55
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: P.C.P.E.
+  votes: 49
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: pCUA
+  votes: 43
+  name: PARTIDO CIUDADANOS UNIDOS DE ARAGON
+  seats: 0
+- id: D.N.
+  votes: 34
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PUM+J
+  votes: 30
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.S.D.
+  votes: 30
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: AES
+  votes: 21
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: PFyV
+  votes: 18
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: F.A.
+  votes: 17
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: E-2000
+  votes: 16
+  name: ESPAÑA 2000
+  seats: 0
+- id: A.u.N.
+  votes: 13
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: Centristas PCTR
+  votes: 10
+  name: PARTIDO CENTRISTAS
+  seats: 0

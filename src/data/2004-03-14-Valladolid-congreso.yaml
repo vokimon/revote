@@ -1,0 +1,89 @@
+name: congresoValladolid-2004-03-14
+call: congreso
+circumscription: Valladolid
+date: '2004-03-14'
+real: true
+seats: 5
+threshold_percent: 3
+census: 431774
+participation: 350444
+abstention: 81330
+nullvotes: 2042
+blankvotes: 7578
+candidatures:
+- id: PP
+  votes: 163009
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 155401
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 13029
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CI
+  votes: 2421
+  name: CAND. INDEPENDIENTE-EL PARTIDO DE CASTILLA Y LEON
+  seats: 0
+- id: P.CANNABIS
+  votes: 1851
+  name: PART. CANNABIS POR LA LEGALIZACION Y NORMALIZACION
+  seats: 0
+- id: TC-PNC
+  votes: 1364
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: CDS
+  votes: 1015
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: CENB
+  votes: 562
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PH
+  votes: 491
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PFyV
+  votes: 367
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: PCPE
+  votes: 236
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 213
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: IR
+  votes: 157
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PADE
+  votes: 152
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: FE
+  votes: 128
+  name: LA FALANGE
+  seats: 0
+- id: DN
+  votes: 123
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 119
+  name: ESPAÑA 2000
+  seats: 0
+- id: FA
+  votes: 109
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: MSR
+  votes: 77
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

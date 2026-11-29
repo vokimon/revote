@@ -1,0 +1,57 @@
+name: congresoBurgos-1986-06-22
+call: congreso
+circumscription: Burgos
+date: '1986-06-22'
+real: true
+seats: 4
+threshold_percent: 3
+census: 285860
+participation: 204413
+abstention: 81447
+nullvotes: 4095
+blankvotes: 1997
+candidatures:
+- id: AP-PDP-PL
+  votes: 79153
+  name: COALICION POPULAR
+  seats: 2
+- id: PSOE
+  votes: 74484
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CDS
+  votes: 28353
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 5439
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 4476
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 2029
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 1839
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 931
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 876
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UPR
+  votes: 733
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: PCC
+  votes: 8
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

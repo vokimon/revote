@@ -1,0 +1,73 @@
+name: congresoLugo-1979-03-01
+call: congreso
+circumscription: Lugo
+date: '1979-03-01'
+real: true
+seats: 5
+threshold_percent: 3
+census: 328638
+participation: 161880
+abstention: 166758
+nullvotes: 2260
+blankvotes: 500
+candidatures:
+- id: UCD
+  votes: 79964
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: CD
+  votes: 30731
+  name: COALICION DEMOCRATICA
+  seats: 1
+- id: PSOE
+  votes: 27920
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: BNPG
+  votes: 11834
+  name: BLOQUE NACIONAL POPULAR GALLEGO
+  seats: 0
+- id: PG-POG-PSG
+  votes: 2911
+  name: UNIDADE GALEGA
+  seats: 0
+- id: PCE
+  votes: 2441
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 816
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: IR
+  votes: 658
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PTE
+  votes: 407
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: ORT
+  votes: 286
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: MC-OIC
+  votes: 264
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: LC
+  votes: 249
+  name: LIGA COMUNISTA
+  seats: 0
+- id: PCARL
+  votes: 228
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: FE-UF
+  votes: 216
+  name: FALANGE ESPAÑOLA - UNIDAD FALANGISTA
+  seats: 0
+- id: PPROV
+  votes: 195
+  name: PARTIDO PROVERISTA
+  seats: 0

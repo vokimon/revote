@@ -1,0 +1,57 @@
+name: congresoSalamanca-2015-12-20
+call: congreso
+circumscription: Salamanca
+date: '2015-12-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 309358
+participation: 211743
+abstention: 97615
+nullvotes: 2276
+blankvotes: 1997
+candidatures:
+- id: PP
+  votes: 89375
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 45593
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C's
+  votes: 35242
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PODEMOS
+  votes: 25743
+  name: PODEMOS
+  seats: 0
+- id: IU-UPeC
+  votes: 7017
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: UPYD
+  votes: 1669
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 1175
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VOX
+  votes: 822
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 319
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 264
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PREPAL
+  votes: 251
+  name: PARTIDO REGIONALISTA DEL PAÍS LEONES
+  seats: 0

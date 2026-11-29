@@ -1,0 +1,65 @@
+name: congresoBizkaia-1986-06-22
+call: congreso
+circumscription: Bizkaia
+date: '1986-06-22'
+real: true
+seats: 10
+threshold_percent: 3
+census: 912964
+participation: 623770
+abstention: 289194
+nullvotes: 12549
+blankvotes: 2935
+candidatures:
+- id: EAJ-PNV
+  votes: 179130
+  name: PARTIDO NACIONALISTA VASCO
+  seats: 3
+- id: PSOE
+  votes: 162323
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: HB
+  votes: 97252
+  name: HERRI BATASUNA
+  seats: 2
+- id: AP-PDP-PL
+  votes: 65212
+  name: COALICION POPULAR
+  seats: 1
+- id: EE
+  votes: 51090
+  name: EUSKADIKO EZKERRA
+  seats: 1
+- id: CDS
+  votes: 30286
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 9638
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: MUC
+  votes: 6863
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 2659
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 1397
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 981
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: FE-JONS
+  votes: 751
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UPR
+  votes: 704
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0

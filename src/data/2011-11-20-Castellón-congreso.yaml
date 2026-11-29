@@ -1,0 +1,61 @@
+name: congresoCastellón-2011-11-20
+call: congreso
+circumscription: Castellón
+date: '2011-11-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 414561
+participation: 301548
+abstention: 113013
+nullvotes: 5033
+blankvotes: 4146
+candidatures:
+- id: PP
+  votes: 156683
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 87657
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU-LV
+  votes: 15692
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 12008
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: COMPROMÍS-Q
+  votes: 11890
+  name: BLOC-INICIATIVA-VERDS-EQUO-COALICIÓ COMPROMÍS
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 3687
+  name: ESPAÑA 2000
+  seats: 0
+- id: ESQUERRA
+  votes: 1501
+  name: ESQUERRA REPUBLICANA
+  seats: 0
+- id: PACMA
+  votes: 1223
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PIRATA
+  votes: 1001
+  name: PARTIDO PIRATA
+  seats: 0
+- id: P.C.P.E.
+  votes: 563
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 284
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UCE
+  votes: 180
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

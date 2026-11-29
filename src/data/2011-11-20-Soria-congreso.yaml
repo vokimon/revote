@@ -1,0 +1,49 @@
+name: congresoSoria-2011-11-20
+call: congreso
+circumscription: Soria
+date: '2011-11-20'
+real: true
+seats: 2
+threshold_percent: 3
+census: 77355
+participation: 52252
+abstention: 25103
+nullvotes: 1161
+blankvotes: 1295
+candidatures:
+- id: PP
+  votes: 28063
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 16066
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU-LV
+  votes: 2385
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 2190
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 559
+  name: EQUO
+  seats: 0
+- id: D.N.
+  votes: 181
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PACMA
+  votes: 152
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 127
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: UCE
+  votes: 73
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

@@ -1,0 +1,85 @@
+name: congresoAraba - Álava-1989-10-29
+call: congreso
+circumscription: Araba - Álava
+date: '1989-10-29'
+real: true
+seats: 4
+threshold_percent: 3
+census: 208774
+participation: 139246
+abstention: 69528
+nullvotes: 1400
+blankvotes: 1059
+candidatures:
+- id: PSOE
+  votes: 35723
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: EAJ-PNV
+  votes: 23247
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: PP
+  votes: 19427
+  name: PARTIDO POPULAR
+  seats: 1
+- id: HB
+  votes: 16015
+  name: HERRI BATASUNA
+  seats: 0
+- id: EE
+  votes: 11873
+  name: EUSKADIKO EZKERRA
+  seats: 0
+- id: EA
+  votes: 11689
+  name: EUSKO ALKARTASUNA
+  seats: 0
+- id: CDS
+  votes: 9228
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 4219
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 1838
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LVE
+  votes: 953
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PEE-(LV)
+  votes: 931
+  name: PARTIDO ECOLOGISTA DE EUSKADI (LISTA VERDE)
+  seats: 0
+- id: PST
+  votes: 589
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 397
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PCPE
+  votes: 186
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PORE
+  votes: 136
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 120
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AR
+  votes: 120
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: FE-JONS
+  votes: 96
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0

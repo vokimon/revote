@@ -1,0 +1,41 @@
+name: congresoGuadalajara-1977-06-15
+call: congreso
+circumscription: Guadalajara
+date: '1977-06-15'
+real: true
+seats: 3
+threshold_percent: 3
+census: 95061
+participation: 81562
+abstention: 13499
+nullvotes: 872
+blankvotes: 203
+candidatures:
+- id: UCD
+  votes: 39321
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 17133
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AP
+  votes: 12815
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PCE
+  votes: 5521
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FJONS
+  votes: 2989
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PSP-US
+  votes: 2182
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: FDI
+  votes: 526
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0

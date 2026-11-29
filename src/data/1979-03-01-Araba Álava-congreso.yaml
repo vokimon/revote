@@ -1,0 +1,77 @@
+name: congresoAraba - Álava-1979-03-01
+call: congreso
+circumscription: Araba - Álava
+date: '1979-03-01'
+real: true
+seats: 4
+threshold_percent: 3
+census: 174145
+participation: 119892
+abstention: 54253
+nullvotes: 3291
+blankvotes: 481
+candidatures:
+- id: UCD
+  votes: 29625
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PNV
+  votes: 26722
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: PSOE
+  votes: 24891
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: HB
+  votes: 11594
+  name: HERRI BATASUNA
+  seats: 0
+- id: UFV
+  votes: 7205
+  name: UNION FORAL PAIS VASCO
+  seats: 0
+- id: EE
+  votes: 5442
+  name: EUSKADIKO EZKERRA
+  seats: 0
+- id: PCE
+  votes: 3877
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: MC-OIC
+  votes: 1246
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: ORT
+  votes: 1218
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: UN
+  votes: 1061
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PCARL
+  votes: 972
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: PTE
+  votes: 777
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: PSOE-H
+  votes: 683
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: LCR
+  votes: 601
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: PPROV
+  votes: 199
+  name: PARTIDO PROVERISTA
+  seats: 0
+- id: PCT
+  votes: 7
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0

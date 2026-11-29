@@ -1,0 +1,53 @@
+name: congresoSoria-2023-07-23
+call: congreso
+circumscription: Soria
+date: '2023-07-23'
+real: true
+seats: 2
+threshold_percent: 3
+census: 75768
+participation: 51157
+abstention: 24611
+nullvotes: 388
+blankvotes: 285
+candidatures:
+- id: PP
+  votes: 18895
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 14966
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: SY
+  votes: 9697
+  name: SORIA ¡YA!
+  seats: 0
+- id: VOX
+  votes: 4978
+  name: VOX
+  seats: 0
+- id: SUMAR
+  votes: 1711
+  name: SUMAR
+  seats: 0
+- id: PACMA
+  votes: 94
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 68
+  name: FRENTE OBRERO
+  seats: 0
+- id: PCTE
+  votes: 43
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 23
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO
+  votes: 9
+  name: RECORTES CERO
+  seats: 0

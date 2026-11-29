@@ -1,0 +1,37 @@
+name: congresoMelilla-1989-10-29
+call: congreso
+circumscription: Melilla
+date: '1989-10-29'
+real: true
+seats: 1
+threshold_percent: 3
+census: 33985
+participation: 17634
+abstention: 16351
+nullvotes: 126
+blankvotes: 157
+candidatures:
+- id: PP
+  votes: 9748
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 6741
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: CDS
+  votes: 316
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PNEM
+  votes: 301
+  name: PARTIDO NACIONALISTA ESPAÑOL DE MELILLA
+  seats: 0
+- id: PST
+  votes: 130
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCPE
+  votes: 115
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

@@ -1,0 +1,69 @@
+name: congresoOurense-1993-06-06
+call: congreso
+circumscription: Ourense
+date: '1993-06-06'
+real: true
+seats: 4
+threshold_percent: 3
+census: 328690
+participation: 217832
+abstention: 110858
+nullvotes: 1061
+blankvotes: 1472
+candidatures:
+- id: PP
+  votes: 106471
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 85035
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: BNG
+  votes: 13780
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 4952
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 2570
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: ARM-ADE
+  votes: 688
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: VERDES
+  votes: 653
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 344
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PCPE
+  votes: 244
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: NPS
+  votes: 146
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: AG
+  votes: 144
+  name: ALTERNATIVA GALEGA
+  seats: 0
+- id: PB
+  votes: 123
+  name: PARTIDO DE EL BIERZO
+  seats: 0
+- id: PH
+  votes: 80
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 69
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0

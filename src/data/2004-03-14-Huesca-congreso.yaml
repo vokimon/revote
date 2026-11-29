@@ -1,0 +1,77 @@
+name: congresoHuesca-2004-03-14
+call: congreso
+circumscription: Huesca
+date: '2004-03-14'
+real: true
+seats: 3
+threshold_percent: 3
+census: 176971
+participation: 135595
+abstention: 41376
+nullvotes: 908
+blankvotes: 2627
+candidatures:
+- id: PSOE
+  votes: 61500
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 50493
+  name: PARTIDO POPULAR
+  seats: 1
+- id: CHA
+  votes: 8629
+  name: CHUNTA ARAGONESISTA
+  seats: 0
+- id: PAR
+  votes: 6782
+  name: PARTIDO ARAGONES
+  seats: 0
+- id: IU
+  votes: 3650
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: DN
+  votes: 225
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: CENB
+  votes: 149
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: IR
+  votes: 118
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: CDS
+  votes: 117
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCPE
+  votes: 102
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PFyV
+  votes: 74
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 65
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: MSR
+  votes: 49
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: FE de las JONS
+  votes: 48
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 34
+  name: LA FALANGE
+  seats: 0
+- id: FA
+  votes: 25
+  name: FALANGE AUTENTICA
+  seats: 0

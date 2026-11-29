@@ -1,0 +1,61 @@
+name: congresoOurense-1982-10-28
+call: congreso
+circumscription: Ourense
+date: '1982-10-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 329847
+participation: 181504
+abstention: 148343
+nullvotes: 2283
+blankvotes: 652
+candidatures:
+- id: AP-PDP
+  votes: 63801
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: UCD
+  votes: 52282
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 50619
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: B-PSG
+  votes: 4081
+  name: BLOQUE PSG
+  seats: 0
+- id: CDS
+  votes: 3467
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 1534
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 1056
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: EG
+  votes: 632
+  name: ESQUERDA GALEGA
+  seats: 0
+- id: FN
+  votes: 399
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: UCE
+  votes: 339
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 190
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: FE-JONS
+  votes: 169
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

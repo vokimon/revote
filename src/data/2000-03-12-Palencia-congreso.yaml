@@ -1,0 +1,69 @@
+name: congresoPalencia-2000-03-12
+call: congreso
+circumscription: Palencia
+date: '2000-03-12'
+real: true
+seats: 3
+threshold_percent: 3
+census: 154718
+participation: 116576
+abstention: 38142
+nullvotes: 963
+blankvotes: 2251
+candidatures:
+- id: PP
+  votes: 64185
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE-PROGR.
+  votes: 41368
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 1
+- id: IU
+  votes: 4910
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: TC-PNC
+  votes: 1080
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: URCL
+  votes: 556
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: PLN
+  votes: 257
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: UC-CDS
+  votes: 225
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: CIVES
+  votes: 206
+  name: CIVES
+  seats: 0
+- id: PCPE
+  votes: 161
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 113
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FEI-FE 2000
+  votes: 100
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-FALANGE 2000
+  seats: 0
+- id: FE
+  votes: 78
+  name: LA FALANGE
+  seats: 0
+- id: ES2000
+  votes: 64
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0
+- id: PADE
+  votes: 59
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0

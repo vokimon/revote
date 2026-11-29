@@ -1,0 +1,41 @@
+name: congresoMelilla-2016-06-26
+call: congreso
+circumscription: Melilla
+date: '2016-06-26'
+real: true
+seats: 1
+threshold_percent: 3
+census: 57795
+participation: 27483
+abstention: 30312
+nullvotes: 362
+blankvotes: 268
+candidatures:
+- id: PP
+  votes: 13522
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 6805
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: C's
+  votes: 3352
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 2667
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 317
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 146
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 44
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

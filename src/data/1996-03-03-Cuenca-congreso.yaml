@@ -1,0 +1,45 @@
+name: congresoCuenca-1996-03-03
+call: congreso
+circumscription: Cuenca
+date: '1996-03-03'
+real: true
+seats: 3
+threshold_percent: 3
+census: 169288
+participation: 140760
+abstention: 28528
+nullvotes: 957
+blankvotes: 1235
+candidatures:
+- id: PP
+  votes: 70199
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 59261
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 7844
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UC
+  votes: 601
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRCM
+  votes: 270
+  name: PARTIDO REGIONALISTA DE CASTILLA-LA MANCHA
+  seats: 0
+- id: TC-PNC
+  votes: 216
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PRT
+  votes: 89
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: PH
+  votes: 88
+  name: PARTIDO HUMANISTA
+  seats: 0

@@ -1,0 +1,65 @@
+name: congresoOurense-1986-06-22
+call: congreso
+circumscription: Ourense
+date: '1986-06-22'
+real: true
+seats: 5
+threshold_percent: 3
+census: 346884
+participation: 176232
+abstention: 170652
+nullvotes: 2021
+blankvotes: 865
+candidatures:
+- id: AP-PDP-PL
+  votes: 67128
+  name: COALICION POPULAR
+  seats: 2
+- id: PSOE
+  votes: 58876
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CG
+  votes: 24045
+  name: COALICION GALEGA
+  seats: 1
+- id: CDS
+  votes: 9584
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: ADEI
+  votes: 3857
+  name: AGRUPACION DE ELECTORES INDEPENDIENTES
+  seats: 0
+- id: BNG
+  votes: 2783
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: PSG-EG
+  votes: 2702
+  name: PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA
+  seats: 0
+- id: IU
+  votes: 1823
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PST
+  votes: 841
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: MUC
+  votes: 675
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: UPR
+  votes: 422
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: UCE
+  votes: 369
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 241
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

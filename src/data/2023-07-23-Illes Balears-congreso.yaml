@@ -1,0 +1,45 @@
+name: congresoIlles Balears-2023-07-23
+call: congreso
+circumscription: Illes Balears
+date: '2023-07-23'
+real: true
+seats: 8
+threshold_percent: 3
+census: 828755
+participation: 508233
+abstention: 320522
+nullvotes: 4953
+blankvotes: 4704
+candidatures:
+- id: PP
+  votes: 179303
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 151786
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: SUMAR
+  votes: 83487
+  name: SUMAR
+  seats: 1
+- id: VOX
+  votes: 76547
+  name: VOX
+  seats: 1
+- id: PACMA
+  votes: 4969
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 1039
+  name: FRENTE OBRERO
+  seats: 0
+- id: RECORTES CERO
+  votes: 726
+  name: RECORTES CERO
+  seats: 0
+- id: PCTE
+  votes: 719
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

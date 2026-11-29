@@ -1,0 +1,61 @@
+name: congresoA Coruña-2019-11-10
+call: congreso
+circumscription: A Coruña
+date: '2019-11-10'
+real: true
+seats: 8
+threshold_percent: 3
+census: 1087839
+participation: 620550
+abstention: 467289
+nullvotes: 7056
+blankvotes: 7307
+candidatures:
+- id: PP
+  votes: 187127
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 184178
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PODEMOS-EU
+  votes: 77069
+  name: EN COMÚN-UNIDAS PODEMOS
+  seats: 1
+- id: BNG
+  votes: 58135
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 1
+- id: VOX
+  votes: 50325
+  name: VOX
+  seats: 0
+- id: Cs
+  votes: 28469
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: MÁS PAÍS-EQUO
+  votes: 12619
+  name: MÁS PAÍS-EQUO
+  seats: 0
+- id: PACMA
+  votes: 4572
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PCOE
+  votes: 1689
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 925
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 607
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 472
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

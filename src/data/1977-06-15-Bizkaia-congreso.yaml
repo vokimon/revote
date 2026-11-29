@@ -1,0 +1,69 @@
+name: congresoBizkaia-1977-06-15
+call: congreso
+circumscription: Bizkaia
+date: '1977-06-15'
+real: true
+seats: 10
+threshold_percent: 3
+census: 749572
+participation: 572548
+abstention: 177024
+nullvotes: 16313
+blankvotes: 1166
+candidatures:
+- id: PNV
+  votes: 171991
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 4
+- id: PSOE
+  votes: 140643
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: UCD
+  votes: 91262
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: AP
+  votes: 36934
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: EE
+  votes: 30209
+  name: EUSKADIKO EZKERRA
+  seats: 0
+- id: PCE
+  votes: 29968
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: ESB
+  votes: 15079
+  name: PARTIDO SOCIALISTA VASCO
+  seats: 0
+- id: PSP-US
+  votes: 12038
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: ASDCI
+  votes: 6224
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: DCV
+  votes: 6034
+  name: DEMOCRACIA CRISTIANA VASCA
+  seats: 0
+- id: ANV
+  votes: 4617
+  name: ACCION NACIONALISTA VASCA
+  seats: 0
+- id: FUT
+  votes: 4478
+  name: FRENTE UNIDAD DE LOS TRABAJADORES
+  seats: 0
+- id: AET
+  votes: 2825
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: FDI
+  votes: 2767
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0

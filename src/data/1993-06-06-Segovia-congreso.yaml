@@ -1,0 +1,61 @@
+name: congresoSegovia-1993-06-06
+call: congreso
+circumscription: Segovia
+date: '1993-06-06'
+real: true
+seats: 3
+threshold_percent: 3
+census: 121928
+participation: 96745
+abstention: 25183
+nullvotes: 912
+blankvotes: 1249
+candidatures:
+- id: PP
+  votes: 46001
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 30945
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CDS
+  votes: 8628
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 7104
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 854
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 347
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 237
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: TC-PNC
+  votes: 141
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: URCL
+  votes: 140
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: PH
+  votes: 86
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 73
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PB
+  votes: 28
+  name: PARTIDO DE EL BIERZO
+  seats: 0

@@ -1,0 +1,65 @@
+name: congresoCádiz-1982-10-28
+call: congreso
+circumscription: Cádiz
+date: '1982-10-28'
+real: true
+seats: 8
+threshold_percent: 3
+census: 650906
+participation: 492509
+abstention: 158397
+nullvotes: 7880
+blankvotes: 1421
+candidatures:
+- id: PSOE
+  votes: 308571
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: AP-PDP
+  votes: 97314
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: UCD
+  votes: 22728
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PCE
+  votes: 20749
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSA-PA
+  votes: 16654
+  name: PARTIDO SOCIALISTA DE ANDALUCIA - PARTIDO ANDALUZ
+  seats: 0
+- id: CDS
+  votes: 8473
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PST
+  votes: 3474
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCOE
+  votes: 1753
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: FN
+  votes: 1209
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: SE
+  votes: 902
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: UCE
+  votes: 531
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 498
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: MFE
+  votes: 352
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0

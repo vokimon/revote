@@ -1,0 +1,73 @@
+name: congresoValladolid-2000-03-12
+call: congreso
+circumscription: Valladolid
+date: '2000-03-12'
+real: true
+seats: 5
+threshold_percent: 3
+census: 425123
+participation: 319760
+abstention: 105363
+nullvotes: 2160
+blankvotes: 7117
+candidatures:
+- id: PP
+  votes: 168780
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE-PROGR.
+  votes: 111588
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 2
+- id: IU
+  votes: 19246
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PCL
+  votes: 4184
+  name: CANDIDATURA INDEP. PARTIDO DE CASTILLA Y LEON
+  seats: 0
+- id: TC-PNC
+  votes: 2685
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: URCL
+  votes: 908
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: PLN
+  votes: 641
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: UC-CDS
+  votes: 559
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PH
+  votes: 529
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PCPE
+  votes: 491
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FEI-FE 2000
+  votes: 238
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-FALANGE 2000
+  seats: 0
+- id: FE
+  votes: 197
+  name: LA FALANGE
+  seats: 0
+- id: ES2000
+  votes: 183
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0
+- id: PADE
+  votes: 164
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: PC
+  votes: 90
+  name: PARTIDO CARLISTA
+  seats: 0

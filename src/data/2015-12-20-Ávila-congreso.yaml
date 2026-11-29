@@ -1,0 +1,53 @@
+name: congresoÁvila-2015-12-20
+call: congreso
+circumscription: Ávila
+date: '2015-12-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 139955
+participation: 103251
+abstention: 36704
+nullvotes: 1234
+blankvotes: 744
+candidatures:
+- id: PP
+  votes: 47072
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 20254
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C's
+  votes: 15971
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS
+  votes: 11951
+  name: PODEMOS
+  seats: 0
+- id: IU-UPeC
+  votes: 3905
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: UPYD
+  votes: 908
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 519
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VOX
+  votes: 330
+  name: VOX
+  seats: 0
+- id: FE de las J
+  votes: 238
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: RECORTES CE
+  votes: 125
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

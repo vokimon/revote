@@ -1,0 +1,49 @@
+name: congresoLugo-1996-03-03
+call: congreso
+circumscription: Lugo
+date: '1996-03-03'
+real: true
+seats: 4
+threshold_percent: 3
+census: 338099
+participation: 243652
+abstention: 94447
+nullvotes: 1396
+blankvotes: 1838
+candidatures:
+- id: PP
+  votes: 129523
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 78692
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: BNG
+  votes: 24136
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 6292
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LVE
+  votes: 857
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: UC
+  votes: 439
+  name: UNION CENTRISTA
+  seats: 0
+- id: FPG
+  votes: 250
+  name: FRENTE POPULAR GALEGA
+  seats: 0
+- id: FEA
+  votes: 121
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PH
+  votes: 108
+  name: PARTIDO HUMANISTA
+  seats: 0

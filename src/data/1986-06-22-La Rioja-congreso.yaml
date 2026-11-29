@@ -1,0 +1,53 @@
+name: congresoLa Rioja-1986-06-22
+call: congreso
+circumscription: La Rioja
+date: '1986-06-22'
+real: true
+seats: 4
+threshold_percent: 3
+census: 203604
+participation: 151296
+abstention: 52308
+nullvotes: 2968
+blankvotes: 1361
+candidatures:
+- id: PSOE
+  votes: 65151
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP-PL
+  votes: 58177
+  name: COALICION POPULAR
+  seats: 2
+- id: CDS
+  votes: 14953
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 2961
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 2824
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 1531
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: UCE
+  votes: 524
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 372
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UPR
+  votes: 284
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: PCC
+  votes: 190
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

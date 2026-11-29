@@ -1,0 +1,49 @@
+name: congresoNavarra-2019-04-28
+call: congreso
+circumscription: Navarra
+date: '2019-04-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 511085
+participation: 370706
+abstention: 140379
+nullvotes: 3708
+blankvotes: 3767
+candidatures:
+- id: NA+
+  votes: 107619
+  name: NAVARRA SUMA
+  seats: 2
+- id: PSOE
+  votes: 94551
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 68393
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: EH Bildu
+  votes: 46765
+  name: EUSKAL HERRIA BILDU
+  seats: 0
+- id: GBAI
+  votes: 22309
+  name: GEROA BAI
+  seats: 0
+- id: VOX
+  votes: 17771
+  name: VOX
+  seats: 0
+- id: PACMA
+  votes: 3325
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 1295
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 1203
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

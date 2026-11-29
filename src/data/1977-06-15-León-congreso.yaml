@@ -1,0 +1,45 @@
+name: congresoLeón-1977-06-15
+call: congreso
+circumscription: León
+date: '1977-06-15'
+real: true
+seats: 6
+threshold_percent: 3
+census: 364127
+participation: 273694
+abstention: 90433
+nullvotes: 3466
+blankvotes: 1282
+candidatures:
+- id: UCD
+  votes: 137495
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: PSOE
+  votes: 64766
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AP
+  votes: 33285
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: PCE
+  votes: 12460
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSP-US
+  votes: 9212
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: ASDCI
+  votes: 4645
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: FDC-EDC
+  votes: 4371
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: FDI
+  votes: 2712
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0

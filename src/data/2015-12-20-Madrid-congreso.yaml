@@ -1,0 +1,77 @@
+name: congresoMadrid-2015-12-20
+call: congreso
+circumscription: Madrid
+date: '2015-12-20'
+real: true
+seats: 36
+threshold_percent: 3
+census: 4913893
+participation: 3642127
+abstention: 1271766
+nullvotes: 23209
+blankvotes: 18751
+candidatures:
+- id: PP
+  votes: 1210219
+  name: PARTIDO POPULAR
+  seats: 13
+- id: PODEMOS
+  votes: 756257
+  name: PODEMOS
+  seats: 8
+- id: C's
+  votes: 681167
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 7
+- id: PSOE
+  votes: 645645
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: IU-UPeC
+  votes: 190193
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 2
+- id: UPYD
+  votes: 43508
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 28322
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VOX
+  votes: 22643
+  name: VOX
+  seats: 0
+- id: X LA IZQUIE
+  votes: 4994
+  name: X LA IZQUIERDA-LOS VERDES
+  seats: 0
+- id: FE de las J
+  votes: 4579
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: RECORTES CE
+  votes: 4037
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 2870
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PH
+  votes: 1779
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PCPE
+  votes: 1742
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 1137
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0
+- id: P-LIB
+  votes: 1075
+  name: PARTIDO LIBERTARIO
+  seats: 0

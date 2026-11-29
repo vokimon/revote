@@ -1,0 +1,57 @@
+name: congresoBurgos-2016-06-26
+call: congreso
+circumscription: Burgos
+date: '2016-06-26'
+real: true
+seats: 4
+threshold_percent: 3
+census: 300243
+participation: 209246
+abstention: 90997
+nullvotes: 2265
+blankvotes: 1812
+candidatures:
+- id: PP
+  votes: 88785
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 45724
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 35705
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 30361
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1782
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 788
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 647
+  name: VOX
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 456
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: IMC
+  votes: 356
+  name: INICIATIVA MERINDADES DE CASTILLA
+  seats: 0
+- id: PCPE
+  votes: 287
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 278
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0

@@ -1,0 +1,73 @@
+name: congresoCastellón-2015-12-20
+call: congreso
+circumscription: Castellón
+date: '2015-12-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 417197
+participation: 312815
+abstention: 104382
+nullvotes: 3330
+blankvotes: 2093
+candidatures:
+- id: PP
+  votes: 98474
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS-COM
+  votes: 74732
+  name: COMPROMÍS-PODEMOS-ÉS EL MOMENT
+  seats: 1
+- id: PSOE
+  votes: 66590
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C's
+  votes: 48328
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: IU-UPeC
+  votes: 9605
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 2252
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: CCD
+  votes: 2137
+  name: CIUDADANOS DE CENTRO DEMOCRÁTICO
+  seats: 0
+- id: UPYD
+  votes: 1743
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 921
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 509
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CE
+  votes: 489
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: DN
+  votes: 471
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: SOMVAL
+  votes: 467
+  name: SOM VALENCIANS
+  seats: 0
+- id: ARAPV
+  votes: 413
+  name: ARA, PAÍS VALENCIÀ
+  seats: 0
+- id: IFem
+  votes: 261
+  name: INICIATIVA FEMINISTA
+  seats: 0

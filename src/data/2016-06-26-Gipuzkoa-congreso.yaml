@@ -1,0 +1,57 @@
+name: congresoGipuzkoa-2016-06-26
+call: congreso
+circumscription: Gipuzkoa
+date: '2016-06-26'
+real: true
+seats: 6
+threshold_percent: 3
+census: 580706
+participation: 367464
+abstention: 213242
+nullvotes: 1971
+blankvotes: 2711
+candidatures:
+- id: PODEMOS-IU-EQUO
+  votes: 104566
+  name: UNIDOS PODEMOS
+  seats: 2
+- id: EAJ-PNV
+  votes: 85015
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 2
+- id: EH Bildu
+  votes: 69828
+  name: EUSKAL HERRIA BILDU
+  seats: 1
+- id: PSOE
+  votes: 51449
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 35312
+  name: PARTIDO POPULAR
+  seats: 0
+- id: C's
+  votes: 11683
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 2788
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1172
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: UPyD
+  votes: 478
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PCPE
+  votes: 284
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: P-LIB
+  votes: 207
+  name: PARTIDO LIBERTARIO
+  seats: 0

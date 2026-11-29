@@ -1,0 +1,65 @@
+name: congresoCiudad Real-1989-10-29
+call: congreso
+circumscription: Ciudad Real
+date: '1989-10-29'
+real: true
+seats: 5
+threshold_percent: 3
+census: 368044
+participation: 276389
+abstention: 91655
+nullvotes: 2505
+blankvotes: 1480
+candidatures:
+- id: PSOE
+  votes: 143416
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 82074
+  name: PARTIDO POPULAR
+  seats: 2
+- id: CDS
+  votes: 21717
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 17285
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 2193
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LV-LV
+  votes: 2063
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: LVE
+  votes: 1351
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 948
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 501
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PCPE
+  votes: 388
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AR
+  votes: 195
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PH
+  votes: 168
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PED
+  votes: 105
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0

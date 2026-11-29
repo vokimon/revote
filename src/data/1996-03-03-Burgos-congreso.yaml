@@ -1,0 +1,45 @@
+name: congresoBurgos-1996-03-03
+call: congreso
+circumscription: Burgos
+date: '1996-03-03'
+real: true
+seats: 4
+threshold_percent: 3
+census: 300885
+participation: 235133
+abstention: 65752
+nullvotes: 1856
+blankvotes: 3753
+candidatures:
+- id: PP
+  votes: 126837
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 71804
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 25880
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: TC-PNC
+  votes: 3205
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: URCL
+  votes: 632
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: UC
+  votes: 524
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRT
+  votes: 378
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 264
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0

@@ -1,0 +1,77 @@
+name: congresoValencia-2015-12-20
+call: congreso
+circumscription: Valencia
+date: '2015-12-20'
+real: true
+seats: 15
+threshold_percent: 3
+census: 1946144
+participation: 1478042
+abstention: 468102
+nullvotes: 11888
+blankvotes: 8747
+candidatures:
+- id: PP
+  votes: 442578
+  name: PARTIDO POPULAR
+  seats: 5
+- id: PODEMOS-COM
+  votes: 397207
+  name: COMPROMÍS-PODEMOS-ÉS EL MOMENT
+  seats: 5
+- id: PSOE
+  votes: 276188
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: C's
+  votes: 221896
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: IU-UPeC
+  votes: 68961
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 14494
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 9990
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: CCD
+  votes: 7111
+  name: CIUDADANOS DE CENTRO DEMOCRÁTICO
+  seats: 0
+- id: SOMVAL
+  votes: 5232
+  name: SOM VALENCIANS
+  seats: 0
+- id: VOX
+  votes: 4135
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 2761
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 2091
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: ARAPV
+  votes: 1469
+  name: ARA, PAÍS VALENCIÀ
+  seats: 0
+- id: EN POSITIU
+  votes: 1276
+  name: EN POSITIU
+  seats: 0
+- id: AVANT
+  votes: 1003
+  name: AVANT VALENCIANS
+  seats: 0
+- id: IFem
+  votes: 1002
+  name: INICIATIVA FEMINISTA
+  seats: 0

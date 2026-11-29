@@ -1,0 +1,53 @@
+name: congresoAlmería-2023-07-23
+call: congreso
+circumscription: Almería
+date: '2023-07-23'
+real: true
+seats: 6
+threshold_percent: 3
+census: 516114
+participation: 324405
+abstention: 191709
+nullvotes: 3163
+blankvotes: 2464
+candidatures:
+- id: PP
+  votes: 131524
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 93282
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: VOX
+  votes: 68364
+  name: VOX
+  seats: 1
+- id: SUMAR
+  votes: 21485
+  name: SUMAR
+  seats: 0
+- id: PACMA
+  votes: 1962
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: ALM
+  votes: 874
+  name: ALMERIENSES - REGIONALISTAS PRO ALMERÍA
+  seats: 0
+- id: FO
+  votes: 500
+  name: FRENTE OBRERO
+  seats: 0
+- id: PUM+J
+  votes: 371
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: LB
+  votes: 210
+  name: LIBRES
+  seats: 0
+- id: RECORTES CERO
+  votes: 206
+  name: RECORTES CERO
+  seats: 0

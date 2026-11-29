@@ -1,0 +1,57 @@
+name: congresoSevilla-2023-07-23
+call: congreso
+circumscription: Sevilla
+date: '2023-07-23'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1564082
+participation: 1075133
+abstention: 488949
+nullvotes: 15775
+blankvotes: 10951
+candidatures:
+- id: PSOE
+  votes: 387760
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: PP
+  votes: 353663
+  name: PARTIDO POPULAR
+  seats: 4
+- id: SUMAR
+  votes: 148745
+  name: SUMAR
+  seats: 2
+- id: VOX
+  votes: 141087
+  name: VOX
+  seats: 1
+- id: PACMA
+  votes: 9288
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 1950
+  name: FRENTE OBRERO
+  seats: 0
+- id: PUM+J
+  votes: 1765
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 1522
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO
+  votes: 1034
+  name: RECORTES CERO
+  seats: 0
+- id: CJ
+  votes: 912
+  name: CAMINANDO JUNTOS
+  seats: 0
+- id: FE de las JONS
+  votes: 681
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoPalencia-2019-04-28
+call: congreso
+circumscription: Palencia
+date: '2019-04-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 141714
+participation: 107416
+abstention: 34298
+nullvotes: 1373
+blankvotes: 1010
+candidatures:
+- id: PSOE
+  votes: 33209
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 31332
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 16843
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 12407
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 9787
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 799
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 265
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 159
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 133
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 99
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

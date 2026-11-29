@@ -1,0 +1,113 @@
+name: congresoÁvila-2008-03-09
+call: congreso
+circumscription: Ávila
+date: '2008-03-09'
+real: true
+seats: 3
+threshold_percent: 3
+census: 143967
+participation: 115806
+abstention: 28161
+nullvotes: 971
+blankvotes: 1156
+candidatures:
+- id: P.P.
+  votes: 67274
+  name: PARTIDO POPULAR
+  seats: 2
+- id: P.S.O.E.
+  votes: 40249
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: I.U.
+  votes: 2987
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 1628
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: TC
+  votes: 194
+  name: TIERRA COMUNERA
+  seats: 0
+- id: LV-GV
+  votes: 134
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: C's
+  votes: 126
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: VERDES
+  votes: 125
+  name: LOS VERDES
+  seats: 0
+- id: P.S.D.
+  votes: 110
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: LVE
+  votes: 97
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: PACMA
+  votes: 94
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 86
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: CENB
+  votes: 77
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: FE de las JONS
+  votes: 76
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: P.C.P.E.
+  votes: 74
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: D.N.
+  votes: 69
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PH
+  votes: 52
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: C.D.Es.
+  votes: 52
+  name: CENTRO DEMOCRATICO ESPAÑOL
+  seats: 0
+- id: F.A.
+  votes: 50
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: AMD
+  votes: 37
+  name: ALTERNATIVA MOTOR Y DEPORTES
+  seats: 0
+- id: PFyV
+  votes: 32
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: AES
+  votes: 24
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: FRENTE
+  votes: 14
+  name: FRENTE ESPAÑOL
+  seats: 0
+- id: E-2000
+  votes: 9
+  name: ESPAÑA 2000
+  seats: 0
+- id: C.T.C.
+  votes: 9
+  name: COMUNION TRADICIONALISTA CARLISTA
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoSalamanca-2019-04-28
+call: congreso
+circumscription: Salamanca
+date: '2019-04-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 306075
+participation: 213213
+abstention: 92862
+nullvotes: 2567
+blankvotes: 1834
+candidatures:
+- id: PP
+  votes: 60154
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 59331
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: Cs
+  votes: 43580
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 26631
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 16575
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 1370
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 322
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PREPAL
+  votes: 309
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 275
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCTE
+  votes: 265
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

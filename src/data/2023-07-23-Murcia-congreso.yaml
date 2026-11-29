@@ -1,0 +1,61 @@
+name: congresoMurcia-2023-07-23
+call: congreso
+circumscription: Murcia
+date: '2023-07-23'
+real: true
+seats: 10
+threshold_percent: 3
+census: 1099703
+participation: 755255
+abstention: 344448
+nullvotes: 7458
+blankvotes: 5034
+candidatures:
+- id: PP
+  votes: 307972
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 189210
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: VOX
+  votes: 163124
+  name: VOX
+  seats: 2
+- id: SUMAR
+  votes: 71578
+  name: SUMAR
+  seats: 1
+- id: PACMA
+  votes: 5063
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: POR MI REGIÓN
+  votes: 1698
+  name: POR MI REGIÓN
+  seats: 0
+- id: ESCAÑOS EN BLANCO
+  votes: 1377
+  name: ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS
+  seats: 0
+- id: FO
+  votes: 1201
+  name: FRENTE OBRERO
+  seats: 0
+- id: RECORTES CERO
+  votes: 546
+  name: RECORTES CERO
+  seats: 0
+- id: CJ
+  votes: 453
+  name: CAMINANDO JUNTOS
+  seats: 0
+- id: FE de las JONS
+  votes: 376
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: +RDS+
+  votes: 165
+  name: REFERÉNDUM SISTEMA DINERO
+  seats: 0

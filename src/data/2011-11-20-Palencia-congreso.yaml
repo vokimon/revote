@@ -1,0 +1,57 @@
+name: congresoPalencia-2011-11-20
+call: congreso
+circumscription: Palencia
+date: '2011-11-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 147783
+participation: 108191
+abstention: 39592
+nullvotes: 1644
+blankvotes: 1775
+candidatures:
+- id: PP
+  votes: 58759
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 33328
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU-LV
+  votes: 6259
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 4686
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PCAS
+  votes: 565
+  name: PARTIDO CASTELLANO
+  seats: 0
+- id: PACMA
+  votes: 352
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 249
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: FE de las JONS
+  votes: 234
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: U.R.C.L.
+  votes: 174
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: SAIn
+  votes: 89
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: UCE
+  votes: 77
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

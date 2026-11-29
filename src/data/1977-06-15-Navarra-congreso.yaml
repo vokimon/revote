@@ -1,0 +1,65 @@
+name: congresoNavarra-1977-06-15
+call: congreso
+circumscription: Navarra
+date: '1977-06-15'
+real: true
+seats: 5
+threshold_percent: 3
+census: 319222
+participation: 262522
+abstention: 56700
+nullvotes: 4058
+blankvotes: 598
+candidatures:
+- id: UCD
+  votes: 75036
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 54720
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: UNAI
+  votes: 24489
+  name: UNION NAVARRA DE IZQUIERDA
+  seats: 0
+- id: AFN
+  votes: 21900
+  name: ALIANZA FORAL NAVARRA
+  seats: 0
+- id: UAN
+  votes: 18079
+  name: UNION AUTONOMISTA DE NAVARRA
+  seats: 0
+- id: AET
+  votes: 13195
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: FNI
+  votes: 10606
+  name: FRENTE NAVARRO INDEPENDIENTE
+  seats: 0
+- id: FDC-EDC
+  votes: 10450
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: MFA
+  votes: 8451
+  name: MONTEJURRA-FEDERALISMO-AUTOGESTION
+  seats: 0
+- id: FDI
+  votes: 6631
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: PSP-US
+  votes: 6629
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: PCE
+  votes: 6319
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FUT
+  votes: 1361
+  name: FRENTE UNIDAD DE LOS TRABAJADORES
+  seats: 0

@@ -1,0 +1,109 @@
+name: congresoValencia-2004-03-14
+call: congreso
+circumscription: Valencia
+date: '2004-03-14'
+real: true
+seats: 16
+threshold_percent: 3
+census: 1884604
+participation: 1464020
+abstention: 420584
+nullvotes: 9164
+blankvotes: 21438
+candidatures:
+- id: PP
+  votes: 665526
+  name: PARTIDO POPULAR
+  seats: 8
+- id: PSOE
+  votes: 613833
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 7
+- id: IU
+  votes: 78515
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: BLOC-EV
+  votes: 27050
+  name: BLOC NACIONALISTA VALENCIA-ESQUERRA VERDA
+  seats: 0
+- id: LV-E
+  votes: 11127
+  name: LOS VERDES-ECOPACIFISTAS
+  seats: 0
+- id: P.CANNABIS
+  votes: 9604
+  name: PART. CANNABIS POR LA LEGALIZACION Y NORMALIZACION
+  seats: 0
+- id: ERC
+  votes: 8293
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: CENB
+  votes: 3628
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 2539
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IRV
+  votes: 2111
+  name: IDENTIDAD REINO DE VALENCIA
+  seats: 0
+- id: PFyV
+  votes: 1991
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 1644
+  name: ESPAÑA 2000
+  seats: 0
+- id: PCPE
+  votes: 1111
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PSICV
+  votes: 1096
+  name: P.SOCIALDEMOCRATA IND. DE LA COMUNITAT VALENCIANA
+  seats: 0
+- id: PH
+  votes: 905
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: DN
+  votes: 801
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: POSI
+  votes: 741
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PRF
+  votes: 610
+  name: PARTIDO REPUBLICANO
+  seats: 0
+- id: FE de las JONS
+  votes: 563
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 539
+  name: LA FALANGE
+  seats: 0
+- id: FA
+  votes: 366
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: PADE
+  votes: 322
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: MSR
+  votes: 261
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: FDE
+  votes: 242
+  name: FRENTE DEMOCRATICO ESPAÑOL
+  seats: 0

@@ -1,0 +1,61 @@
+name: congresoSegovia-2019-04-28
+call: congreso
+circumscription: Segovia
+date: '2019-04-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 119616
+participation: 93986
+abstention: 25630
+nullvotes: 1478
+blankvotes: 779
+candidatures:
+- id: PSOE
+  votes: 26088
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 24853
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 18460
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 11468
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 8931
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 611
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: centrados
+  votes: 459
+  name: CENTRADOS
+  seats: 0
+- id: PACT
+  votes: 276
+  name: ACTÚA
+  seats: 0
+- id: PCOE
+  votes: 184
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 183
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 127
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 89
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

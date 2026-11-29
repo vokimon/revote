@@ -1,0 +1,53 @@
+name: congresoSanta Cruz de Tenerife-1979-03-01
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '1979-03-01'
+real: true
+seats: 7
+threshold_percent: 3
+census: 474841
+participation: 250940
+abstention: 223901
+nullvotes: 4531
+blankvotes: 669
+candidatures:
+- id: UCD
+  votes: 139908
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 5
+- id: PSOE
+  votes: 53604
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: C-UPC
+  votes: 20649
+  name: UNION DEL PUEBLO CANARIO
+  seats: 0
+- id: PCE
+  votes: 11560
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CD
+  votes: 11204
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: UN
+  votes: 3482
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: ORT
+  votes: 1796
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE
+  votes: 1644
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: LCR
+  votes: 1041
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: PCARL
+  votes: 852
+  name: PARTIDO CARLISTA
+  seats: 0

@@ -1,0 +1,69 @@
+name: congresoLleida-2011-11-20
+call: congreso
+circumscription: Lleida
+date: '2011-11-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 313516
+participation: 196083
+abstention: 117433
+nullvotes: 3644
+blankvotes: 4468
+candidatures:
+- id: CiU
+  votes: 79511
+  name: CONVERGÈNCIA I UNIÓ
+  seats: 2
+- id: PSOE
+  votes: 39157
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 37401
+  name: PARTIDO POPULAR
+  seats: 1
+- id: ESQUERRA
+  votes: 16529
+  name: ESQUERRA REPUBLICANA
+  seats: 0
+- id: IU-LV
+  votes: 7487
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: Eb
+  votes: 2573
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PxC
+  votes: 1074
+  name: PLATAFORMA PER CATALUNYA
+  seats: 0
+- id: UPyD
+  votes: 1069
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PIRATA.CAT
+  votes: 915
+  name: PIRATES DE CATALUNYA
+  seats: 0
+- id: PACMA
+  votes: 892
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: ANTICAPITALISTAS
+  votes: 551
+  name: ANTICAPITALISTAS
+  seats: 0
+- id: PUM+J
+  votes: 366
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 355
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: UCE
+  votes: 91
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

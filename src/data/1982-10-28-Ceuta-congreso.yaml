@@ -1,0 +1,53 @@
+name: congresoCeuta-1982-10-28
+call: congreso
+circumscription: Ceuta
+date: '1982-10-28'
+real: true
+seats: 1
+threshold_percent: 3
+census: 36128
+participation: 26117
+abstention: 10011
+nullvotes: 427
+blankvotes: 119
+candidatures:
+- id: PSOE
+  votes: 11698
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AP-PDP
+  votes: 7674
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 0
+- id: CDS
+  votes: 2010
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: UCD
+  votes: 1870
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PNC
+  votes: 1785
+  name: PARTIDO NACIONALISTA CEUTI
+  seats: 0
+- id: PCE
+  votes: 188
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FN
+  votes: 173
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PST
+  votes: 137
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 19
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: LCR-MC
+  votes: 17
+  name: COALICION ELECTORAL IZQUIERDA COMUNISTA
+  seats: 0

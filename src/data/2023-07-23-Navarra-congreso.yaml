@@ -1,0 +1,61 @@
+name: congresoNavarra-2023-07-23
+call: congreso
+circumscription: Navarra
+date: '2023-07-23'
+real: true
+seats: 5
+threshold_percent: 3
+census: 519918
+participation: 345095
+abstention: 174823
+nullvotes: 3251
+blankvotes: 2890
+candidatures:
+- id: PSOE
+  votes: 93553
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: EH Bildu
+  votes: 58954
+  name: EUSKAL HERRIA BILDU
+  seats: 1
+- id: PP
+  votes: 57134
+  name: PARTIDO POPULAR
+  seats: 1
+- id: U.P.N.
+  votes: 52188
+  name: UNION DEL PUEBLO NAVARRO
+  seats: 1
+- id: SUMAR
+  votes: 43922
+  name: SUMAR
+  seats: 0
+- id: VOX
+  votes: 19491
+  name: VOX
+  seats: 0
+- id: GBAI
+  votes: 9938
+  name: GEROA BAI
+  seats: 0
+- id: PACMA
+  votes: 1530
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: PUM+J
+  votes: 1002
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: FO
+  votes: 679
+  name: FRENTE OBRERO
+  seats: 0
+- id: PCTE
+  votes: 311
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO
+  votes: 252
+  name: RECORTES CERO
+  seats: 0

@@ -1,0 +1,57 @@
+name: congresoToledo-1986-06-22
+call: congreso
+circumscription: Toledo
+date: '1986-06-22'
+real: true
+seats: 5
+threshold_percent: 3
+census: 370409
+participation: 288917
+abstention: 81492
+nullvotes: 4657
+blankvotes: 1577
+candidatures:
+- id: PSOE
+  votes: 130951
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP-PL
+  votes: 100685
+  name: COALICION POPULAR
+  seats: 2
+- id: CDS
+  votes: 30763
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 13400
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 2057
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 1625
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: FE-JONS
+  votes: 1228
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PST
+  votes: 777
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 558
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UPR
+  votes: 416
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: POSI
+  votes: 223
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0

@@ -1,0 +1,77 @@
+name: congresoLugo-2008-03-09
+call: congreso
+circumscription: Lugo
+date: '2008-03-09'
+real: true
+seats: 4
+threshold_percent: 3
+census: 346534
+participation: 249534
+abstention: 97000
+nullvotes: 1764
+blankvotes: 2252
+candidatures:
+- id: P.P.
+  votes: 110312
+  name: PARTIDO POPULAR
+  seats: 2
+- id: P.S.O.E.
+  votes: 102693
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: B.N.G.
+  votes: 26743
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: I.U.
+  votes: 2358
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 1168
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LVE
+  votes: 551
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: P.S.D.
+  votes: 383
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: PUM+J
+  votes: 266
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 188
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: ABLA
+  votes: 182
+  name: ALTERNATIVA EN BLANCO
+  seats: 0
+- id: PFyV
+  votes: 178
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: FE de las JONS
+  votes: 154
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: C's
+  votes: 124
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PH
+  votes: 123
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: A.u.N.
+  votes: 58
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: AES
+  votes: 37
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

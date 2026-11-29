@@ -1,0 +1,65 @@
+name: congresoGipuzkoa-1993-06-06
+call: congreso
+circumscription: Gipuzkoa
+date: '1993-06-06'
+real: true
+seats: 6
+threshold_percent: 3
+census: 559861
+participation: 374572
+abstention: 185289
+nullvotes: 2549
+blankvotes: 8775
+candidatures:
+- id: PSOE
+  votes: 86410
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: HB
+  votes: 76309
+  name: HERRI BATASUNA
+  seats: 1
+- id: EA-EUE
+  votes: 66645
+  name: COALICION EUSKO ALKARTASUNA-EUSKAL EZKERRA
+  seats: 1
+- id: EAJ-PNV
+  votes: 64195
+  name: EUSKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: PP
+  votes: 42934
+  name: PARTIDO POPULAR
+  seats: 1
+- id: IU
+  votes: 17733
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 3703
+  name: LOS VERDES
+  seats: 0
+- id: CDS
+  votes: 2044
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: LE
+  votes: 1839
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 779
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PLN
+  votes: 310
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: POR
+  votes: 216
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: NPS
+  votes: 123
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

@@ -1,0 +1,89 @@
+name: congresoLleida-2004-03-14
+call: congreso
+circumscription: Lleida
+date: '2004-03-14'
+real: true
+seats: 4
+threshold_percent: 3
+census: 312357
+participation: 234244
+abstention: 78113
+nullvotes: 961
+blankvotes: 1874
+candidatures:
+- id: PSOE
+  votes: 68971
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CiU
+  votes: 68735
+  name: CONVERGENCIA i UNIO
+  seats: 1
+- id: ERC
+  votes: 50104
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 1
+- id: PP
+  votes: 34116
+  name: PARTIDO POPULAR
+  seats: 0
+- id: IU
+  votes: 6910
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EV-AE
+  votes: 1171
+  name: ELS VERDS-L'ALTERNATIVA ECOLOGISTA
+  seats: 0
+- id: IR
+  votes: 382
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: CENB
+  votes: 190
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: Ei
+  votes: 135
+  name: ESCONS INSUBMISOS-ALT. DELS DEMOCRATES DESCONTENTS
+  seats: 0
+- id: PCPE
+  votes: 102
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 96
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PFyV
+  votes: 86
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: FE de las JONS
+  votes: 86
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: CDS
+  votes: 85
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: DN
+  votes: 73
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE
+  votes: 52
+  name: LA FALANGE
+  seats: 0
+- id: PNCA
+  votes: 46
+  name: PARTIDO NACIONALISTA CALO
+  seats: 0
+- id: MSR
+  votes: 36
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: L.I. (LIT-CI)
+  votes: 33
+  name: LUCHA INTERNACIONALISTA
+  seats: 0

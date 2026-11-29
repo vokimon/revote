@@ -1,0 +1,93 @@
+name: congresoAraba - Álava-2008-03-09
+call: congreso
+circumscription: Araba - Álava
+date: '2008-03-09'
+real: true
+seats: 4
+threshold_percent: 3
+census: 247930
+participation: 172644
+abstention: 75286
+nullvotes: 2055
+blankvotes: 2588
+candidatures:
+- id: P.S.O.E.
+  votes: 69479
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: P.P.
+  votes: 45276
+  name: PARTIDO POPULAR
+  seats: 1
+- id: EAJ-PNV
+  votes: 31983
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: I.U.
+  votes: 7120
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EA
+  votes: 5311
+  name: EUSKO ALKARTASUNA
+  seats: 0
+- id: aralar
+  votes: 2917
+  name: ARALAR
+  seats: 0
+- id: UPyD
+  votes: 2019
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 1080
+  name: LOS VERDES
+  seats: 0
+- id: PACMA
+  votes: 805
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 662
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.O.S.I.
+  votes: 327
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: P.C.P.E.
+  votes: 254
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AMD
+  votes: 215
+  name: ALTERNATIVA MOTOR Y DEPORTES
+  seats: 0
+- id: C's
+  votes: 161
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PH
+  votes: 159
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: D.N.
+  votes: 63
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: P.C.
+  votes: 58
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: FE de las JONS
+  votes: 57
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: AES
+  votes: 29
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: A.u.N.
+  votes: 26
+  name: ALIANZA NACIONAL
+  seats: 0

@@ -1,0 +1,77 @@
+name: congresoTeruel-2004-03-14
+call: congreso
+circumscription: Teruel
+date: '2004-03-14'
+real: true
+seats: 3
+threshold_percent: 3
+census: 116141
+participation: 88687
+abstention: 27454
+nullvotes: 705
+blankvotes: 1349
+candidatures:
+- id: PSOE
+  votes: 36152
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 35920
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PAR
+  votes: 7000
+  name: PARTIDO ARAGONES
+  seats: 0
+- id: CHA
+  votes: 4463
+  name: CHUNTA ARAGONESISTA
+  seats: 0
+- id: IU
+  votes: 2514
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PCPE
+  votes: 110
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: CENB
+  votes: 99
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 81
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: FE de las JONS
+  votes: 54
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: IR
+  votes: 53
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PFyV
+  votes: 47
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 40
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: DN
+  votes: 30
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE
+  votes: 29
+  name: LA FALANGE
+  seats: 0
+- id: PADE
+  votes: 23
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: MSR
+  votes: 18
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

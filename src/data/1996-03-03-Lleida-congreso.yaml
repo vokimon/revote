@@ -1,0 +1,49 @@
+name: congresoLleida-1996-03-03
+call: congreso
+circumscription: Lleida
+date: '1996-03-03'
+real: true
+seats: 4
+threshold_percent: 3
+census: 301268
+participation: 227202
+abstention: 74066
+nullvotes: 884
+blankvotes: 1601
+candidatures:
+- id: CIU
+  votes: 88880
+  name: CONVERGENCIA I UNIO
+  seats: 2
+- id: PSOE
+  votes: 74686
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 40463
+  name: PARTIDO POPULAR
+  seats: 1
+- id: ERC
+  votes: 12615
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: IU
+  votes: 7508
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PRT
+  votes: 191
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: UC
+  votes: 154
+  name: UNION CENTRISTA
+  seats: 0
+- id: PH
+  votes: 121
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PICC
+  votes: 99
+  name: PLATAFORMA INDEPENDENT CIUTADANA DE CATALUNYA
+  seats: 0

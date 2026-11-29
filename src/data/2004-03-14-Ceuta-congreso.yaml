@@ -1,0 +1,45 @@
+name: congresoCeuta-2004-03-14
+call: congreso
+circumscription: Ceuta
+date: '2004-03-14'
+real: true
+seats: 1
+threshold_percent: 3
+census: 56751
+participation: 36010
+abstention: 20741
+nullvotes: 319
+blankvotes: 515
+candidatures:
+- id: PP
+  votes: 21142
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 12769
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PSPC
+  votes: 807
+  name: PARTIDO SOCIALISTA DEL PUEBLO DE CEUTA
+  seats: 0
+- id: IU
+  votes: 218
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: FE
+  votes: 116
+  name: LA FALANGE
+  seats: 0
+- id: DN
+  votes: 62
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: IR
+  votes: 37
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PADE
+  votes: 25
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0

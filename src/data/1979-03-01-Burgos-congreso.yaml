@@ -1,0 +1,69 @@
+name: congresoBurgos-1979-03-01
+call: congreso
+circumscription: Burgos
+date: '1979-03-01'
+real: true
+seats: 4
+threshold_percent: 3
+census: 269771
+participation: 183336
+abstention: 86435
+nullvotes: 3087
+blankvotes: 1026
+candidatures:
+- id: UCD
+  votes: 95425
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 41394
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CD
+  votes: 14759
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PCE
+  votes: 7189
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 6900
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PANCAL
+  votes: 2636
+  name: PARTIDO NACIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: ORT
+  votes: 2288
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: PSOE-H
+  votes: 2250
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: PTE
+  votes: 2215
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: MC-OIC
+  votes: 1139
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: PRE
+  votes: 963
+  name: PARTIDO RURALISTA ESPAÑOL
+  seats: 0
+- id: LCR
+  votes: 837
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: FJONSA
+  votes: 729
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: PCARL
+  votes: 499
+  name: PARTIDO CARLISTA
+  seats: 0

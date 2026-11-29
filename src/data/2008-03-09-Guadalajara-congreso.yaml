@@ -1,0 +1,105 @@
+name: congresoGuadalajara-2008-03-09
+call: congreso
+circumscription: Guadalajara
+date: '2008-03-09'
+real: true
+seats: 3
+threshold_percent: 3
+census: 168486
+participation: 134588
+abstention: 33898
+nullvotes: 990
+blankvotes: 1396
+candidatures:
+- id: P.P.
+  votes: 67668
+  name: PARTIDO POPULAR
+  seats: 2
+- id: P.S.O.E.
+  votes: 54738
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: I.U.
+  votes: 4390
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 2820
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LVE
+  votes: 563
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: PACMA
+  votes: 308
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PH
+  votes: 243
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: P.S.D.
+  votes: 172
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: CENB
+  votes: 163
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: P.R.GU.
+  votes: 152
+  name: PARTIDO REGIONALISTA DE GUADALAJARA
+  seats: 0
+- id: D.N.
+  votes: 146
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: C's
+  votes: 126
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: TC
+  votes: 123
+  name: TIERRA COMUNERA
+  seats: 0
+- id: P.C.P.E.
+  votes: 106
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 104
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: FE de las JONS
+  votes: 91
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: AES
+  votes: 60
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: C.D.Es.
+  votes: 57
+  name: CENTRO DEMOCRATICO ESPAÑOL
+  seats: 0
+- id: F.A.
+  votes: 56
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: FRENTE
+  votes: 39
+  name: FRENTE ESPAÑOL
+  seats: 0
+- id: E-2000
+  votes: 36
+  name: ESPAÑA 2000
+  seats: 0
+- id: PFyV
+  votes: 32
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: C.T.C.
+  votes: 9
+  name: COMUNION TRADICIONALISTA CARLISTA
+  seats: 0

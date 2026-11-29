@@ -1,0 +1,65 @@
+name: congresoCádiz-2011-11-20
+call: congreso
+circumscription: Cádiz
+date: '2011-11-20'
+real: true
+seats: 8
+threshold_percent: 3
+census: 981061
+participation: 625791
+abstention: 355270
+nullvotes: 5539
+blankvotes: 8511
+candidatures:
+- id: PP
+  votes: 291897
+  name: PARTIDO POPULAR
+  seats: 5
+- id: PSOE
+  votes: 203251
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: IU-LV
+  votes: 54262
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 29761
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PA
+  votes: 19289
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: EQUO
+  votes: 4345
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 2872
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: Eb
+  votes: 2329
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: P.C.P.E.
+  votes: 1072
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: HARTOS.ORG
+  votes: 921
+  name: HARTOS.ORG
+  seats: 0
+- id: ANTICAPITALISTAS
+  votes: 874
+  name: ANTICAPITALISTAS
+  seats: 0
+- id: INTERNET
+  votes: 603
+  name: PARTIDO DE INTERNET
+  seats: 0
+- id: UCE
+  votes: 265
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

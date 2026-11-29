@@ -1,0 +1,45 @@
+name: congresoA Coruña-2023-07-23
+call: congreso
+circumscription: A Coruña
+date: '2023-07-23'
+real: true
+seats: 8
+threshold_percent: 3
+census: 1085673
+participation: 683187
+abstention: 402486
+nullvotes: 5485
+blankvotes: 5197
+candidatures:
+- id: PP
+  votes: 292272
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 190897
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: SUMAR
+  votes: 82618
+  name: SUMAR
+  seats: 1
+- id: B.N.G.
+  votes: 67653
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 1
+- id: VOX
+  votes: 34410
+  name: VOX
+  seats: 0
+- id: PACMA
+  votes: 3096
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 1011
+  name: FRENTE OBRERO
+  seats: 0
+- id: RECORTES CERO
+  votes: 548
+  name: RECORTES CERO
+  seats: 0

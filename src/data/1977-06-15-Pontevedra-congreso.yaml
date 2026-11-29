@@ -1,0 +1,57 @@
+name: congresoPontevedra-1977-06-15
+call: congreso
+circumscription: Pontevedra
+date: '1977-06-15'
+real: true
+seats: 8
+threshold_percent: 3
+census: 548711
+participation: 354864
+abstention: 193847
+nullvotes: 6154
+blankvotes: 898
+candidatures:
+- id: UCD
+  votes: 198231
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 6
+- id: PSOE
+  votes: 54642
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AP
+  votes: 40104
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: PSP-US
+  votes: 17265
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: PCE
+  votes: 11835
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: BNPG
+  votes: 8423
+  name: BLOQUE NACIONAL POPULAR GALLEGO
+  seats: 0
+- id: FDC-EDC
+  votes: 6956
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: PSG
+  votes: 5999
+  name: PARTIDO SOCIALISTA GALEGO
+  seats: 0
+- id: FDI
+  votes: 1777
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: RSE
+  votes: 1689
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0
+- id: AET
+  votes: 891
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0

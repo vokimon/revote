@@ -1,0 +1,57 @@
+name: congresoJaén-2019-11-10
+call: congreso
+circumscription: Jaén
+date: '2019-11-10'
+real: true
+seats: 5
+threshold_percent: 3
+census: 526659
+participation: 371043
+abstention: 155616
+nullvotes: 5937
+blankvotes: 3361
+candidatures:
+- id: PSOE
+  votes: 141737
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 82055
+  name: PARTIDO POPULAR
+  seats: 1
+- id: VOX
+  votes: 71950
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU
+  votes: 35962
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 24816
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 2766
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: AxSÍ
+  votes: 856
+  name: ANDALUCÍA POR SÍ
+  seats: 0
+- id: PCTE
+  votes: 471
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 464
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 419
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RISA
+  votes: 249
+  name: PARTIDO REPUBLICANO INDEPENDIENTE SOLIDARIO ANDALUZ
+  seats: 0

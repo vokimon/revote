@@ -1,0 +1,53 @@
+name: congresoZamora-2016-06-26
+call: congreso
+circumscription: Zamora
+date: '2016-06-26'
+real: true
+seats: 3
+threshold_percent: 3
+census: 173320
+participation: 110339
+abstention: 62981
+nullvotes: 1446
+blankvotes: 1010
+candidatures:
+- id: PP
+  votes: 52555
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 26045
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 15403
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: C's
+  votes: 12423
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 537
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 256
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: UPL
+  votes: 201
+  name: UNIÓN DEL PUEBLO LEONÉS
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 174
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PREPAL
+  votes: 158
+  name: PARTIDO REGIONALISTA DEL PAÍS LEONÉS
+  seats: 0
+- id: PCPE
+  votes: 131
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

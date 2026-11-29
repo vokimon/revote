@@ -1,0 +1,81 @@
+name: congresoSalamanca-2004-03-14
+call: congreso
+circumscription: Salamanca
+date: '2004-03-14'
+real: true
+seats: 4
+threshold_percent: 3
+census: 312421
+participation: 239375
+abstention: 73046
+nullvotes: 1722
+blankvotes: 4692
+candidatures:
+- id: PP
+  votes: 128932
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 94655
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 4713
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPSa
+  votes: 1871
+  name: UNION DEL PUEBLO SALMANTINO
+  seats: 0
+- id: PREPAL
+  votes: 512
+  name: SALAMANCA, ZAMORA, LEON PREPAL
+  seats: 0
+- id: CENB
+  votes: 485
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 447
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PFyV
+  votes: 281
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 227
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: TC-PNC
+  votes: 163
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: IR
+  votes: 140
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PCPE
+  votes: 111
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: DN
+  votes: 101
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 95
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 92
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 83
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: FA
+  votes: 53
+  name: FALANGE AUTENTICA
+  seats: 0

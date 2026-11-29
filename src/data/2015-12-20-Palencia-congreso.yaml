@@ -1,0 +1,61 @@
+name: congresoPalencia-2015-12-20
+call: congreso
+circumscription: Palencia
+date: '2015-12-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 144427
+participation: 105955
+abstention: 38472
+nullvotes: 1277
+blankvotes: 993
+candidatures:
+- id: PP
+  votes: 42182
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 25698
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C's
+  votes: 14814
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS
+  votes: 14083
+  name: PODEMOS
+  seats: 0
+- id: IU-UPeC
+  votes: 4699
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: UPYD
+  votes: 828
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 624
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: FE de las J
+  votes: 218
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: EB
+  votes: 182
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CE
+  votes: 159
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 126
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 72
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0

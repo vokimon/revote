@@ -1,0 +1,97 @@
+name: congresoA Coruña-1989-10-29
+call: congreso
+circumscription: A Coruña
+date: '1989-10-29'
+real: true
+seats: 9
+threshold_percent: 3
+census: 879762
+participation: 526278
+abstention: 353484
+nullvotes: 8012
+blankvotes: 4775
+candidatures:
+- id: PSOE
+  votes: 190844
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 185709
+  name: PARTIDO POPULAR
+  seats: 4
+- id: CDS
+  votes: 46675
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: BNG
+  votes: 21202
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 20397
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PSG-EG
+  votes: 15670
+  name: PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA
+  seats: 0
+- id: PNG-PG
+  votes: 5539
+  name: PARTIDO NACIONALISTA GALEGO-PARTIDO GALEGUISTA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 5255
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: CG
+  votes: 5173
+  name: COALICION GALEGA
+  seats: 0
+- id: PST
+  votes: 3258
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: LV-LV
+  votes: 3029
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: PTE-UC
+  votes: 2713
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: LVE
+  votes: 2008
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: VERDE
+  votes: 1539
+  name: VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO
+  seats: 0
+- id: FPG
+  votes: 1346
+  name: FRENTE POPULAR GALEGA
+  seats: 0
+- id: PORE
+  votes: 646
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: PCPE
+  votes: 633
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 570
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PAS
+  votes: 434
+  name: PARTIU ASTURIANISTA
+  seats: 0
+- id: AR
+  votes: 430
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PH
+  votes: 421
+  name: PARTIDO HUMANISTA
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoGirona-2016-06-26
+call: congreso
+circumscription: Girona
+date: '2016-06-26'
+real: true
+seats: 6
+threshold_percent: 3
+census: 512366
+participation: 310377
+abstention: 201989
+nullvotes: 2524
+blankvotes: 2642
+candidatures:
+- id: ERC-CATSÍ
+  votes: 80824
+  name: ESQUERRA REPUBLICANA/CATALUNYA SÍ
+  seats: 2
+- id: CDC
+  votes: 71453
+  name: CONVERGÈNCIA DEMOCRÀTICA DE CATALUNYA
+  seats: 2
+- id: ECP
+  votes: 53277
+  name: EN COMÚ PODEM-GUANYEM EL CANVI
+  seats: 1
+- id: PSOE
+  votes: 38558
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 31035
+  name: PARTIDO POPULAR
+  seats: 0
+- id: C's
+  votes: 23748
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 4627
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PxC
+  votes: 724
+  name: PLATAFORMA PER CATALUNYA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 583
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 382
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

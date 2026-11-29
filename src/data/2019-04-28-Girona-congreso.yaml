@@ -1,0 +1,65 @@
+name: congresoGirona-2019-04-28
+call: congreso
+circumscription: Girona
+date: '2019-04-28'
+real: true
+seats: 6
+threshold_percent: 3
+census: 522860
+participation: 384473
+abstention: 138387
+nullvotes: 2198
+blankvotes: 1854
+candidatures:
+- id: ERC-SOBIRANISTES
+  votes: 114031
+  name: ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES
+  seats: 3
+- id: JxCAT-JUNTS
+  votes: 85863
+  name: JUNTS PER CATALUNYA-JUNTS
+  seats: 2
+- id: PSOE
+  votes: 65422
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: ECP-GUANYEM EL CANVI
+  votes: 36947
+  name: EN COMÚ PODEM - GUANYEM EL CANVI
+  seats: 0
+- id: Cs
+  votes: 34009
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: FRONT REPUBLICÀ
+  votes: 14434
+  name: 'POBLE LLIURE - SOM ALTERNATIVA - PIRATES DE CATALUNYA: FRONT REPUBLICÀ'
+  seats: 0
+- id: PP
+  votes: 12377
+  name: PARTIDO POPULAR
+  seats: 0
+- id: VOX
+  votes: 10715
+  name: VOX
+  seats: 0
+- id: PACMA
+  votes: 5112
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: CNV
+  votes: 485
+  name: CONVERGENTS
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 433
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPC
+  votes: 353
+  name: PARTIT COMUNISTA DEL POBLE DE CATALUNYA
+  seats: 0
+- id: IZQP
+  votes: 240
+  name: IZQUIERDA EN POSITIVO
+  seats: 0

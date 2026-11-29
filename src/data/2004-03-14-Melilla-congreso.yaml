@@ -1,0 +1,53 @@
+name: congresoMelilla-2004-03-14
+call: congreso
+circumscription: Melilla
+date: '2004-03-14'
+real: true
+seats: 1
+threshold_percent: 3
+census: 49129
+participation: 27432
+abstention: 21697
+nullvotes: 225
+blankvotes: 435
+candidatures:
+- id: PP
+  votes: 14856
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 11273
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: IU
+  votes: 229
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV-GV
+  votes: 135
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: CDS
+  votes: 89
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IR
+  votes: 57
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: FE
+  votes: 46
+  name: LA FALANGE
+  seats: 0
+- id: PADE
+  votes: 35
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: DN
+  votes: 30
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 22
+  name: ESPAÑA 2000
+  seats: 0

@@ -1,0 +1,45 @@
+name: congresoCiudad Real-1996-03-03
+call: congreso
+circumscription: Ciudad Real
+date: '1996-03-03'
+real: true
+seats: 5
+threshold_percent: 3
+census: 384357
+participation: 316228
+abstention: 68129
+nullvotes: 2015
+blankvotes: 2632
+candidatures:
+- id: PSOE
+  votes: 142101
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 141494
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 25689
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UC
+  votes: 862
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRCM
+  votes: 788
+  name: PARTIDO REGIONALISTA DE CASTILLA-LA MANCHA
+  seats: 0
+- id: PH
+  votes: 290
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PRT
+  votes: 208
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: TC-PNC
+  votes: 149
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0

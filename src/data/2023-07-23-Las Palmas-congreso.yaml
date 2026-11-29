@@ -1,0 +1,57 @@
+name: congresoLas Palmas-2023-07-23
+call: congreso
+circumscription: Las Palmas
+date: '2023-07-23'
+real: true
+seats: 8
+threshold_percent: 3
+census: 898882
+participation: 534912
+abstention: 363970
+nullvotes: 5575
+blankvotes: 3062
+candidatures:
+- id: PSOE
+  votes: 175671
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 136857
+  name: PARTIDO POPULAR
+  seats: 3
+- id: VOX
+  votes: 77343
+  name: VOX
+  seats: 1
+- id: SUMAR
+  votes: 54369
+  name: SUMAR
+  seats: 1
+- id: NC-bc
+  votes: 42430
+  name: NUEVA CANARIAS - BLOQUE CANARISTA
+  seats: 0
+- id: CCa
+  votes: 33558
+  name: COALICIÓN CANARIA
+  seats: 0
+- id: PACMA
+  votes: 3570
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: AHORA CANARIAS-PCPC
+  votes: 883
+  name: AHORA CANARIAS-PARTIDO COMUNISTA DEL PUEBLO CANARIO
+  seats: 0
+- id: FO
+  votes: 635
+  name: FRENTE OBRERO
+  seats: 0
+- id: PUM+J
+  votes: 563
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO
+  votes: 396
+  name: RECORTES CERO
+  seats: 0

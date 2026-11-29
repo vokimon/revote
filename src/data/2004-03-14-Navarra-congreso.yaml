@@ -1,0 +1,69 @@
+name: congresoNavarra-2004-03-14
+call: congreso
+circumscription: Navarra
+date: '2004-03-14'
+real: true
+seats: 5
+threshold_percent: 3
+census: 466181
+participation: 355339
+abstention: 110842
+nullvotes: 15831
+blankvotes: 6739
+candidatures:
+- id: PP
+  votes: 127653
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 113906
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: Na-Bai
+  votes: 61045
+  name: NAFARROA BAI
+  seats: 1
+- id: IU
+  votes: 19899
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDN
+  votes: 5573
+  name: CONVERGENCIA DE DEMOCRATAS DE NAVARRA
+  seats: 0
+- id: PH
+  votes: 958
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PFyV
+  votes: 778
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: CDS
+  votes: 763
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IR
+  votes: 634
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PC
+  votes: 620
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: DN
+  votes: 351
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 221
+  name: ESPAÑA 2000
+  seats: 0
+- id: FE
+  votes: 195
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 173
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

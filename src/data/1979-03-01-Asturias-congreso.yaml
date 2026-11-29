@@ -1,0 +1,81 @@
+name: congresoAsturias-1979-03-01
+call: congreso
+circumscription: Asturias
+date: '1979-03-01'
+real: true
+seats: 10
+threshold_percent: 3
+census: 868893
+participation: 545179
+abstention: 323714
+nullvotes: 7815
+blankvotes: 1196
+candidatures:
+- id: PSOE
+  votes: 200346
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: UCD
+  votes: 177459
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: PCE
+  votes: 73744
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 1
+- id: CD
+  votes: 46365
+  name: COALICION DEMOCRATICA
+  seats: 1
+- id: UN
+  votes: 11178
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: MC-OIC
+  votes: 6003
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: PCT
+  votes: 3102
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PSOE-H
+  votes: 3101
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: CNA
+  votes: 3049
+  name: CONCEYU NACIONALISTA ASTUR
+  seats: 0
+- id: ORT
+  votes: 2518
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: IR
+  votes: 1740
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: FJONSA
+  votes: 1623
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: PTE
+  votes: 1489
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: LCR
+  votes: 1312
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: UF-FI-AT
+  votes: 1188
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-UNIDAD FALANGISTA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 1149
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: ULE
+  votes: 802
+  name: UNION PARA LA LIBERTAD DE EXPRESION
+  seats: 0

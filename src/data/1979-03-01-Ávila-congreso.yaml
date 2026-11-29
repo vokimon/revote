@@ -1,0 +1,61 @@
+name: congresoÁvila-1979-03-01
+call: congreso
+circumscription: Ávila
+date: '1979-03-01'
+real: true
+seats: 3
+threshold_percent: 3
+census: 146183
+participation: 103007
+abstention: 43176
+nullvotes: 1202
+blankvotes: 499
+candidatures:
+- id: UCD
+  votes: 67001
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 20341
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: CD
+  votes: 6995
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PCE
+  votes: 3661
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 1599
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: MC-OIC
+  votes: 429
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: ORT
+  votes: 278
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: PCT
+  votes: 271
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE
+  votes: 265
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: FJONSA
+  votes: 232
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: LCR
+  votes: 125
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: PCARL
+  votes: 109
+  name: PARTIDO CARLISTA
+  seats: 0

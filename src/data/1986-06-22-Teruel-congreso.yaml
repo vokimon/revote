@@ -1,0 +1,57 @@
+name: congresoTeruel-1986-06-22
+call: congreso
+circumscription: Teruel
+date: '1986-06-22'
+real: true
+seats: 3
+threshold_percent: 3
+census: 125701
+participation: 88492
+abstention: 37209
+nullvotes: 1378
+blankvotes: 754
+candidatures:
+- id: PSOE
+  votes: 35785
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP-PL
+  votes: 28583
+  name: COALICION POPULAR
+  seats: 1
+- id: CDS
+  votes: 9233
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PAR
+  votes: 8405
+  name: PARTIDO ARAGONES REGIONALISTA
+  seats: 0
+- id: IU
+  votes: 1363
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 956
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 860
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 434
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FE-JONS
+  votes: 312
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UPR
+  votes: 224
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: UCE
+  votes: 205
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0

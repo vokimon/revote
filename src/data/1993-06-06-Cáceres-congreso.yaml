@@ -1,0 +1,53 @@
+name: congresoCáceres-1993-06-06
+call: congreso
+circumscription: Cáceres
+date: '1993-06-06'
+real: true
+seats: 5
+threshold_percent: 3
+census: 329260
+participation: 260738
+abstention: 68522
+nullvotes: 1255
+blankvotes: 1403
+candidatures:
+- id: PSOE
+  votes: 131853
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 95628
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 15662
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 5941
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: E U
+  votes: 4778
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: PREX
+  votes: 1603
+  name: PARTIDO REGIONALISTA EXTREMEÑO
+  seats: 0
+- id: VERDES
+  votes: 1391
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 786
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 305
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PLN
+  votes: 129
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0

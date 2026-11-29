@@ -1,0 +1,101 @@
+name: congresoGranada-2008-03-09
+call: congreso
+circumscription: Granada
+date: '2008-03-09'
+real: true
+seats: 7
+threshold_percent: 3
+census: 717387
+participation: 533089
+abstention: 184298
+nullvotes: 2766
+blankvotes: 4600
+candidatures:
+- id: P.S.O.E.
+  votes: 264974
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: P.P.
+  votes: 217874
+  name: PARTIDO POPULAR
+  seats: 3
+- id: I.U.
+  votes: 26615
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 5308
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: CA
+  votes: 4747
+  name: COALICION ANDALUCISTA
+  seats: 0
+- id: VERDES
+  votes: 2010
+  name: LOS VERDES
+  seats: 0
+- id: PACMA
+  votes: 748
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 591
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.S.D.
+  votes: 484
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: C's
+  votes: 450
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: CENB
+  votes: 274
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: P.C.P.E.
+  votes: 238
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PFyV
+  votes: 217
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: FE de las JONS
+  votes: 205
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: SAIn
+  votes: 162
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: F.A.
+  votes: 161
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: D.N.
+  votes: 155
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PH
+  votes: 133
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: E-2000
+  votes: 127
+  name: ESPAÑA 2000
+  seats: 0
+- id: AES
+  votes: 113
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: A.u.N.
+  votes: 73
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: FRENTE
+  votes: 64
+  name: FRENTE ESPAÑOL
+  seats: 0

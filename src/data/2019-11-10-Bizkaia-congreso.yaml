@@ -1,0 +1,65 @@
+name: congresoBizkaia-2019-11-10
+call: congreso
+circumscription: Bizkaia
+date: '2019-11-10'
+real: true
+seats: 8
+threshold_percent: 3
+census: 949598
+participation: 633977
+abstention: 315621
+nullvotes: 3665
+blankvotes: 3806
+candidatures:
+- id: EAJ-PNV
+  votes: 221979
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 3
+- id: PSOE
+  votes: 120566
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-IU
+  votes: 97125
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: EH Bildu
+  votes: 94669
+  name: EUSKAL HERRIA BILDU
+  seats: 1
+- id: PP
+  votes: 55621
+  name: PARTIDO POPULAR
+  seats: 1
+- id: VOX
+  votes: 15284
+  name: VOX
+  seats: 0
+- id: MÁS PAÍS-EQUO
+  votes: 8542
+  name: MÁS PAÍS-EQUO
+  seats: 0
+- id: Cs
+  votes: 6929
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 3783
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 753
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 494
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 491
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: SOLIDARIA
+  votes: 270
+  name: PARTIDO DE ACCIÓN SOLIDARIA EUROPEA
+  seats: 0

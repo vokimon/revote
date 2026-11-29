@@ -1,0 +1,41 @@
+name: congresoPalencia-1982-10-28
+call: congreso
+circumscription: Palencia
+date: '1982-10-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 140896
+participation: 118129
+abstention: 22767
+nullvotes: 2248
+blankvotes: 678
+candidatures:
+- id: PSOE
+  votes: 49756
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP
+  votes: 44965
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: UCD
+  votes: 12330
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 4516
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 2679
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FN
+  votes: 707
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: UCE
+  votes: 250
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0

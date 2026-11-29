@@ -1,0 +1,81 @@
+name: congresoPalencia-1993-06-06
+call: congreso
+circumscription: Palencia
+date: '1993-06-06'
+real: true
+seats: 3
+threshold_percent: 3
+census: 151423
+participation: 122034
+abstention: 29389
+nullvotes: 771
+blankvotes: 1250
+candidatures:
+- id: PP
+  votes: 57744
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 46448
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 7761
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 3714
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: APP
+  votes: 1410
+  name: AGRUPACION PALENTINA POPULAR
+  seats: 0
+- id: VERDES
+  votes: 826
+  name: LOS VERDES
+  seats: 0
+- id: ARM-ADE
+  votes: 550
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: URCL
+  votes: 428
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: LE
+  votes: 322
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: TC-PNC
+  votes: 216
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PCPE
+  votes: 147
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 122
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PLN
+  votes: 94
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: UC
+  votes: 93
+  name: UNION CASTELLANISTA
+  seats: 0
+- id: UPL
+  votes: 52
+  name: UNION DEL PUEBLO LEONES
+  seats: 0
+- id: PH
+  votes: 51
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PB
+  votes: 35
+  name: PARTIDO DE EL BIERZO
+  seats: 0

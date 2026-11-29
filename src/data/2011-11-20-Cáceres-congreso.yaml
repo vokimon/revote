@@ -1,0 +1,49 @@
+name: congresoCáceres-2011-11-20
+call: congreso
+circumscription: Cáceres
+date: '2011-11-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 352097
+participation: 258199
+abstention: 93898
+nullvotes: 4209
+blankvotes: 2941
+candidatures:
+- id: PP
+  votes: 132169
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 92822
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU-LV
+  votes: 13422
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 8739
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 1695
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 886
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 544
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: CEx
+  votes: 516
+  name: CONVERGENCIA POR EXTREMADURA
+  seats: 0
+- id: UCE
+  votes: 256
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

@@ -1,0 +1,77 @@
+name: congresoZaragoza-1993-06-06
+call: congreso
+circumscription: Zaragoza
+date: '1993-06-06'
+real: true
+seats: 7
+threshold_percent: 3
+census: 686047
+participation: 540270
+abstention: 145777
+nullvotes: 3033
+blankvotes: 3883
+candidatures:
+- id: PSOE
+  votes: 174061
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 172753
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PAR
+  votes: 108690
+  name: PARTIDO ARAGONES
+  seats: 1
+- id: IU
+  votes: 60074
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: CDS
+  votes: 5765
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: CHA
+  votes: 4650
+  name: CHUNTA ARAGONESISTA
+  seats: 0
+- id: VERDES
+  votes: 2615
+  name: LOS VERDES
+  seats: 0
+- id: PST
+  votes: 1692
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: ARM-ADE
+  votes: 954
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: LE
+  votes: 740
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: SEES
+  votes: 418
+  name: SALUD Y ECOLOGIA EN SOLIDARIDAD
+  seats: 0
+- id: IF
+  votes: 303
+  name: INDEPENDIENTES FEDERADOS DE ARAGON
+  seats: 0
+- id: POR
+  votes: 257
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: PLN
+  votes: 135
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 132
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: NPS
+  votes: 115
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

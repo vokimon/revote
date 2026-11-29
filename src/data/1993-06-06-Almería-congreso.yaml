@@ -1,0 +1,69 @@
+name: congresoAlmería-1993-06-06
+call: congreso
+circumscription: Almería
+date: '1993-06-06'
+real: true
+seats: 5
+threshold_percent: 3
+census: 349158
+participation: 264543
+abstention: 84615
+nullvotes: 1167
+blankvotes: 1153
+candidatures:
+- id: PSOE
+  votes: 126242
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 98341
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 25020
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 3585
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PA
+  votes: 3551
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: GIL
+  votes: 1475
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: VERDES
+  votes: 1391
+  name: LOS VERDES
+  seats: 0
+- id: PAP
+  votes: 952
+  name: PARTIDO ANDALUZ DE PROGRESO
+  seats: 0
+- id: LE
+  votes: 487
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PIAP
+  votes: 466
+  name: PARTIDO DE INTEGRACION POR ALMERIA Y SUS PUEBLOS
+  seats: 0
+- id: ARM-ADE
+  votes: 375
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: FE-JONS
+  votes: 131
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PLN
+  votes: 106
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: NPS
+  votes: 101
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

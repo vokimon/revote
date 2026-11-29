@@ -1,0 +1,61 @@
+name: congresoBarcelona-2023-07-23
+call: congreso
+circumscription: Barcelona
+date: '2023-07-23'
+real: true
+seats: 32
+threshold_percent: 3
+census: 4243500
+participation: 2688720
+abstention: 1554780
+nullvotes: 21242
+blankvotes: 21059
+candidatures:
+- id: PSOE
+  votes: 952347
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 13
+- id: SUMAR
+  votes: 405993
+  name: SUMAR
+  seats: 5
+- id: PP
+  votes: 367519
+  name: PARTIDO POPULAR
+  seats: 5
+- id: ERC
+  votes: 328697
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 4
+- id: JxCAT - JUNTS
+  votes: 258159
+  name: JUNTS PER CATALUNYA - JUNTS
+  seats: 3
+- id: VOX
+  votes: 201775
+  name: VOX
+  seats: 2
+- id: CUP-PR
+  votes: 67266
+  name: CANDIDATURA D'UNITAT POPULAR-PER LA RUPTURA
+  seats: 0
+- id: PACMA
+  votes: 28201
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: PDeCAT-E-CiU
+  votes: 24452
+  name: PARTIT DEMÒCRATA EUROPEU CATALÀ-ESPAI CIU
+  seats: 0
+- id: FO
+  votes: 6048
+  name: FRENTE OBRERO
+  seats: 0
+- id: RECORTES CERO
+  votes: 3104
+  name: RECORTES CERO
+  seats: 0
+- id: PCTE
+  votes: 2858
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

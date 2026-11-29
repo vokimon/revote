@@ -1,0 +1,61 @@
+name: congresoBurgos-2015-12-20
+call: congreso
+circumscription: Burgos
+date: '2015-12-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 300985
+participation: 218037
+abstention: 82948
+nullvotes: 2250
+blankvotes: 2049
+candidatures:
+- id: PP
+  votes: 82037
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 44640
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS
+  votes: 36818
+  name: PODEMOS
+  seats: 1
+- id: C's
+  votes: 33558
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 10171
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: UPYD
+  votes: 2356
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 1431
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VOX
+  votes: 926
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 507
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 501
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0
+- id: RECORTES CE
+  votes: 452
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: IFem
+  votes: 341
+  name: INICIATIVA FEMINISTA
+  seats: 0

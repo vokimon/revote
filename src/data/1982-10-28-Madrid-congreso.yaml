@@ -1,0 +1,89 @@
+name: congresoMadrid-1982-10-28
+call: congreso
+circumscription: Madrid
+date: '1982-10-28'
+real: true
+seats: 32
+threshold_percent: 3
+census: 3274966
+participation: 2815298
+abstention: 459668
+nullvotes: 52635
+blankvotes: 11826
+candidatures:
+- id: PSOE
+  votes: 1439137
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 18
+- id: AP-PDP
+  votes: 891372
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 11
+- id: PCE
+  votes: 137459
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 1
+- id: CDS
+  votes: 113384
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: UCD
+  votes: 92508
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: FN
+  votes: 22602
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: SE
+  votes: 10017
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: PST
+  votes: 8064
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCE (M-L)
+  votes: 7532
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: PS
+  votes: 6375
+  name: PARTIDO SOCIALISTA
+  seats: 0
+- id: PCOE
+  votes: 5210
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: UCE
+  votes: 3900
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FIC
+  votes: 3772
+  name: FRENTE DE IZQUIERDA COMUNISTA
+  seats: 0
+- id: CUC
+  votes: 3188
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: MFE
+  votes: 2187
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: ACI
+  votes: 1710
+  name: AGRUPACION CIUDADANA INDEPENDIENTE
+  seats: 0
+- id: M.CAT.E
+  votes: 1694
+  name: MOVIMIENTO CATOLICO ESPAÑOL
+  seats: 0
+- id: LC (COSI)
+  votes: 634
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0
+- id: FE-JONS
+  votes: 92
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

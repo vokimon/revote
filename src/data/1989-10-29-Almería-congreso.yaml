@@ -1,0 +1,65 @@
+name: congresoAlmería-1989-10-29
+call: congreso
+circumscription: Almería
+date: '1989-10-29'
+real: true
+seats: 5
+threshold_percent: 3
+census: 324986
+participation: 221081
+abstention: 103905
+nullvotes: 1646
+blankvotes: 791
+candidatures:
+- id: PSOE
+  votes: 115587
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 51421
+  name: PARTIDO POPULAR
+  seats: 1
+- id: CDS
+  votes: 19523
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 18697
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 5116
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 4176
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LV-LV
+  votes: 2062
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: PTE-UC
+  votes: 701
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PST
+  votes: 650
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCPE
+  votes: 274
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AR
+  votes: 184
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PH
+  votes: 142
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PED
+  votes: 111
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0

@@ -1,0 +1,69 @@
+name: congresoAraba-2015-12-20
+call: congreso
+circumscription: Araba
+date: '2015-12-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 254327
+participation: 180941
+abstention: 73386
+nullvotes: 1764
+blankvotes: 1292
+candidatures:
+- id: PODEMOS
+  votes: 48413
+  name: PODEMOS
+  seats: 1
+- id: PP
+  votes: 33683
+  name: PARTIDO POPULAR
+  seats: 1
+- id: EAJ-PNV
+  votes: 28353
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: PSOE
+  votes: 25331
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: EH Bildu
+  votes: 21225
+  name: EUSKAL HERRIA BILDU
+  seats: 0
+- id: C's
+  votes: 10512
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 6814
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 1385
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 768
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CE
+  votes: 561
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: EB
+  votes: 473
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PCPE
+  votes: 175
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: OE
+  votes: 110
+  name: ONGI ETORRI
+  seats: 0
+- id: Ln
+  votes: 82
+  name: LIBERTAD NAVARRA, LIBERTATE NAFARRA
+  seats: 0

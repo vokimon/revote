@@ -1,0 +1,49 @@
+name: congresoSanta Cruz de Tenerife-1977-06-15
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '1977-06-15'
+real: true
+seats: 7
+threshold_percent: 3
+census: 397732
+participation: 268184
+abstention: 129548
+nullvotes: 4739
+blankvotes: 860
+candidatures:
+- id: UCD
+  votes: 140237
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 5
+- id: PSOE
+  votes: 50951
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP
+  votes: 27828
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PSP-US
+  votes: 14215
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: PCE
+  votes: 10643
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PPCAN
+  votes: 7768
+  name: PARTIDO POPULAR CANARIO
+  seats: 0
+- id: ICU
+  votes: 4118
+  name: IZQUIERDA CANARIA UNIDA
+  seats: 0
+- id: FJONSA
+  votes: 4099
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: PSCAN
+  votes: 2726
+  name: PARTIDO SOCIALISTA DE CANARIAS
+  seats: 0

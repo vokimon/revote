@@ -1,0 +1,73 @@
+name: congresoMálaga-1979-03-01
+call: congreso
+circumscription: Málaga
+date: '1979-03-01'
+real: true
+seats: 8
+threshold_percent: 3
+census: 651876
+participation: 419157
+abstention: 232719
+nullvotes: 5978
+blankvotes: 877
+candidatures:
+- id: PSOE
+  votes: 148497
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: UCD
+  votes: 120201
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PCE
+  votes: 53036
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 1
+- id: PSA-PA
+  votes: 49552
+  name: PARTIDO ANDALUCISTA
+  seats: 1
+- id: CD
+  votes: 16304
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: UN
+  votes: 7338
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 6948
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: PSOE-H
+  votes: 4628
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: MC-OIC
+  votes: 1408
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: PCT
+  votes: 1174
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: IR
+  votes: 953
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 932
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: ORT
+  votes: 605
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: PCARL
+  votes: 466
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: ULE
+  votes: 260
+  name: UNION PARA LA LIBERTAD DE EXPRESION
+  seats: 0

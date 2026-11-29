@@ -1,0 +1,53 @@
+name: congresoSoria-2015-12-20
+call: congreso
+circumscription: Soria
+date: '2015-12-20'
+real: true
+seats: 2
+threshold_percent: 3
+census: 76986
+participation: 52483
+abstention: 24503
+nullvotes: 647
+blankvotes: 679
+candidatures:
+- id: PP
+  votes: 20030
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 12331
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS
+  votes: 8328
+  name: PODEMOS
+  seats: 0
+- id: C's
+  votes: 7872
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 1836
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: UPYD
+  votes: 327
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 192
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: DN
+  votes: 101
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: RECORTES CE
+  votes: 86
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 54
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

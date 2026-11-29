@@ -1,0 +1,45 @@
+name: congresoMelilla-2008-03-09
+call: congreso
+circumscription: Melilla
+date: '2008-03-09'
+real: true
+seats: 1
+threshold_percent: 3
+census: 50711
+participation: 32295
+abstention: 18416
+nullvotes: 240
+blankvotes: 285
+candidatures:
+- id: P.P.
+  votes: 15717
+  name: PARTIDO POPULAR
+  seats: 1
+- id: P.S.O.E.
+  votes: 15420
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: UPyD
+  votes: 367
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LV-GV
+  votes: 77
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: P.S.D.
+  votes: 73
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: FE de las JONS
+  votes: 44
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: C's
+  votes: 39
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PUM+J
+  votes: 33
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0

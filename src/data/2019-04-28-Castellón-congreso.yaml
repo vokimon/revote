@@ -1,0 +1,65 @@
+name: congresoCastellón-2019-04-28
+call: congreso
+circumscription: Castellón
+date: '2019-04-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 419714
+participation: 317302
+abstention: 102412
+nullvotes: 3909
+blankvotes: 2301
+candidatures:
+- id: PSOE
+  votes: 92379
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 63756
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 51017
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 43656
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: VOX
+  votes: 37551
+  name: VOX
+  seats: 0
+- id: COMPROMÍS 2019
+  votes: 16713
+  name: 'COMPROMÍS: BLOC-INICIATIVA-VERDSEQUO'
+  seats: 0
+- id: PACMA
+  votes: 3381
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: ERPV
+  votes: 859
+  name: ESQUERRA REPUBLICANA DEL PAÍS VALENCIÀ
+  seats: 0
+- id: AVANT ADELANTE LOS VERDES
+  votes: 586
+  name: AVANT ADELANTE LOS VERDES
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 341
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 329
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 302
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: FE de las JONS
+  votes: 222
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

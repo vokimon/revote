@@ -1,0 +1,73 @@
+name: congresoMálaga-1989-10-29
+call: congreso
+circumscription: Málaga
+date: '1989-10-29'
+real: true
+seats: 10
+threshold_percent: 3
+census: 783469
+participation: 513557
+abstention: 269912
+nullvotes: 3405
+blankvotes: 2107
+candidatures:
+- id: PSOE
+  votes: 263147
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 7
+- id: PP
+  votes: 99352
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 69522
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: CDS
+  votes: 28434
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PA
+  votes: 26201
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 6783
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LVE
+  votes: 4739
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: LV-LV
+  votes: 3790
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: PST
+  votes: 1987
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 1652
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PCPE
+  votes: 827
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 722
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 351
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AR
+  votes: 285
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PED
+  votes: 253
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0

@@ -1,0 +1,65 @@
+name: congresoLa Rioja-1993-06-06
+call: congreso
+circumscription: La Rioja
+date: '1993-06-06'
+real: true
+seats: 4
+threshold_percent: 3
+census: 214084
+participation: 171277
+abstention: 42807
+nullvotes: 967
+blankvotes: 2125
+candidatures:
+- id: PP
+  votes: 78792
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 64037
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 11850
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: P. RIOJANO
+  votes: 7532
+  name: PARTIDO RIOJANO
+  seats: 0
+- id: CDS
+  votes: 3609
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 996
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 493
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 432
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: SEES
+  votes: 142
+  name: SALUD Y ECOLOGIA EN SOLIDARIDAD
+  seats: 0
+- id: PLN
+  votes: 82
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: NPS
+  votes: 76
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: ARDE
+  votes: 73
+  name: A.R.D.E. FEDERACION REPUBLICANA
+  seats: 0
+- id: PH
+  votes: 71
+  name: PARTIDO HUMANISTA
+  seats: 0

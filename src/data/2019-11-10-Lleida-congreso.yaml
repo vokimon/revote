@@ -1,0 +1,69 @@
+name: congresoLleida-2019-11-10
+call: congreso
+circumscription: Lleida
+date: '2019-11-10'
+real: true
+seats: 4
+threshold_percent: 3
+census: 314425
+participation: 208731
+abstention: 105694
+nullvotes: 1375
+blankvotes: 1540
+candidatures:
+- id: ERC-SOBIRANISTES
+  votes: 65236
+  name: ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES
+  seats: 2
+- id: JxCAT-JUNTS
+  votes: 46773
+  name: JUNTS PER CATALUNYA-JUNTS
+  seats: 1
+- id: PSOE
+  votes: 29983
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: ECP-GUANYEM EL CANVI
+  votes: 16337
+  name: EN COMÚ PODEM-GUANYEM EL CANVI
+  seats: 0
+- id: PP
+  votes: 14697
+  name: PARTIDO POPULAR
+  seats: 0
+- id: CUP-PR
+  votes: 14098
+  name: CANDIDATURA D'UNITAT POPULAR-PER LA RUPTURA
+  seats: 0
+- id: VOX
+  votes: 9312
+  name: VOX
+  seats: 0
+- id: Cs
+  votes: 7128
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1521
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 183
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 169
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCPE
+  votes: 129
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCTE
+  votes: 126
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: IZQP
+  votes: 124
+  name: IZQUIERDA EN POSITIVO
+  seats: 0

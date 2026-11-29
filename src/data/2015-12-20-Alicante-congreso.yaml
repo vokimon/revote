@@ -1,0 +1,73 @@
+name: congresoAlicante-2015-12-20
+call: congreso
+circumscription: Alicante
+date: '2015-12-20'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1251941
+participation: 913165
+abstention: 338776
+nullvotes: 7952
+blankvotes: 5293
+candidatures:
+- id: PP
+  votes: 297083
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PODEMOS-COM
+  votes: 201610
+  name: COMPROMÍS-PODEMOS-ÉS EL MOMENT
+  seats: 3
+- id: PSOE
+  votes: 188711
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: C's
+  votes: 154397
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: IU-UPeC
+  votes: 33397
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 8262
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 5570
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: CENTRO MODE
+  votes: 3278
+  name: LOS VERDES-ECOPACIFISTAS
+  seats: 0
+- id: VOX
+  votes: 2227
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 1761
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 1741
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: ARAPV
+  votes: 608
+  name: ARA, PAÍS VALENCIÀ
+  seats: 0
+- id: FDEE
+  votes: 456
+  name: FORO DEMÓCRATA
+  seats: 0
+- id: P-LIB
+  votes: 415
+  name: PARTIDO LIBERTARIO
+  seats: 0
+- id: SOMVAL
+  votes: 404
+  name: SOM VALENCIANS
+  seats: 0

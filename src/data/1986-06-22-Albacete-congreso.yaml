@@ -1,0 +1,57 @@
+name: congresoAlbacete-1986-06-22
+call: congreso
+circumscription: Albacete
+date: '1986-06-22'
+real: true
+seats: 4
+threshold_percent: 3
+census: 265267
+participation: 193767
+abstention: 71500
+nullvotes: 2126
+blankvotes: 1289
+candidatures:
+- id: PSOE
+  votes: 97838
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP-PL
+  votes: 61093
+  name: COALICION POPULAR
+  seats: 1
+- id: CDS
+  votes: 16750
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 8729
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: MUC
+  votes: 2031
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PRD
+  votes: 1871
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: FE-JONS
+  votes: 723
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PST
+  votes: 553
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 343
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UPR
+  votes: 261
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: POSI
+  votes: 160
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0

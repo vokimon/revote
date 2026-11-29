@@ -1,0 +1,109 @@
+name: congresoLas Palmas-2008-03-09
+call: congreso
+circumscription: Las Palmas
+date: '2008-03-09'
+real: true
+seats: 8
+threshold_percent: 3
+census: 763957
+participation: 510391
+abstention: 253566
+nullvotes: 3935
+blankvotes: 4078
+candidatures:
+- id: P.S.O.E.
+  votes: 215560
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: P.P.
+  votes: 201067
+  name: PARTIDO POPULAR
+  seats: 4
+- id: NC-CCN
+  votes: 38024
+  name: NUEVA CANARIAS-CENTRO CANARIO
+  seats: 0
+- id: CC-PNC
+  votes: 31103
+  name: COALICION CANARIA-PARTIDO NACIONALISTA CANARIO
+  seats: 0
+- id: I.U.
+  votes: 5532
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 2886
+  name: LOS VERDES
+  seats: 0
+- id: UPyD
+  votes: 1827
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LV-GV
+  votes: 1231
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: P.C.P.E.
+  votes: 712
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PACMA
+  votes: 631
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UNIDAD DEL PUEBLO
+  votes: 454
+  name: UNIDAD DEL PUEBLO
+  seats: 0
+- id: PH
+  votes: 429
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PUM+J
+  votes: 411
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.S.D.
+  votes: 387
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: ANC
+  votes: 376
+  name: ALTERNATIVA NACIONALISTA CANARIA
+  seats: 0
+- id: SAIn
+  votes: 235
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: D.N.
+  votes: 219
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: MUPC
+  votes: 211
+  name: MOVIMIENTO POR LA UNIDAD DEL PUEBLO CANARIO
+  seats: 0
+- id: CENB
+  votes: 207
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: AES
+  votes: 207
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: C's
+  votes: 195
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PFyV
+  votes: 191
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: FE de las JONS
+  votes: 174
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: F.A.
+  votes: 109
+  name: FALANGE AUTENTICA
+  seats: 0

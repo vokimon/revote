@@ -1,0 +1,73 @@
+name: congresoBurgos-1993-06-06
+call: congreso
+circumscription: Burgos
+date: '1993-06-06'
+real: true
+seats: 4
+threshold_percent: 3
+census: 291776
+participation: 226970
+abstention: 64806
+nullvotes: 2136
+blankvotes: 3121
+candidatures:
+- id: PP
+  votes: 111439
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 76863
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 20343
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 6734
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 1907
+  name: LOS VERDES
+  seats: 0
+- id: TC-PNC
+  votes: 1622
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: LE
+  votes: 920
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 579
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: UC
+  votes: 446
+  name: UNION CASTELLANISTA
+  seats: 0
+- id: FE-JONS
+  votes: 176
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: NPS
+  votes: 165
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: ACI
+  votes: 161
+  name: A.C.I. PANTERAS GRISES DE ESPAÑA
+  seats: 0
+- id: PLN
+  votes: 128
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PB
+  votes: 117
+  name: PARTIDO DE EL BIERZO
+  seats: 0
+- id: PH
+  votes: 113
+  name: PARTIDO HUMANISTA
+  seats: 0

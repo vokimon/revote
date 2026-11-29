@@ -1,0 +1,65 @@
+name: congresoÁvila-1989-10-29
+call: congreso
+circumscription: Ávila
+date: '1989-10-29'
+real: true
+seats: 3
+threshold_percent: 3
+census: 144247
+participation: 111022
+abstention: 33225
+nullvotes: 1935
+blankvotes: 676
+candidatures:
+- id: PP
+  votes: 35757
+  name: PARTIDO POPULAR
+  seats: 1
+- id: CDS
+  votes: 34402
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: PSOE
+  votes: 30282
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 4815
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV-LV
+  votes: 1139
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 682
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LVE
+  votes: 487
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 216
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 156
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: FE-JONS
+  votes: 149
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PCPE
+  votes: 146
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AR
+  votes: 110
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PH
+  votes: 70
+  name: PARTIDO HUMANISTA
+  seats: 0

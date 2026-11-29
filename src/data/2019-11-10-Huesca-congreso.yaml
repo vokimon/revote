@@ -1,0 +1,69 @@
+name: congresoHuesca-2019-11-10
+call: congreso
+circumscription: Huesca
+date: '2019-11-10'
+real: true
+seats: 3
+threshold_percent: 3
+census: 172722
+participation: 114791
+abstention: 57931
+nullvotes: 1194
+blankvotes: 1363
+candidatures:
+- id: PSOE
+  votes: 38101
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 29804
+  name: PARTIDO POPULAR
+  seats: 1
+- id: VOX
+  votes: 17237
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU
+  votes: 14035
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 9244
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: CHA
+  votes: 2000
+  name: CHUNTA ARAGONESISTA
+  seats: 0
+- id: PACMA
+  votes: 735
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 393
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 198
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 153
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCPE
+  votes: 100
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCTE
+  votes: 86
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: FIA
+  votes: 75
+  name: FEDERACIÓN DE LOS INDEPENDIENTES DE ARAGÓN
+  seats: 0
+- id: PYLN
+  votes: 73
+  name: PUYALON
+  seats: 0

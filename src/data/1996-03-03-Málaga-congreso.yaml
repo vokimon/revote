@@ -1,0 +1,53 @@
+name: congresoMálaga-1996-03-03
+call: congreso
+circumscription: Málaga
+date: '1996-03-03'
+real: true
+seats: 10
+threshold_percent: 3
+census: 921238
+participation: 689538
+abstention: 231700
+nullvotes: 4062
+blankvotes: 6666
+candidatures:
+- id: PSOE
+  votes: 288165
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: PP
+  votes: 263920
+  name: PARTIDO POPULAR
+  seats: 4
+- id: IU
+  votes: 103930
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PA
+  votes: 18492
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: FEA
+  votes: 985
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PCPE
+  votes: 792
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: NA
+  votes: 686
+  name: NACION ANDALUZA
+  seats: 0
+- id: UAD
+  votes: 627
+  name: UNIDAD ANDALUZA DEMOCRATICA
+  seats: 0
+- id: PH
+  votes: 624
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: UC
+  votes: 589
+  name: UNION CENTRISTA
+  seats: 0

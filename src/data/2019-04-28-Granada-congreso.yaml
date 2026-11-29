@@ -1,0 +1,65 @@
+name: congresoGranada-2019-04-28
+call: congreso
+circumscription: Granada
+date: '2019-04-28'
+real: true
+seats: 7
+threshold_percent: 3
+census: 752991
+participation: 531552
+abstention: 221439
+nullvotes: 7709
+blankvotes: 3728
+candidatures:
+- id: PSOE
+  votes: 177478
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 96588
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 90935
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 73914
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 71466
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: PACMA
+  votes: 5804
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: '"JF"'
+  votes: 876
+  name: PARTIDO DE JUBILADOS POR EL FUTURO. DIGNIDAD Y DEMOCRACIA
+  seats: 0
+- id: AxSI
+  votes: 779
+  name: ANDALUCÍA POR SÍ
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 630
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 624
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 391
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PCPA
+  votes: 373
+  name: PARTIDO COMUNISTA DEL PUEBLO ANDALUZ
+  seats: 0
+- id: IZAR
+  votes: 257
+  name: IZQUIERDA ANTICAPITALISTA REVOLUCIONARIA
+  seats: 0

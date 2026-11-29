@@ -1,0 +1,97 @@
+name: congresoHuesca-2008-03-09
+call: congreso
+circumscription: Huesca
+date: '2008-03-09'
+real: true
+seats: 3
+threshold_percent: 3
+census: 176265
+participation: 133031
+abstention: 43234
+nullvotes: 776
+blankvotes: 1759
+candidatures:
+- id: P.S.O.E.
+  votes: 62954
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: P.P.
+  votes: 49748
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PAR
+  votes: 6665
+  name: PARTIDO ARAGONES
+  seats: 0
+- id: CHA
+  votes: 3892
+  name: CHUNTA ARAGONESISTA
+  seats: 0
+- id: I.U.
+  votes: 3815
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 1719
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LV-GV
+  votes: 561
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: PACMA
+  votes: 179
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: CENB
+  votes: 169
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: C's
+  votes: 129
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: A.u.N.
+  votes: 98
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: PUM+J
+  votes: 95
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.S.D.
+  votes: 79
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: D.N.
+  votes: 76
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 65
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 61
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: pCUA
+  votes: 52
+  name: PARTIDO CIUDADANOS UNIDOS DE ARAGON
+  seats: 0
+- id: PFyV
+  votes: 50
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: F.A.
+  votes: 38
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: PH
+  votes: 30
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AES
+  votes: 21
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0

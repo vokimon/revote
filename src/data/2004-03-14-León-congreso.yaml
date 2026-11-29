@@ -1,0 +1,69 @@
+name: congresoLeón-2004-03-14
+call: congreso
+circumscription: León
+date: '2004-03-14'
+real: true
+seats: 5
+threshold_percent: 3
+census: 450279
+participation: 336885
+abstention: 113394
+nullvotes: 1750
+blankvotes: 5031
+candidatures:
+- id: PSOE
+  votes: 156786
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 150688
+  name: PARTIDO POPULAR
+  seats: 2
+- id: UPL
+  votes: 13406
+  name: UNION DEL PUEBLO LEONES
+  seats: 0
+- id: IU
+  votes: 7160
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CENB
+  votes: 527
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 292
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PREPAL
+  votes: 232
+  name: SALAMANCA, ZAMORA, LEON PREPAL
+  seats: 0
+- id: PFyV
+  votes: 212
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: IR
+  votes: 187
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: FE
+  votes: 173
+  name: LA FALANGE
+  seats: 0
+- id: FE de las JONS
+  votes: 158
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: DN
+  votes: 110
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: TC-PNC
+  votes: 108
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: MSR
+  votes: 65
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

@@ -1,0 +1,61 @@
+name: congresoSalamanca-1982-10-28
+call: congreso
+circumscription: Salamanca
+date: '1982-10-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 277215
+participation: 224459
+abstention: 52756
+nullvotes: 5977
+blankvotes: 1599
+candidatures:
+- id: PSOE
+  votes: 100534
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: AP-PDP
+  votes: 64972
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: UCD
+  votes: 29951
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: AEBA
+  votes: 8748
+  name: AGRUPACION ELECTORAL BLOQUE AGRARIO
+  seats: 0
+- id: CDS
+  votes: 8338
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 2616
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FN
+  votes: 362
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: UCE
+  votes: 342
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: SE
+  votes: 306
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: PCE (M-L)
+  votes: 269
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: MFE
+  votes: 253
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: CUC
+  votes: 192
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0

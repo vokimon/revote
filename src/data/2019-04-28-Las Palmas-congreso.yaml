@@ -1,0 +1,65 @@
+name: congresoLas Palmas-2019-04-28
+call: congreso
+circumscription: Las Palmas
+date: '2019-04-28'
+real: true
+seats: 8
+threshold_percent: 3
+census: 868186
+participation: 552491
+abstention: 315695
+nullvotes: 7439
+blankvotes: 4261
+candidatures:
+- id: PSOE
+  votes: 154342
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PODEMOS-IU-EQUO
+  votes: 91216
+  name: UNIDAS PODEMOS
+  seats: 2
+- id: PP
+  votes: 88313
+  name: PARTIDO POPULAR
+  seats: 2
+- id: Cs
+  votes: 84015
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 38229
+  name: VOX
+  seats: 0
+- id: Nca
+  votes: 36225
+  name: NUEVA CANARIAS
+  seats: 0
+- id: CCa-PNC
+  votes: 34853
+  name: COALICION CANARIA-PARTIDO NACIONALISTA CANARIO
+  seats: 0
+- id: PACMA
+  votes: 8669
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 1439
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: AHORA CANARIAS
+  votes: 1263
+  name: 'AHORA CANARIAS: Alternativa Nacionalista Canaria ANC y Unidad del Pueblo'
+  seats: 0
+- id: PUM+J
+  votes: 837
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCPE
+  votes: 831
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 559
+  name: PARTIDO HUMANISTA
+  seats: 0

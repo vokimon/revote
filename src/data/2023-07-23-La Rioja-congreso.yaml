@@ -1,0 +1,57 @@
+name: congresoLa Rioja-2023-07-23
+call: congreso
+circumscription: La Rioja
+date: '2023-07-23'
+real: true
+seats: 4
+threshold_percent: 3
+census: 252091
+participation: 176945
+abstention: 75146
+nullvotes: 2282
+blankvotes: 1608
+candidatures:
+- id: PP
+  votes: 79715
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 62322
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: VOX
+  votes: 17056
+  name: VOX
+  seats: 0
+- id: SUMAR
+  votes: 11470
+  name: SUMAR
+  seats: 0
+- id: PACMA
+  votes: 723
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: ESCAÑOS EN BLANCO
+  votes: 608
+  name: ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS
+  seats: 0
+- id: FO
+  votes: 295
+  name: FRENTE OBRERO
+  seats: 0
+- id: 3e
+  votes: 286
+  name: TERCERA EDAD EN ACCIÓN
+  seats: 0
+- id: PUM+J
+  votes: 232
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 224
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO
+  votes: 124
+  name: RECORTES CERO
+  seats: 0

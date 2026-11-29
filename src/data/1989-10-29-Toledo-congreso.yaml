@@ -1,0 +1,69 @@
+name: congresoToledo-1989-10-29
+call: congreso
+circumscription: Toledo
+date: '1989-10-29'
+real: true
+seats: 5
+threshold_percent: 3
+census: 373119
+participation: 291339
+abstention: 81780
+nullvotes: 2873
+blankvotes: 1722
+candidatures:
+- id: PSOE
+  votes: 135526
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 99167
+  name: PARTIDO POPULAR
+  seats: 2
+- id: CDS
+  votes: 23159
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 21053
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 2070
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LVE
+  votes: 1520
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: VERDE
+  votes: 1143
+  name: VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO
+  seats: 0
+- id: PST
+  votes: 884
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FE-JONS
+  votes: 589
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PTE-UC
+  votes: 500
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PED
+  votes: 452
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0
+- id: PCPE
+  votes: 331
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 202
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AR
+  votes: 148
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0

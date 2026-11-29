@@ -1,0 +1,53 @@
+name: congresoCuenca-2011-11-20
+call: congreso
+circumscription: Cuenca
+date: '2011-11-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 163500
+participation: 126945
+abstention: 36555
+nullvotes: 1853
+blankvotes: 1737
+candidatures:
+- id: PP
+  votes: 69939
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 41293
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU-LV
+  votes: 5968
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 4468
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 802
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 306
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C.D.L.
+  votes: 178
+  name: CENTRO DEMOCRATICO LIBERAL
+  seats: 0
+- id: PUM+J
+  votes: 157
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCAS
+  votes: 154
+  name: PARTIDO CASTELLANO
+  seats: 0
+- id: UCE
+  votes: 90
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

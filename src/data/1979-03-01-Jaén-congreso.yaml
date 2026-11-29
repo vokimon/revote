@@ -1,0 +1,65 @@
+name: congresoJaén-1979-03-01
+call: congreso
+circumscription: Jaén
+date: '1979-03-01'
+real: true
+seats: 7
+threshold_percent: 3
+census: 464993
+participation: 332326
+abstention: 132667
+nullvotes: 3251
+blankvotes: 357
+candidatures:
+- id: PSOE
+  votes: 137861
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: UCD
+  votes: 111209
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PCE
+  votes: 42466
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 1
+- id: CD
+  votes: 11752
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PSA-PA
+  votes: 11335
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: UN
+  votes: 9294
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 1388
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: PSOE-H
+  votes: 1088
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: PCT
+  votes: 579
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: MC-OIC
+  votes: 528
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: IR
+  votes: 422
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: ORT
+  votes: 398
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: OCEBR-UCE
+  votes: 398
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0

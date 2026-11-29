@@ -1,0 +1,89 @@
+name: congresoValencia-1977-06-15
+call: congreso
+circumscription: Valencia
+date: '1977-06-15'
+real: true
+seats: 15
+threshold_percent: 3
+census: 1287981
+participation: 1091199
+abstention: 196782
+nullvotes: 11168
+blankvotes: 1870
+candidatures:
+- id: PSOE
+  votes: 395211
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 7
+- id: UCD
+  votes: 334705
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 5
+- id: PCE
+  votes: 106133
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 1
+- id: AP
+  votes: 60410
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: PSP-US
+  votes: 58654
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 1
+- id: FDC-EDC
+  votes: 34788
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: PSPV
+  votes: 27411
+  name: PARTIDO SOCIALISTA DEL PAIS VALENCIA
+  seats: 0
+- id: AN18
+  votes: 14275
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: ANEPA-CP
+  votes: 12738
+  name: ASOC.NAL. PARA EL ESTUDIO DE PROBLEMAS ACTUALES
+  seats: 0
+- id: FDI
+  votes: 6704
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: ASDCI
+  votes: 5434
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: FUT
+  votes: 3551
+  name: FRENTE UNIDAD DE LOS TRABAJADORES
+  seats: 0
+- id: RSE
+  votes: 3419
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0
+- id: AET
+  votes: 2995
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: FJONSA
+  votes: 2937
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: INDEP
+  votes: 2737
+  name: CANDIDATURA INDEPENDIENTE
+  seats: 0
+- id: PRSV
+  votes: 2345
+  name: PARTIDO RADICAL SOCIALISTA DE VALENCIA
+  seats: 0
+- id: CJA
+  votes: 1871
+  name: ASOCIACION CIRCULOS JOSE ANTONIO
+  seats: 0
+- id: FL
+  votes: 1843
+  name: FEDERACION LABORISTA
+  seats: 0

@@ -1,0 +1,77 @@
+name: congresoJaén-1993-06-06
+call: congreso
+circumscription: Jaén
+date: '1993-06-06'
+real: true
+seats: 6
+threshold_percent: 3
+census: 495513
+participation: 401309
+abstention: 94204
+nullvotes: 1397
+blankvotes: 1683
+candidatures:
+- id: PSOE
+  votes: 210306
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 129705
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 41311
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 7211
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: CDS
+  votes: 3455
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 1602
+  name: LOS VERDES
+  seats: 0
+- id: PAP
+  votes: 1380
+  name: PARTIDO ANDALUZ DE PROGRESO
+  seats: 0
+- id: GIL
+  votes: 735
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: LE
+  votes: 607
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: OS
+  votes: 540
+  name: OCTUBRE SOCIALISTA
+  seats: 0
+- id: PCPE
+  votes: 526
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: ARM-ADE
+  votes: 324
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: FE-JONS
+  votes: 221
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: NPS
+  votes: 128
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PLN
+  votes: 98
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 80
+  name: PARTIDO HUMANISTA
+  seats: 0

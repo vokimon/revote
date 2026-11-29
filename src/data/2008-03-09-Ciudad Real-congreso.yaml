@@ -1,0 +1,93 @@
+name: congresoCiudad Real-2008-03-09
+call: congreso
+circumscription: Ciudad Real
+date: '2008-03-09'
+real: true
+seats: 5
+threshold_percent: 3
+census: 398343
+participation: 312853
+abstention: 85490
+nullvotes: 2328
+blankvotes: 3243
+candidatures:
+- id: P.P.
+  votes: 148363
+  name: PARTIDO POPULAR
+  seats: 3
+- id: P.S.O.E.
+  votes: 145225
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: I.U.
+  votes: 8137
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 2546
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LVE
+  votes: 784
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: PACMA
+  votes: 353
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.S.D.
+  votes: 295
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: PUM+J
+  votes: 249
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: CENB
+  votes: 238
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: Ud. Ca.
+  votes: 198
+  name: UNIDAD CASTELLANA
+  seats: 0
+- id: FE de las JONS
+  votes: 183
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: P.C.P.E.
+  votes: 145
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: C's
+  votes: 118
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: TC
+  votes: 113
+  name: TIERRA COMUNERA
+  seats: 0
+- id: D.N.
+  votes: 83
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: AES
+  votes: 80
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: PFyV
+  votes: 56
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 54
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: E-2000
+  votes: 43
+  name: ESPAÑA 2000
+  seats: 0
+- id: C.T.C.
+  votes: 19
+  name: COMUNION TRADICIONALISTA CARLISTA
+  seats: 0

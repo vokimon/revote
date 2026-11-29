@@ -1,0 +1,57 @@
+name: congresoHuesca-2015-12-20
+call: congreso
+circumscription: Huesca
+date: '2015-12-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 174072
+participation: 123297
+abstention: 50775
+nullvotes: 1152
+blankvotes: 1251
+candidatures:
+- id: PP
+  votes: 39747
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 30183
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS
+  votes: 21943
+  name: PODEMOS
+  seats: 1
+- id: C's
+  votes: 19789
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: IU-UPeC
+  votes: 6433
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: UPYD
+  votes: 833
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 792
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 554
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PCPE
+  votes: 257
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CE
+  votes: 249
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: Independien
+  votes: 114
+  name: INDEPENDIENTES POR ARAGÓN
+  seats: 0

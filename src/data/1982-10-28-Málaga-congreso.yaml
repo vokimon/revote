@@ -1,0 +1,81 @@
+name: congresoMálaga-1982-10-28
+call: congreso
+circumscription: Málaga
+date: '1982-10-28'
+real: true
+seats: 8
+threshold_percent: 3
+census: 688091
+participation: 513801
+abstention: 174290
+nullvotes: 5541
+blankvotes: 1401
+candidatures:
+- id: PSOE
+  votes: 315092
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: AP-PDP
+  votes: 118369
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: PCE
+  votes: 26935
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UCD
+  votes: 19435
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PSA-PA
+  votes: 11770
+  name: PARTIDO SOCIALISTA DE ANDALUCIA - PARTIDO ANDALUZ
+  seats: 0
+- id: CDS
+  votes: 7637
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PST
+  votes: 2420
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCOE
+  votes: 1333
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: FN
+  votes: 1298
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: SE
+  votes: 929
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: CUC
+  votes: 509
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: UCE
+  votes: 331
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 323
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: MFE
+  votes: 315
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: LCR-MC
+  votes: 86
+  name: COALICION ELECTORAL IZQUIERDA COMUNISTA
+  seats: 0
+- id: LC (COSI)
+  votes: 55
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0
+- id: FE-JONS
+  votes: 22
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

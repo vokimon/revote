@@ -1,0 +1,81 @@
+name: congresoBadajoz-2008-03-09
+call: congreso
+circumscription: Badajoz
+date: '2008-03-09'
+real: true
+seats: 6
+threshold_percent: 3
+census: 547436
+participation: 430258
+abstention: 117178
+nullvotes: 2743
+blankvotes: 3595
+candidatures:
+- id: P.S.O.E.
+  votes: 223749
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: P.P.
+  votes: 178634
+  name: PARTIDO POPULAR
+  seats: 3
+- id: I.U.
+  votes: 13197
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 3293
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 1240
+  name: LOS VERDES
+  seats: 0
+- id: EXTREMADURA UNIDA
+  votes: 1029
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: PUM+J
+  votes: 732
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: PACMA
+  votes: 473
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 420
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: C's
+  votes: 226
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: CENB
+  votes: 197
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: D.N.
+  votes: 184
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 157
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: F.A.
+  votes: 106
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: PH
+  votes: 104
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AES
+  votes: 91
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: E-2000
+  votes: 88
+  name: ESPAÑA 2000
+  seats: 0

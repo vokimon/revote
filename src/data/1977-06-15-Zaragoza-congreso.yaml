@@ -1,0 +1,73 @@
+name: congresoZaragoza-1977-06-15
+call: congreso
+circumscription: Zaragoza
+date: '1977-06-15'
+real: true
+seats: 8
+threshold_percent: 3
+census: 547396
+participation: 442996
+abstention: 104400
+nullvotes: 6758
+blankvotes: 1578
+candidatures:
+- id: UCD
+  votes: 138575
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 111293
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PSP-US
+  votes: 46737
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 1
+- id: CAIC
+  votes: 37183
+  name: CANDIDATURA ARAGONESA INDEPENDIENTE DE CENTRO
+  seats: 1
+- id: AP
+  votes: 34857
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PCE
+  votes: 22446
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSOE-H
+  votes: 12328
+  name: P. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: FDI
+  votes: 8656
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: FDC-EDC
+  votes: 6205
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: DCAR
+  votes: 6014
+  name: DEMOCRACIA CRISTIANA ARAGONESA
+  seats: 0
+- id: FAA
+  votes: 4791
+  name: FRENTE AUTONOMISTA ARAGONES
+  seats: 0
+- id: AET
+  votes: 1713
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: AN18
+  votes: 1602
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: FJONSA
+  votes: 1531
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: CJA
+  votes: 729
+  name: ASOCIACION CIRCULOS JOSE ANTONIO
+  seats: 0

@@ -1,0 +1,57 @@
+name: congresoTeruel-1982-10-28
+call: congreso
+circumscription: Teruel
+date: '1982-10-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 120600
+participation: 96545
+abstention: 24055
+nullvotes: 1767
+blankvotes: 627
+candidatures:
+- id: PSOE
+  votes: 38834
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP
+  votes: 31779
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: UCD
+  votes: 15570
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 4472
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 1124
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FN
+  votes: 975
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PSA
+  votes: 626
+  name: PARTIDO SOCIALISTA DE ARAGON
+  seats: 0
+- id: PST
+  votes: 399
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 148
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 125
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: MFE
+  votes: 99
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0

@@ -1,0 +1,37 @@
+name: congresoSoria-1996-03-03
+call: congreso
+circumscription: Soria
+date: '1996-03-03'
+real: true
+seats: 3
+threshold_percent: 3
+census: 79602
+participation: 59441
+abstention: 20161
+nullvotes: 458
+blankvotes: 1083
+candidatures:
+- id: PP
+  votes: 32561
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 20226
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 4662
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UC
+  votes: 200
+  name: UNION CENTRISTA
+  seats: 0
+- id: TC-PNC
+  votes: 132
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: URCL
+  votes: 119
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0

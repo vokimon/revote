@@ -1,0 +1,73 @@
+name: congresoCádiz-1989-10-29
+call: congreso
+circumscription: Cádiz
+date: '1989-10-29'
+real: true
+seats: 9
+threshold_percent: 3
+census: 749181
+participation: 473084
+abstention: 276097
+nullvotes: 3896
+blankvotes: 2464
+candidatures:
+- id: PSOE
+  votes: 243410
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: PP
+  votes: 76688
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PA
+  votes: 53173
+  name: PARTIDO ANDALUCISTA
+  seats: 1
+- id: IU
+  votes: 44871
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: CDS
+  votes: 19905
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 16225
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LV-LV
+  votes: 3928
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: LVE
+  votes: 2791
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 1789
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 1501
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PCPE
+  votes: 861
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 515
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: AR
+  votes: 408
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PH
+  votes: 383
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PED
+  votes: 276
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0

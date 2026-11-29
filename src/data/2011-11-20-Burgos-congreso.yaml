@@ -1,0 +1,57 @@
+name: congresoBurgos-2011-11-20
+call: congreso
+circumscription: Burgos
+date: '2011-11-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 303109
+participation: 217328
+abstention: 85781
+nullvotes: 3235
+blankvotes: 3952
+candidatures:
+- id: PP
+  votes: 116057
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 59878
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: UPyD
+  votes: 16090
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: IU-LV
+  votes: 11892
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: EQUO
+  votes: 1938
+  name: EQUO
+  seats: 0
+- id: PCAS
+  votes: 1515
+  name: PARTIDO CASTELLANO
+  seats: 0
+- id: PACMA
+  votes: 1007
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 605
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: ANTICAPITALISTAS
+  votes: 502
+  name: ANTICAPITALISTAS
+  seats: 0
+- id: SAIn
+  votes: 454
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: CCD
+  votes: 203
+  name: CIUDADANOS DE CENTRO DEMOCRÁTICO
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoBarcelona-2015-12-20
+call: congreso
+circumscription: Barcelona
+date: '2015-12-20'
+real: true
+seats: 31
+threshold_percent: 3
+census: 4128181
+participation: 2873383
+abstention: 1254798
+nullvotes: 14976
+blankvotes: 18119
+candidatures:
+- id: EN COMÚ
+  votes: 768235
+  name: EN COMÚ PODEM
+  seats: 9
+- id: PSOE
+  votes: 464588
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: ERC-CATSI
+  votes: 414163
+  name: ESQUERRA REPUBLICANA DE CATALUNYA-CATALUNYA SÍ
+  seats: 5
+- id: C's
+  votes: 387061
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 4
+- id: DL
+  votes: 378723
+  name: DEMOCRÀCIA I LLIBERTAT. CONVERGÈNCIA. DEMÒCRATES.
+  seats: 4
+- id: PP
+  votes: 321980
+  name: PARTIDO POPULAR
+  seats: 4
+- id: unio.cat
+  votes: 48326
+  name: UNIÓ DEMOCRÀTICA DE CATALUNYA
+  seats: 0
+- id: PACMA
+  votes: 34394
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CE
+  votes: 10730
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: UPYD
+  votes: 6595
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0

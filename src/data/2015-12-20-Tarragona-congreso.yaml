@@ -1,0 +1,57 @@
+name: congresoTarragona-2015-12-20
+call: congreso
+circumscription: Tarragona
+date: '2015-12-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 562799
+participation: 376484
+abstention: 186315
+nullvotes: 3324
+blankvotes: 2684
+candidatures:
+- id: EN COMÚ
+  votes: 77036
+  name: EN COMÚ PODEM
+  seats: 1
+- id: ERC-CATSI
+  votes: 65272
+  name: ESQUERRA REPUBLICANA DE CATALUNYA-CATALUNYA SÍ
+  seats: 1
+- id: PSOE
+  votes: 58922
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: DL
+  votes: 57071
+  name: DEMOCRÀCIA I LLIBERTAT. CONVERGÈNCIA. DEMÒCRATES.
+  seats: 1
+- id: C's
+  votes: 53152
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PP
+  votes: 45619
+  name: PARTIDO POPULAR
+  seats: 1
+- id: unio.cat
+  votes: 6324
+  name: UNIÓ DEMOCRÀTICA DE CATALUNYA
+  seats: 0
+- id: PACMA
+  votes: 4170
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CE
+  votes: 894
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: UPYD
+  votes: 686
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EB
+  votes: 625
+  name: ESCAÑOS EN BLANCO
+  seats: 0

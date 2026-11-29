@@ -1,0 +1,37 @@
+name: congresoMelilla-2011-11-20
+call: congreso
+circumscription: Melilla
+date: '2011-11-20'
+real: true
+seats: 1
+threshold_percent: 3
+census: 54690
+participation: 27034
+abstention: 27656
+nullvotes: 308
+blankvotes: 496
+candidatures:
+- id: PP
+  votes: 17828
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 6766
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: UPyD
+  votes: 992
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 427
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 137
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 80
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

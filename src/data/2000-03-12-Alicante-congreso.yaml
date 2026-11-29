@@ -1,0 +1,101 @@
+name: congresoAlicante-2000-03-12
+call: congreso
+circumscription: Alicante
+date: '2000-03-12'
+real: true
+seats: 11
+threshold_percent: 3
+census: 1104940
+participation: 810346
+abstention: 294594
+nullvotes: 5378
+blankvotes: 9319
+candidatures:
+- id: PP
+  votes: 436740
+  name: PARTIDO POPULAR
+  seats: 7
+- id: PSOE-PROGR.
+  votes: 280085
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL - PROGRESISTAS
+  seats: 4
+- id: IU
+  votes: 42998
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: BLOC-VERDS
+  votes: 12353
+  name: BLOC NAC. VALENCIA-ELS VERDS-VALENCIANS PEL CANVI
+  seats: 0
+- id: LVE
+  votes: 8671
+  name: LOS VERDES-ECOPACIFISTAS
+  seats: 0
+- id: GIL
+  votes: 2727
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: UV
+  votes: 2392
+  name: UNIO VALENCIANA
+  seats: 0
+- id: PCPE
+  votes: 1266
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: ERC
+  votes: 973
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: POSI
+  votes: 968
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UC-CDS
+  votes: 913
+  name: UNION CENTRISTA-CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PADE
+  votes: 909
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: ES2000
+  votes: 886
+  name: PLATAFORMA ESPAÑA 2000
+  seats: 0
+- id: PEDA
+  votes: 774
+  name: PARTIDO ESPAÑOL DE AUTONOMOS
+  seats: 0
+- id: FE
+  votes: 650
+  name: LA FALANGE
+  seats: 0
+- id: PH
+  votes: 496
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: II
+  votes: 425
+  name: INICIATIVA INDEPENDIENTE
+  seats: 0
+- id: PLN
+  votes: 360
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: FEI-FE 2000
+  votes: 325
+  name: FALANGE ESPAÑOLA INDEPENDIENTE-FALANGE 2000
+  seats: 0
+- id: AR
+  votes: 318
+  name: ACCION REPUBLICANA
+  seats: 0
+- id: ENV
+  votes: 228
+  name: ESQUERRA NACIONALISTA VALENCIANA
+  seats: 0
+- id: EC
+  votes: 192
+  name: ESTAT CATALA
+  seats: 0

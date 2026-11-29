@@ -1,0 +1,73 @@
+name: congresoZamora-1993-06-06
+call: congreso
+circumscription: Zamora
+date: '1993-06-06'
+real: true
+seats: 3
+threshold_percent: 3
+census: 179528
+participation: 137492
+abstention: 42036
+nullvotes: 903
+blankvotes: 1437
+candidatures:
+- id: PP
+  votes: 67597
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 53965
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 6027
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 4703
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 747
+  name: LOS VERDES
+  seats: 0
+- id: PREPAL
+  votes: 521
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: ARM-ADE
+  votes: 421
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: LE
+  votes: 352
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: URCL
+  votes: 296
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: UPL
+  votes: 130
+  name: UNION DEL PUEBLO LEONES
+  seats: 0
+- id: FE-JONS
+  votes: 113
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: TC-PNC
+  votes: 74
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PB
+  votes: 74
+  name: PARTIDO DE EL BIERZO
+  seats: 0
+- id: PH
+  votes: 69
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PLN
+  votes: 63
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0

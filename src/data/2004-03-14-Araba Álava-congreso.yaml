@@ -1,0 +1,69 @@
+name: congresoAraba - Álava-2004-03-14
+call: congreso
+circumscription: Araba - Álava
+date: '2004-03-14'
+real: true
+seats: 4
+threshold_percent: 3
+census: 247377
+participation: 191049
+abstention: 56328
+nullvotes: 8709
+blankvotes: 2626
+candidatures:
+- id: PSOE
+  votes: 56137
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 48992
+  name: PARTIDO POPULAR
+  seats: 1
+- id: EAJ-PNV
+  votes: 47090
+  name: EUSKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: IU
+  votes: 14181
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EA
+  votes: 7838
+  name: EUSKO ALKARTASUNA
+  seats: 0
+- id: ARALAR-ZUTIK
+  votes: 3417
+  name: ARALAR-ZUTIK
+  seats: 0
+- id: PH
+  votes: 1021
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: CDS
+  votes: 360
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IR
+  votes: 281
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: DN
+  votes: 110
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: MSR
+  votes: 103
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: FE de las JONS
+  votes: 71
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PC
+  votes: 64
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: FE
+  votes: 49
+  name: LA FALANGE
+  seats: 0

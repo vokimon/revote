@@ -1,0 +1,53 @@
+name: congresoSegovia-2016-06-26
+call: congreso
+circumscription: Segovia
+date: '2016-06-26'
+real: true
+seats: 3
+threshold_percent: 3
+census: 120823
+participation: 89662
+abstention: 31161
+nullvotes: 1137
+blankvotes: 615
+candidatures:
+- id: PP
+  votes: 40172
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 19014
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C's
+  votes: 13595
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 13440
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 612
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 352
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 277
+  name: VOX
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 202
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: FE de las JONS
+  votes: 129
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PCPE
+  votes: 117
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

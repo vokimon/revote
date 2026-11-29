@@ -1,0 +1,69 @@
+name: congresoAlbacete-2004-03-14
+call: congreso
+circumscription: Albacete
+date: '2004-03-14'
+real: true
+seats: 4
+threshold_percent: 3
+census: 298780
+participation: 236833
+abstention: 61947
+nullvotes: 1810
+blankvotes: 4372
+candidatures:
+- id: PP
+  votes: 110338
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 108715
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 9145
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CENB
+  votes: 580
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 371
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PFyV
+  votes: 353
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: DN
+  votes: 223
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PCPE
+  votes: 212
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE
+  votes: 160
+  name: LA FALANGE
+  seats: 0
+- id: TC-PNC
+  votes: 155
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: IR
+  votes: 139
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PADE
+  votes: 116
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: FA
+  votes: 95
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: MSR
+  votes: 49
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

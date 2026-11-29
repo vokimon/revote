@@ -1,0 +1,65 @@
+name: congresoTeruel-2019-04-28
+call: congreso
+circumscription: Teruel
+date: '2019-04-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 107734
+participation: 79427
+abstention: 28307
+nullvotes: 1344
+blankvotes: 823
+candidatures:
+- id: PSOE
+  votes: 25629
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 18566
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 15357
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 8336
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 8224
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 452
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 272
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 113
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 96
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 74
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PYLN
+  votes: 66
+  name: PUYALON
+  seats: 0
+- id: +MAS+
+  votes: 47
+  name: MUERTE AL SISTEMA
+  seats: 0
+- id: UDT
+  votes: 28
+  name: UNIÓN DE TODOS
+  seats: 0

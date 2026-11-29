@@ -1,0 +1,77 @@
+name: congresoSevilla-2004-03-14
+call: congreso
+circumscription: Sevilla
+date: '2004-03-14'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1432031
+participation: 1103758
+abstention: 328273
+nullvotes: 6602
+blankvotes: 19960
+candidatures:
+- id: PSOE
+  votes: 639293
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 8
+- id: PP
+  votes: 306464
+  name: PARTIDO POPULAR
+  seats: 4
+- id: IU
+  votes: 73344
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 45005
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PSA
+  votes: 4415
+  name: PARTIDO SOCIALISTA DE ANDALUCIA
+  seats: 0
+- id: CENB
+  votes: 2237
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: IR
+  votes: 1111
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PFyV
+  votes: 865
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 858
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: CDS
+  votes: 700
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: A
+  votes: 655
+  name: ASAMBLEA DE ANDALUCIA
+  seats: 0
+- id: FE de las JONS
+  votes: 591
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PSDA
+  votes: 583
+  name: PARTIDO SOCIAL-DEMOCRATA ANDALUZ
+  seats: 0
+- id: FE
+  votes: 394
+  name: LA FALANGE
+  seats: 0
+- id: DN
+  votes: 389
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: MSR
+  votes: 292
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

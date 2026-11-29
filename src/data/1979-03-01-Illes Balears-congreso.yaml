@@ -1,0 +1,65 @@
+name: congresoIlles Balears-1979-03-01
+call: congreso
+circumscription: Illes Balears
+date: '1979-03-01'
+real: true
+seats: 6
+threshold_percent: 3
+census: 452061
+participation: 314850
+abstention: 137211
+nullvotes: 14519
+blankvotes: 1134
+candidatures:
+- id: UCD
+  votes: 146927
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: PSOE
+  votes: 88232
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CD
+  votes: 27554
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PCE
+  votes: 14757
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: SMIM
+  votes: 10022
+  name: SOCIALISTAS DE MALLORCA I MENORCA
+  seats: 0
+- id: UN
+  votes: 3165
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 1793
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: PCT
+  votes: 1544
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCARL
+  votes: 1257
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: MC-OIC
+  votes: 1179
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: ORT
+  votes: 1070
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: LCR
+  votes: 893
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: ULE
+  votes: 804
+  name: UNION PARA LA LIBERTAD DE EXPRESION
+  seats: 0

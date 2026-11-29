@@ -1,0 +1,49 @@
+name: congresoAsturias-1996-03-03
+call: congreso
+circumscription: Asturias
+date: '1996-03-03'
+real: true
+seats: 9
+threshold_percent: 3
+census: 958412
+participation: 727567
+abstention: 230845
+nullvotes: 3492
+blankvotes: 6805
+candidatures:
+- id: PP
+  votes: 297079
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 288558
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: IU
+  votes: 112339
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PAS
+  votes: 12213
+  name: PARTIU ASTURIANISTA
+  seats: 0
+- id: LVE
+  votes: 3575
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: UC
+  votes: 1709
+  name: UNION CENTRISTA
+  seats: 0
+- id: PCPE
+  votes: 813
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PRT
+  votes: 497
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 487
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0

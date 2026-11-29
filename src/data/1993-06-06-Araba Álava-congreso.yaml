@@ -1,0 +1,69 @@
+name: congresoAraba - Álava-1993-06-06
+call: congreso
+circumscription: Araba - Álava
+date: '1993-06-06'
+real: true
+seats: 4
+threshold_percent: 3
+census: 222152
+participation: 157879
+abstention: 64273
+nullvotes: 1203
+blankvotes: 2223
+candidatures:
+- id: PSOE
+  votes: 40860
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 30652
+  name: PARTIDO POPULAR
+  seats: 1
+- id: EAJ-PNV
+  votes: 26321
+  name: EUSKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: UA
+  votes: 16623
+  name: UNIDAD ALAVESA
+  seats: 0
+- id: HB
+  votes: 14702
+  name: HERRI BATASUNA
+  seats: 0
+- id: IU
+  votes: 10748
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EA-EUE
+  votes: 9036
+  name: COALICION EUSKO ALKARTASUNA-EUSKAL EZKERRA
+  seats: 0
+- id: CDS
+  votes: 1818
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 1775
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 1084
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 392
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PLN
+  votes: 204
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: NPS
+  votes: 127
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: POR
+  votes: 111
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0

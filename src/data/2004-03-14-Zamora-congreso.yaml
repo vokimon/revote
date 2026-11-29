@@ -1,0 +1,81 @@
+name: congresoZamora-2004-03-14
+call: congreso
+circumscription: Zamora
+date: '2004-03-14'
+real: true
+seats: 3
+threshold_percent: 3
+census: 182379
+participation: 135768
+abstention: 46611
+nullvotes: 1142
+blankvotes: 2525
+candidatures:
+- id: PP
+  votes: 71821
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 53757
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 3375
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPL
+  votes: 754
+  name: UNION DEL PUEBLO LEONES
+  seats: 0
+- id: ZU
+  votes: 754
+  name: ZAMORA UNIDA
+  seats: 0
+- id: PREPAL
+  votes: 578
+  name: SALAMANCA, ZAMORA, LEON PREPAL
+  seats: 0
+- id: CDS
+  votes: 194
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: CENB
+  votes: 190
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: UCL
+  votes: 140
+  name: UNION CENTRISTA LIBERAL
+  seats: 0
+- id: PFyV
+  votes: 122
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: TC-PNC
+  votes: 92
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: FE de las JONS
+  votes: 62
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FA
+  votes: 62
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: DN
+  votes: 55
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PCPE
+  votes: 55
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE
+  votes: 52
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 38
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

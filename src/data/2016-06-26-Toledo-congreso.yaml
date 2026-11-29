@@ -1,0 +1,57 @@
+name: congresoToledo-2016-06-26
+call: congreso
+circumscription: Toledo
+date: '2016-06-26'
+real: true
+seats: 6
+threshold_percent: 3
+census: 518206
+participation: 371866
+abstention: 146340
+nullvotes: 4363
+blankvotes: 1974
+candidatures:
+- id: PP
+  votes: 159521
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 97733
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 53994
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 47705
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 3386
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VOX
+  votes: 1013
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 695
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 564
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 334
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 330
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 254
+  name: LA FALANGE
+  seats: 0

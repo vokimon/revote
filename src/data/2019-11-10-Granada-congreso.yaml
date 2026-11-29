@@ -1,0 +1,69 @@
+name: congresoGranada-2019-11-10
+call: congreso
+circumscription: Granada
+date: '2019-11-10'
+real: true
+seats: 7
+threshold_percent: 3
+census: 755007
+participation: 490902
+abstention: 264105
+nullvotes: 8123
+blankvotes: 4528
+candidatures:
+- id: PSOE
+  votes: 160190
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 105192
+  name: PARTIDO POPULAR
+  seats: 2
+- id: VOX
+  votes: 99928
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU
+  votes: 59331
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: Cs
+  votes: 37772
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: MÁS PAÍS-EQUO
+  votes: 8629
+  name: MÁS PAÍS-EQUO
+  seats: 0
+- id: PACMA
+  votes: 4095
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 624
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: AxSÍ
+  votes: 619
+  name: ANDALUCÍA POR SÍ
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 545
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: Canda
+  votes: 520
+  name: CONVERGENCIA ANDALUZA
+  seats: 0
+- id: PCPE
+  votes: 371
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PCTE
+  votes: 322
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: IZAR
+  votes: 113
+  name: IZQUIERDA ANTICAPITALISTA REVOLUCIONARIA
+  seats: 0

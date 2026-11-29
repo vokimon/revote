@@ -1,0 +1,53 @@
+name: congresoCádiz-1996-03-03
+call: congreso
+circumscription: Cádiz
+date: '1996-03-03'
+real: true
+seats: 9
+threshold_percent: 3
+census: 847124
+participation: 620762
+abstention: 226362
+nullvotes: 5005
+blankvotes: 5126
+candidatures:
+- id: PSOE
+  votes: 270237
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 217795
+  name: PARTIDO POPULAR
+  seats: 4
+- id: IU
+  votes: 81116
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PA
+  votes: 37356
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PCPE
+  votes: 925
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: NA
+  votes: 905
+  name: NACION ANDALUZA
+  seats: 0
+- id: PRT
+  votes: 576
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: UC
+  votes: 574
+  name: UNION CENTRISTA
+  seats: 0
+- id: FEA
+  votes: 574
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: PH
+  votes: 573
+  name: PARTIDO HUMANISTA
+  seats: 0

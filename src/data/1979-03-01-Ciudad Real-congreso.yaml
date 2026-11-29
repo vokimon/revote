@@ -1,0 +1,53 @@
+name: congresoCiudad Real-1979-03-01
+call: congreso
+circumscription: Ciudad Real
+date: '1979-03-01'
+real: true
+seats: 5
+threshold_percent: 3
+census: 360747
+participation: 246203
+abstention: 114544
+nullvotes: 2352
+blankvotes: 453
+candidatures:
+- id: UCD
+  votes: 100896
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 95996
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PCE
+  votes: 19171
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CD
+  votes: 11659
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: UN
+  votes: 10004
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 2238
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: ORT
+  votes: 1296
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: FJONSA
+  votes: 910
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 840
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: PCARL
+  votes: 388
+  name: PARTIDO CARLISTA
+  seats: 0

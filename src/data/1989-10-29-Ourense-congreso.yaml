@@ -1,0 +1,85 @@
+name: congresoOurense-1989-10-29
+call: congreso
+circumscription: Ourense
+date: '1989-10-29'
+real: true
+seats: 5
+threshold_percent: 3
+census: 342152
+participation: 190415
+abstention: 151737
+nullvotes: 2099
+blankvotes: 1276
+candidatures:
+- id: PP
+  votes: 76707
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 66592
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CG
+  votes: 14578
+  name: COALICION GALEGA
+  seats: 0
+- id: CDS
+  votes: 10486
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: BNG
+  votes: 4921
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: PNG-PG
+  votes: 3764
+  name: PARTIDO NACIONALISTA GALEGO-PARTIDO GALEGUISTA
+  seats: 0
+- id: IU
+  votes: 3691
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PSG-EG
+  votes: 2455
+  name: PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA
+  seats: 0
+- id: LV-LV
+  votes: 974
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 805
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: FPG
+  votes: 577
+  name: FRENTE POPULAR GALEGA
+  seats: 0
+- id: PST
+  votes: 551
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 238
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PCPE
+  votes: 166
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 155
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PORE
+  votes: 136
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 129
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PAS
+  votes: 115
+  name: PARTIU ASTURIANISTA
+  seats: 0

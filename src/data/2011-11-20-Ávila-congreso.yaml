@@ -1,0 +1,61 @@
+name: congresoÁvila-2011-11-20
+call: congreso
+circumscription: Ávila
+date: '2011-11-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 142578
+participation: 107457
+abstention: 35121
+nullvotes: 1481
+blankvotes: 1233
+candidatures:
+- id: PP
+  votes: 65600
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 24278
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: UPyD
+  votes: 8217
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: IU-LV
+  votes: 4803
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: EQUO
+  votes: 725
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 275
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: FE de las JONS
+  votes: 233
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: RPS
+  votes: 200
+  name: REPUBLICANOS
+  seats: 0
+- id: HARTOS.ORG
+  votes: 174
+  name: HARTOS.ORG
+  seats: 0
+- id: PUM+J
+  votes: 105
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PFyV
+  votes: 83
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: UCE
+  votes: 50
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

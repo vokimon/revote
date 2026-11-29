@@ -1,0 +1,81 @@
+name: congresoLas Palmas-2004-03-14
+call: congreso
+circumscription: Las Palmas
+date: '2004-03-14'
+real: true
+seats: 8
+threshold_percent: 3
+census: 736157
+participation: 498492
+abstention: 237665
+nullvotes: 3355
+blankvotes: 6049
+candidatures:
+- id: PP
+  votes: 208995
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 167926
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: CC
+  votes: 89420
+  name: COALICION CANARIA
+  seats: 1
+- id: IU
+  votes: 9876
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV-GV
+  votes: 6301
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: APCa
+  votes: 1204
+  name: ALTERNATIVA POPULAR CANARIA
+  seats: 0
+- id: PCPE
+  votes: 1044
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AxGC
+  votes: 957
+  name: ALTERNATIVA POR GRAN CANARIA
+  seats: 0
+- id: CDS
+  votes: 788
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PH
+  votes: 554
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AMAGA
+  votes: 468
+  name: ALTERNATIVA MAGA NACIONALISTA
+  seats: 0
+- id: IR
+  votes: 337
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: DN
+  votes: 307
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 288
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FA
+  votes: 248
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: FE
+  votes: 220
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 155
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

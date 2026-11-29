@@ -1,0 +1,37 @@
+name: congresoCeuta-1996-03-03
+call: congreso
+circumscription: Ceuta
+date: '1996-03-03'
+real: true
+seats: 1
+threshold_percent: 3
+census: 51298
+participation: 32732
+abstention: 18566
+nullvotes: 242
+blankvotes: 395
+candidatures:
+- id: PP
+  votes: 17288
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 11627
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PSPC
+  votes: 2365
+  name: PARTIDO SOCIALISTA DEL PUEBLO DE CEUTA
+  seats: 0
+- id: IU
+  votes: 718
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PRT
+  votes: 56
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: PH
+  votes: 41
+  name: PARTIDO HUMANISTA
+  seats: 0

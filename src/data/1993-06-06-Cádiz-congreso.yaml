@@ -1,0 +1,77 @@
+name: congresoCádiz-1993-06-06
+call: congreso
+circumscription: Cádiz
+date: '1993-06-06'
+real: true
+seats: 9
+threshold_percent: 3
+census: 798522
+participation: 565214
+abstention: 233308
+nullvotes: 3415
+blankvotes: 3054
+candidatures:
+- id: PSOE
+  votes: 280715
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: PP
+  votes: 155785
+  name: PARTIDO POPULAR
+  seats: 3
+- id: IU
+  votes: 61604
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PAP
+  votes: 27225
+  name: PARTIDO ANDALUZ DE PROGRESO
+  seats: 0
+- id: PA
+  votes: 15786
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: CDS
+  votes: 4287
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 3518
+  name: LOS VERDES
+  seats: 0
+- id: ARM-ADE
+  votes: 2732
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: GIL
+  votes: 2455
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: LE
+  votes: 1620
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 1250
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCPE
+  votes: 740
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 345
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PLN
+  votes: 279
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: NPS
+  votes: 215
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PH
+  votes: 189
+  name: PARTIDO HUMANISTA
+  seats: 0

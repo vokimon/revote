@@ -1,0 +1,97 @@
+name: congresoNavarra-2008-03-09
+call: congreso
+circumscription: Navarra
+date: '2008-03-09'
+real: true
+seats: 5
+threshold_percent: 3
+census: 474058
+participation: 341590
+abstention: 132468
+nullvotes: 2360
+blankvotes: 5001
+candidatures:
+- id: P.P.
+  votes: 133059
+  name: PARTIDO POPULAR
+  seats: 2
+- id: P.S.O.E.
+  votes: 117920
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: NA-BAI
+  votes: 62398
+  name: NAFARROA BAI
+  seats: 1
+- id: I.U.
+  votes: 11098
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 2608
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RCN-NOK
+  votes: 2288
+  name: REPRESENTACION CANNABICA NAVARRA
+  seats: 0
+- id: LV-GV
+  votes: 1252
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 560
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: PACMA
+  votes: 530
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.S.D.
+  votes: 478
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: SAIn
+  votes: 360
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: P.C.
+  votes: 324
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: PFyV
+  votes: 239
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: C's
+  votes: 218
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: P.C.P.E.
+  votes: 213
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 188
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: D.N.
+  votes: 137
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE de las JONS
+  votes: 128
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: E-2000
+  votes: 91
+  name: ESPAÑA 2000
+  seats: 0
+- id: AES
+  votes: 90
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: F.A.
+  votes: 50
+  name: FALANGE AUTENTICA
+  seats: 0

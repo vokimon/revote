@@ -1,0 +1,41 @@
+name: congresoZamora-1977-06-15
+call: congreso
+circumscription: Zamora
+date: '1977-06-15'
+real: true
+seats: 4
+threshold_percent: 3
+census: 164706
+participation: 133390
+abstention: 31316
+nullvotes: 3256
+blankvotes: 600
+candidatures:
+- id: UCD
+  votes: 60626
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: AP
+  votes: 30677
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: PSOE
+  votes: 26225
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: FDC-EDC
+  votes: 5110
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: PCE
+  votes: 2783
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSP-US
+  votes: 2597
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: ASDCI
+  votes: 1516
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0

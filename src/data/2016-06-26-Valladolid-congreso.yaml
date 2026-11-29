@@ -1,0 +1,69 @@
+name: congresoValladolid-2016-06-26
+call: congreso
+circumscription: Valladolid
+date: '2016-06-26'
+real: true
+seats: 5
+threshold_percent: 3
+census: 433056
+participation: 319280
+abstention: 113776
+nullvotes: 3512
+blankvotes: 2234
+candidatures:
+- id: PP
+  votes: 132026
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 71780
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 51637
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 49283
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: CCD-CI
+  votes: 2672
+  name: CIUDADANOS DE CENTRO DEMOCRÁTICO-CANDIDATURA INDEPENDIENTE
+  seats: 0
+- id: PACMA
+  votes: 2225
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VOX
+  votes: 1078
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 1068
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 524
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: FE de las JONS
+  votes: 454
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PCPE
+  votes: 316
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 210
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0
+- id: P-LIB
+  votes: 146
+  name: PARTIDO LIBERTARIO
+  seats: 0
+- id: ALCD
+  votes: 115
+  name: ALIANZA DE CENTRO DEMOCRÁTICO
+  seats: 0

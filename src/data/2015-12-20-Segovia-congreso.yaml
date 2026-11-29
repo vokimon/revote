@@ -1,0 +1,53 @@
+name: congresoSegovia-2015-12-20
+call: congreso
+circumscription: Segovia
+date: '2015-12-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 121440
+participation: 93139
+abstention: 28301
+nullvotes: 1303
+blankvotes: 903
+candidatures:
+- id: PP
+  votes: 36182
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 19769
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C's
+  votes: 15665
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS
+  votes: 13144
+  name: PODEMOS
+  seats: 0
+- id: IU-UPeC
+  votes: 3742
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: UPYD
+  votes: 1274
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PACMA
+  votes: 517
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CE
+  votes: 227
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: FE de las J
+  votes: 223
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PCPE
+  votes: 190
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

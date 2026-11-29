@@ -1,0 +1,93 @@
+name: congresoCáceres-2008-03-09
+call: congreso
+circumscription: Cáceres
+date: '2008-03-09'
+real: true
+seats: 4
+threshold_percent: 3
+census: 349247
+participation: 274065
+abstention: 75182
+nullvotes: 2100
+blankvotes: 2245
+candidatures:
+- id: P.S.O.E.
+  votes: 142003
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: P.P.
+  votes: 113819
+  name: PARTIDO POPULAR
+  seats: 2
+- id: I.U.
+  votes: 7409
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 2073
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EXTREMADURA UNIDA
+  votes: 1317
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: VERDES
+  votes: 911
+  name: LOS VERDES
+  seats: 0
+- id: P.S.D.
+  votes: 427
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: PACMA
+  votes: 371
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C's
+  votes: 233
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: CENB
+  votes: 225
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PUM+J
+  votes: 215
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.C.P.E.
+  votes: 188
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 100
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: D.N.
+  votes: 97
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PFyV
+  votes: 82
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 78
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: F.A.
+  votes: 67
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: A.u.N.
+  votes: 51
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: AES
+  votes: 28
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: C.T.C.
+  votes: 26
+  name: COMUNION TRADICIONALISTA CARLISTA
+  seats: 0

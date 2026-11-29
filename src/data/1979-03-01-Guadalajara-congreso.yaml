@@ -1,0 +1,61 @@
+name: congresoGuadalajara-1979-03-01
+call: congreso
+circumscription: Guadalajara
+date: '1979-03-01'
+real: true
+seats: 3
+threshold_percent: 3
+census: 108095
+participation: 78357
+abstention: 29738
+nullvotes: 899
+blankvotes: 286
+candidatures:
+- id: UCD
+  votes: 36361
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 18155
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CD
+  votes: 8416
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PCE
+  votes: 6699
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 5131
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PSOE-H
+  votes: 666
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: ORT
+  votes: 513
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: OCEBR-UCE
+  votes: 421
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: PTE
+  votes: 301
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: FEA
+  votes: 246
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: FJONSA
+  votes: 156
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: MC-OIC
+  votes: 107
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0

@@ -1,0 +1,61 @@
+name: congresoAlmería-2016-06-26
+call: congreso
+circumscription: Almería
+date: '2016-06-26'
+real: true
+seats: 6
+threshold_percent: 3
+census: 491496
+participation: 308989
+abstention: 182507
+nullvotes: 2315
+blankvotes: 2213
+candidatures:
+- id: PP
+  votes: 131801
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 84988
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: C's
+  votes: 41897
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 40578
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 2689
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 684
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 435
+  name: VOX
+  seats: 0
+- id: EB
+  votes: 347
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 334
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: FE de las JONS
+  votes: 323
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PCPE
+  votes: 280
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: IZAR
+  votes: 105
+  name: IZQUIERDA ANTICAPITALISTA REVOLUCIONARIA
+  seats: 0

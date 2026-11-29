@@ -1,0 +1,69 @@
+name: congresoHuelva-1993-06-06
+call: congreso
+circumscription: Huelva
+date: '1993-06-06'
+real: true
+seats: 5
+threshold_percent: 3
+census: 340805
+participation: 248682
+abstention: 92123
+nullvotes: 841
+blankvotes: 1185
+candidatures:
+- id: PSOE
+  votes: 138445
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 72640
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 22439
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PA
+  votes: 7454
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: CDS
+  votes: 2093
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PAP
+  votes: 1304
+  name: PARTIDO ANDALUZ DE PROGRESO
+  seats: 0
+- id: VERDES
+  votes: 1161
+  name: LOS VERDES
+  seats: 0
+- id: GIL
+  votes: 676
+  name: GRUPO INDEPENDIENTE LIBERAL
+  seats: 0
+- id: LE
+  votes: 538
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 392
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PCPE
+  votes: 290
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 109
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PLN
+  votes: 90
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 58
+  name: PARTIDO HUMANISTA
+  seats: 0

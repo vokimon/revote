@@ -1,0 +1,73 @@
+name: congresoPalencia-1979-03-01
+call: congreso
+circumscription: Palencia
+date: '1979-03-01'
+real: true
+seats: 3
+threshold_percent: 3
+census: 141783
+participation: 100877
+abstention: 40906
+nullvotes: 1587
+blankvotes: 648
+candidatures:
+- id: UCD
+  votes: 51069
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 25888
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CD
+  votes: 9351
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PCE
+  votes: 4517
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UN
+  votes: 3746
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PTE
+  votes: 1033
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: PCT
+  votes: 571
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: POC
+  votes: 493
+  name: PARTIDO OBRERO Y CAMPESINO
+  seats: 0
+- id: PRE
+  votes: 466
+  name: PARTIDO RURALISTA ESPAÑOL
+  seats: 0
+- id: FJONSA
+  votes: 367
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: ORT
+  votes: 325
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: MC-OIC
+  votes: 302
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 244
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: PCARL
+  votes: 153
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: PPROV
+  votes: 117
+  name: PARTIDO PROVERISTA
+  seats: 0

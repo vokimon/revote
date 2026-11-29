@@ -1,0 +1,61 @@
+name: congresoMurcia-2019-04-28
+call: congreso
+circumscription: Murcia
+date: '2019-04-28'
+real: true
+seats: 10
+threshold_percent: 3
+census: 1057296
+participation: 777423
+abstention: 279873
+nullvotes: 8339
+blankvotes: 4771
+candidatures:
+- id: PSOE
+  votes: 190540
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 180163
+  name: PARTIDO POPULAR
+  seats: 2
+- id: Cs
+  votes: 150289
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 2
+- id: VOX
+  votes: 143234
+  name: VOX
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 80053
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: PACMA
+  votes: 10611
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: SOMOS REGIÓN
+  votes: 4976
+  name: SOMOS REGIÓN
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 1406
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCOE
+  votes: 1162
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: IZQP
+  votes: 712
+  name: IZQUIERDA EN POSITIVO
+  seats: 0
+- id: PCPE
+  votes: 663
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: DPL
+  votes: 504
+  name: DEMOCRACIA PLURAL
+  seats: 0

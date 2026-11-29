@@ -1,0 +1,61 @@
+name: congresoAlbacete-1989-10-29
+call: congreso
+circumscription: Albacete
+date: '1989-10-29'
+real: true
+seats: 4
+threshold_percent: 3
+census: 258855
+participation: 198409
+abstention: 60446
+nullvotes: 1236
+blankvotes: 1322
+candidatures:
+- id: PSOE
+  votes: 97904
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 60664
+  name: PARTIDO POPULAR
+  seats: 1
+- id: IU
+  votes: 16580
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 14651
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: LV-LV
+  votes: 1336
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 1242
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: LVE
+  votes: 891
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PTE-UC
+  votes: 830
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: PST
+  votes: 729
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCPE
+  votes: 557
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 270
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 197
+  name: PARTIDO HUMANISTA
+  seats: 0

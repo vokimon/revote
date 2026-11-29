@@ -1,0 +1,105 @@
+name: congresoZaragoza-2008-03-09
+call: congreso
+circumscription: Zaragoza
+date: '2008-03-09'
+real: true
+seats: 7
+threshold_percent: 3
+census: 725943
+participation: 551149
+abstention: 174794
+nullvotes: 2710
+blankvotes: 6917
+candidatures:
+- id: P.S.O.E.
+  votes: 254479
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: P.P.
+  votes: 199934
+  name: PARTIDO POPULAR
+  seats: 3
+- id: CHA
+  votes: 32281
+  name: CHUNTA ARAGONESISTA
+  seats: 0
+- id: PAR
+  votes: 25949
+  name: PARTIDO ARAGONES
+  seats: 0
+- id: I.U.
+  votes: 15731
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 6621
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LV-GV
+  votes: 1758
+  name: LOS VERDES-GRUPO VERDE
+  seats: 0
+- id: PACMA
+  votes: 958
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C's
+  votes: 755
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: pCUA
+  votes: 380
+  name: PARTIDO CIUDADANOS UNIDOS DE ARAGON
+  seats: 0
+- id: CENB
+  votes: 376
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PUM+J
+  votes: 372
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: D.N.
+  votes: 323
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: P.S.D.
+  votes: 286
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: PFyV
+  votes: 262
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: FE de las JONS
+  votes: 236
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: P.C.P.E.
+  votes: 200
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: F.A.
+  votes: 135
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: A.u.N.
+  votes: 133
+  name: ALIANZA NACIONAL
+  seats: 0
+- id: FRENTE
+  votes: 113
+  name: FRENTE ESPAÑOL
+  seats: 0
+- id: PH
+  votes: 91
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AES
+  votes: 76
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: E-2000
+  votes: 73
+  name: ESPAÑA 2000
+  seats: 0

@@ -1,0 +1,89 @@
+name: congresoGirona-1989-10-29
+call: congreso
+circumscription: Girona
+date: '1989-10-29'
+real: true
+seats: 5
+threshold_percent: 3
+census: 385682
+participation: 259411
+abstention: 126271
+nullvotes: 1654
+blankvotes: 1986
+candidatures:
+- id: CIU
+  votes: 120849
+  name: CONVERGENCIA I UNIO
+  seats: 3
+- id: PSOE
+  votes: 74469
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 20468
+  name: PARTIDO POPULAR
+  seats: 0
+- id: IU
+  votes: 10089
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: ERC
+  votes: 8806
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: CDS
+  votes: 7726
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 3197
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: AV-MEC
+  votes: 3188
+  name: ALTERNATIVA VERDA-MOVIMENT ECOLOG. DE CATALUNYA
+  seats: 0
+- id: LVE
+  votes: 2097
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 1401
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCPE
+  votes: 1261
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PTE-UC
+  votes: 740
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: CSD
+  votes: 418
+  name: COALICION SOCIALDEMOCRATA
+  seats: 0
+- id: PORE
+  votes: 258
+  name: PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA
+  seats: 0
+- id: AR
+  votes: 227
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: FE-JONS
+  votes: 197
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PED
+  votes: 154
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0
+- id: PH
+  votes: 140
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: ENV-URV
+  votes: 86
+  name: ESQUERRA NACIONALISTA VALENCIANA - URV
+  seats: 0

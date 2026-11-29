@@ -1,0 +1,105 @@
+name: congresoSegovia-2008-03-09
+call: congreso
+circumscription: Segovia
+date: '2008-03-09'
+real: true
+seats: 3
+threshold_percent: 3
+census: 124226
+participation: 100759
+abstention: 23467
+nullvotes: 822
+blankvotes: 1292
+candidatures:
+- id: P.P.
+  votes: 53399
+  name: PARTIDO POPULAR
+  seats: 2
+- id: P.S.O.E.
+  votes: 39023
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: I.U.
+  votes: 2657
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 1631
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 560
+  name: LOS VERDES
+  seats: 0
+- id: TC
+  votes: 329
+  name: TIERRA COMUNERA
+  seats: 0
+- id: PACMA
+  votes: 140
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C's
+  votes: 99
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PUM+J
+  votes: 98
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: ABLA
+  votes: 97
+  name: ALTERNATIVA EN BLANCO
+  seats: 0
+- id: P.S.D.
+  votes: 94
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: CENB
+  votes: 89
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: D.N.
+  votes: 87
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 78
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 67
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PFyV
+  votes: 42
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: Centristas PCTR
+  votes: 34
+  name: PARTIDO CENTRISTAS
+  seats: 0
+- id: F.A.
+  votes: 29
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: AES
+  votes: 25
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: PH
+  votes: 22
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FRENTE
+  votes: 20
+  name: FRENTE ESPAÑOL
+  seats: 0
+- id: E-2000
+  votes: 16
+  name: ESPAÑA 2000
+  seats: 0
+- id: C.T.C.
+  votes: 9
+  name: COMUNION TRADICIONALISTA CARLISTA
+  seats: 0

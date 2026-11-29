@@ -1,0 +1,49 @@
+name: congresoCáceres-2019-04-28
+call: congreso
+circumscription: Cáceres
+date: '2019-04-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 345155
+participation: 253058
+abstention: 92097
+nullvotes: 4326
+blankvotes: 1770
+candidatures:
+- id: PSOE
+  votes: 93016
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 57195
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 42452
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 25903
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 24292
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 1724
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C.Ex-C.R.Ex-P.R.Ex
+  votes: 1230
+  name: EXTREMEÑOS PREX CREX
+  seats: 0
+- id: PACT
+  votes: 743
+  name: ACTÚA
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 407
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

@@ -1,0 +1,85 @@
+name: congresoToledo-2004-03-14
+call: congreso
+circumscription: Toledo
+date: '2004-03-14'
+real: true
+seats: 5
+threshold_percent: 3
+census: 450322
+participation: 364046
+abstention: 86276
+nullvotes: 3142
+blankvotes: 4998
+candidatures:
+- id: PP
+  votes: 171325
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 167807
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 12707
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PFyV
+  votes: 725
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: CDS
+  votes: 557
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: CENB
+  votes: 530
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PH
+  votes: 322
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: TC-PNC
+  votes: 284
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PMAR
+  votes: 273
+  name: PARTIDO DEL MUTUO APOYO ROMANTICO
+  seats: 0
+- id: PCPE
+  votes: 208
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 193
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: FE
+  votes: 165
+  name: LA FALANGE
+  seats: 0
+- id: IR
+  votes: 163
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: DN
+  votes: 159
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: POSI
+  votes: 152
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PADE
+  votes: 134
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: FA
+  votes: 114
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: MSR
+  votes: 88
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

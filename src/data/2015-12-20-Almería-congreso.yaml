@@ -1,0 +1,65 @@
+name: congresoAlmería-2015-12-20
+call: congreso
+circumscription: Almería
+date: '2015-12-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 490192
+participation: 312315
+abstention: 177877
+nullvotes: 2419
+blankvotes: 2211
+candidatures:
+- id: PP
+  votes: 117635
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 89434
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: C's
+  votes: 44494
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PODEMOS
+  votes: 39780
+  name: PODEMOS
+  seats: 1
+- id: IU-UPeC
+  votes: 10828
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 2126
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 1532
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 558
+  name: VOX
+  seats: 0
+- id: FE de las J
+  votes: 343
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PCPE
+  votes: 318
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CE
+  votes: 297
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 176
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: DN
+  votes: 164
+  name: DEMOCRACIA NACIONAL
+  seats: 0

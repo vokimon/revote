@@ -1,0 +1,61 @@
+name: congresoBizkaia-1982-10-28
+call: congreso
+circumscription: Bizkaia
+date: '1982-10-28'
+real: true
+seats: 10
+threshold_percent: 3
+census: 854204
+participation: 679298
+abstention: 174906
+nullvotes: 14728
+blankvotes: 3318
+candidatures:
+- id: EAJ-PNV
+  votes: 221801
+  name: PARTIDO NACIONALISTA VASCO-EUZKO ALDERDI JELTZALEA
+  seats: 4
+- id: PSOE
+  votes: 196974
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: HB
+  votes: 87100
+  name: AGRUPACION ELECTORES HERRI BATASUNA
+  seats: 1
+- id: AP-PDP
+  votes: 79866
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: EE
+  votes: 43591
+  name: EUSKADIKO EZKERRA - IZQUIERDA PARA EL SOCIALISMO
+  seats: 0
+- id: PCE
+  votes: 14537
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CDS
+  votes: 9815
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PST
+  votes: 3815
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 1289
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: UCE
+  votes: 1225
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CUC
+  votes: 761
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: PCE (M-L)
+  votes: 478
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0

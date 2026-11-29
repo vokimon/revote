@@ -1,0 +1,45 @@
+name: congresoCeuta-2023-07-23
+call: congreso
+circumscription: Ceuta
+date: '2023-07-23'
+real: true
+seats: 1
+threshold_percent: 3
+census: 63310
+participation: 33674
+abstention: 29636
+nullvotes: 353
+blankvotes: 328
+candidatures:
+- id: PP
+  votes: 12918
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 11332
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: VOX
+  votes: 7752
+  name: VOX
+  seats: 0
+- id: SUMAR
+  votes: 821
+  name: SUMAR
+  seats: 0
+- id: FO
+  votes: 53
+  name: FRENTE OBRERO
+  seats: 0
+- id: LB
+  votes: 53
+  name: LIBRES
+  seats: 0
+- id: RECORTES CERO
+  votes: 33
+  name: RECORTES CERO
+  seats: 0
+- id: PUM+J
+  votes: 31
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

@@ -1,0 +1,57 @@
+name: congresoIlles Balears-2011-11-20
+call: congreso
+circumscription: Illes Balears
+date: '2011-11-20'
+real: true
+seats: 8
+threshold_percent: 3
+census: 730740
+participation: 445488
+abstention: 285252
+nullvotes: 7216
+blankvotes: 7941
+candidatures:
+- id: PP
+  votes: 217327
+  name: PARTIDO POPULAR
+  seats: 5
+- id: PSOE
+  votes: 126512
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: EQUO
+  votes: 31417
+  name: EQUO
+  seats: 0
+- id: IU-LV
+  votes: 21668
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 18525
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: ESQUERRA
+  votes: 4681
+  name: ESQUERRA REPUBLICANA
+  seats: 0
+- id: Eb
+  votes: 4271
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PACMA
+  votes: 3641
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 1093
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PFyV
+  votes: 746
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: UCE
+  votes: 450
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

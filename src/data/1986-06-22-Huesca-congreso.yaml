@@ -1,0 +1,61 @@
+name: congresoHuesca-1986-06-22
+call: congreso
+circumscription: Huesca
+date: '1986-06-22'
+real: true
+seats: 3
+threshold_percent: 3
+census: 176231
+participation: 123602
+abstention: 52629
+nullvotes: 2826
+blankvotes: 991
+candidatures:
+- id: PSOE
+  votes: 53764
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP-PL
+  votes: 30289
+  name: COALICION POPULAR
+  seats: 1
+- id: CDS
+  votes: 15446
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PAR
+  votes: 11786
+  name: PARTIDO ARAGONES REGIONALISTA
+  seats: 0
+- id: IU
+  votes: 3978
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 1914
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 1043
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 486
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: POSI
+  votes: 380
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UCE
+  votes: 353
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UPR
+  votes: 241
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: PCC
+  votes: 105
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

@@ -1,0 +1,57 @@
+name: congresoNavarra-2011-11-20
+call: congreso
+circumscription: Navarra
+date: '2011-11-20'
+real: true
+seats: 5
+threshold_percent: 3
+census: 488211
+participation: 336440
+abstention: 151771
+nullvotes: 5355
+blankvotes: 6707
+candidatures:
+- id: PP
+  votes: 126516
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 72892
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: AMAIUR
+  votes: 49208
+  name: AMAIUR
+  seats: 1
+- id: GBAI
+  votes: 42415
+  name: GEROA BAI
+  seats: 1
+- id: IU-LV
+  votes: 18251
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 6829
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 3656
+  name: EQUO
+  seats: 0
+- id: PIRATA
+  votes: 1804
+  name: PARTIDO PIRATA
+  seats: 0
+- id: PUM+J
+  votes: 1393
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: SAIn
+  votes: 1061
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: UCE
+  votes: 353
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

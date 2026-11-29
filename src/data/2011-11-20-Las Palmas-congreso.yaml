@@ -1,0 +1,69 @@
+name: congresoLas Palmas-2011-11-20
+call: congreso
+circumscription: Las Palmas
+date: '2011-11-20'
+real: true
+seats: 8
+threshold_percent: 3
+census: 794522
+participation: 480603
+abstention: 313919
+nullvotes: 8515
+blankvotes: 6990
+candidatures:
+- id: PP
+  votes: 240897
+  name: PARTIDO POPULAR
+  seats: 5
+- id: PSOE
+  votes: 123486
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CC-NC-PNC
+  votes: 53329
+  name: COALICIÓN CANARIA-NUEVA CANARIAS
+  seats: 1
+- id: IU-LV
+  votes: 19971
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 13208
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 5414
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 2012
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 1460
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 1288
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: UNIDAD DEL PUEBLO
+  votes: 1138
+  name: UNIDAD DEL PUEBLO
+  seats: 0
+- id: PH
+  votes: 1051
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: ANC
+  votes: 987
+  name: ALTERNATIVA NACIONALISTA CANARIA
+  seats: 0
+- id: UCE
+  votes: 541
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 316
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0

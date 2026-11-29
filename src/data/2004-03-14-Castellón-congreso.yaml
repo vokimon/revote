@@ -1,0 +1,89 @@
+name: congresoCastellón-2004-03-14
+call: congreso
+circumscription: Castellón
+date: '2004-03-14'
+real: true
+seats: 5
+threshold_percent: 3
+census: 401559
+participation: 314877
+abstention: 86682
+nullvotes: 2703
+blankvotes: 5025
+candidatures:
+- id: PP
+  votes: 142462
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 139236
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 10322
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: BLOC-EV
+  votes: 6325
+  name: BLOC NACIONALISTA VALENCIA-ESQUERRA VERDA
+  seats: 0
+- id: ERC
+  votes: 2210
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: LV-E
+  votes: 2153
+  name: LOS VERDES-ECOPACIFISTAS
+  seats: 0
+- id: CENB
+  votes: 881
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 752
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 694
+  name: ESPAÑA 2000
+  seats: 0
+- id: PFyV
+  votes: 390
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 282
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: POSI
+  votes: 266
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PCPE
+  votes: 255
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 211
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: DN
+  votes: 205
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FA
+  votes: 172
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: PRF
+  votes: 152
+  name: PARTIDO REPUBLICANO
+  seats: 0
+- id: FE
+  votes: 121
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 60
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

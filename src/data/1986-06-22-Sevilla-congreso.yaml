@@ -1,0 +1,77 @@
+name: congresoSevilla-1986-06-22
+call: congreso
+circumscription: Sevilla
+date: '1986-06-22'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1101382
+participation: 810590
+abstention: 290792
+nullvotes: 10407
+blankvotes: 3077
+candidatures:
+- id: PSOE
+  votes: 473743
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 8
+- id: AP-PDP-PL
+  votes: 169409
+  name: COALICION POPULAR
+  seats: 3
+- id: IU
+  votes: 66034
+  name: COALICION IZQUIERDA UNIDA
+  seats: 1
+- id: PA
+  votes: 32515
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: CDS
+  votes: 29033
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: MUC
+  votes: 11020
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PRD
+  votes: 4428
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: PST
+  votes: 2565
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: AV
+  votes: 2224
+  name: LISTA ALTERNATIVA VERDE
+  seats: 0
+- id: PSPA
+  votes: 1760
+  name: PARTIDO SOCIALISTA DEL PUEBLO ANDALUZ
+  seats: 0
+- id: VERDE
+  votes: 1208
+  name: VERTICE ESPAÑOL REIVINDICACION DESARROLL ECOLOGICO
+  seats: 0
+- id: FE-JONS
+  votes: 988
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UCE
+  votes: 841
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UPR
+  votes: 512
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: CUN
+  votes: 448
+  name: COALICION DE UNIDAD NACIONAL
+  seats: 0
+- id: POSI
+  votes: 378
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0

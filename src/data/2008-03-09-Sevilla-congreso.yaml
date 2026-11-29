@@ -1,0 +1,89 @@
+name: congresoSevilla-2008-03-09
+call: congreso
+circumscription: Sevilla
+date: '2008-03-09'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1469076
+participation: 1084712
+abstention: 384364
+nullvotes: 6170
+blankvotes: 12019
+candidatures:
+- id: P.S.O.E.
+  votes: 626558
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 8
+- id: P.P.
+  votes: 339644
+  name: PARTIDO POPULAR
+  seats: 4
+- id: I.U.
+  votes: 58091
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CA
+  votes: 18206
+  name: COALICION ANDALUCISTA
+  seats: 0
+- id: UPyD
+  votes: 13467
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 3065
+  name: LOS VERDES
+  seats: 0
+- id: PACMA
+  votes: 1517
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.O.S.I.
+  votes: 1058
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PUM+J
+  votes: 807
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: C's
+  votes: 682
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: SAIn
+  votes: 612
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: P.C.P.E.
+  votes: 533
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 414
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 393
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PFyV
+  votes: 365
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: AMD
+  votes: 356
+  name: ALTERNATIVA MOTOR Y DEPORTES
+  seats: 0
+- id: AES
+  votes: 287
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: D.N.
+  votes: 279
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: F.A.
+  votes: 189
+  name: FALANGE AUTENTICA
+  seats: 0

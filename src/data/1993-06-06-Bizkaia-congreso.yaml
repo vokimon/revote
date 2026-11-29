@@ -1,0 +1,77 @@
+name: congresoBizkaia-1993-06-06
+call: congreso
+circumscription: Bizkaia
+date: '1993-06-06'
+real: true
+seats: 9
+threshold_percent: 3
+census: 947771
+participation: 673686
+abstention: 274085
+nullvotes: 5495
+blankvotes: 8060
+candidatures:
+- id: EAJ-PNV
+  votes: 197392
+  name: EUSKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 3
+- id: PSOE
+  votes: 166172
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 102172
+  name: PARTIDO POPULAR
+  seats: 2
+- id: HB
+  votes: 83644
+  name: HERRI BATASUNA
+  seats: 1
+- id: IU
+  votes: 47091
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EA-EUE
+  votes: 42175
+  name: COALICION EUSKO ALKARTASUNA-EUSKAL EZKERRA
+  seats: 0
+- id: VERDES
+  votes: 6769
+  name: LOS VERDES
+  seats: 0
+- id: CDS
+  votes: 5285
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: LE
+  votes: 3215
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 3053
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: ARM-ADE
+  votes: 1359
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PITRCG
+  votes: 408
+  name: PART. POLITICO INDEPENDIENTE TOLERANTE REFERENDATA
+  seats: 0
+- id: POR
+  votes: 405
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: PLN
+  votes: 387
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 353
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: NPS
+  votes: 251
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

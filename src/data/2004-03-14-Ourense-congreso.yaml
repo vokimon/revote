@@ -1,0 +1,73 @@
+name: congresoOurense-2004-03-14
+call: congreso
+circumscription: Ourense
+date: '2004-03-14'
+real: true
+seats: 4
+threshold_percent: 3
+census: 355008
+participation: 241498
+abstention: 113510
+nullvotes: 1545
+blankvotes: 2559
+candidatures:
+- id: PP
+  votes: 132631
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 74636
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: BNG
+  votes: 26153
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU
+  votes: 2055
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CG
+  votes: 586
+  name: COALICION GALEGA
+  seats: 0
+- id: CDS
+  votes: 233
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: AU.TO.NO.MO
+  votes: 231
+  name: PARTIDO DE LOS AUTONOMOS Y PROFESIONALES
+  seats: 0
+- id: PH
+  votes: 215
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: FPG
+  votes: 195
+  name: FRENTE POPULAR GALEGA
+  seats: 0
+- id: PADE
+  votes: 91
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: IR
+  votes: 87
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: FE de las JONS
+  votes: 83
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: DN
+  votes: 75
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FE
+  votes: 70
+  name: LA FALANGE
+  seats: 0
+- id: MSR
+  votes: 53
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

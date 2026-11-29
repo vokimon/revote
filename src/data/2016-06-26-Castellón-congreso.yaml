@@ -1,0 +1,61 @@
+name: congresoCastellón-2016-06-26
+call: congreso
+circumscription: Castellón
+date: '2016-06-26'
+real: true
+seats: 5
+threshold_percent: 3
+census: 416491
+participation: 302324
+abstention: 114167
+nullvotes: 3120
+blankvotes: 2069
+candidatures:
+- id: PP
+  votes: 106746
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS-COMPROMÍS-EUPV
+  votes: 72281
+  name: 'COMPROMÍS-PODEMOS-EUPV: A LA VALENCIANA'
+  seats: 1
+- id: PSOE
+  votes: 66062
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C's
+  votes: 44121
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PACMA
+  votes: 2985
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: CCD
+  votes: 1712
+  name: CIUDADANOS DE CENTRO DEMOCRÁTICO
+  seats: 0
+- id: VOX
+  votes: 711
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 662
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 561
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: FE de las JONS
+  votes: 476
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: SOMVAL
+  votes: 415
+  name: SOM VALENCIANS
+  seats: 0
+- id: PCPE
+  votes: 403
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

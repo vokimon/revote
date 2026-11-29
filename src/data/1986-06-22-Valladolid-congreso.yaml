@@ -1,0 +1,65 @@
+name: congresoValladolid-1986-06-22
+call: congreso
+circumscription: Valladolid
+date: '1986-06-22'
+real: true
+seats: 5
+threshold_percent: 3
+census: 383364
+participation: 282458
+abstention: 100906
+nullvotes: 5292
+blankvotes: 2395
+candidatures:
+- id: PSOE
+  votes: 115617
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP-PL
+  votes: 88500
+  name: COALICION POPULAR
+  seats: 2
+- id: CDS
+  votes: 47042
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: IU
+  votes: 8280
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: MUC
+  votes: 6372
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PRD
+  votes: 3404
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: PST
+  votes: 1376
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FE-JONS
+  votes: 1080
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PANCAL
+  votes: 1047
+  name: PARTIDO NACIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: UCE
+  votes: 726
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UPR
+  votes: 526
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: POSI
+  votes: 514
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PCC
+  votes: 287
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

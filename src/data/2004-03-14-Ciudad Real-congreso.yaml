@@ -1,0 +1,77 @@
+name: congresoCiudad Real-2004-03-14
+call: congreso
+circumscription: Ciudad Real
+date: '2004-03-14'
+real: true
+seats: 5
+threshold_percent: 3
+census: 393160
+participation: 308897
+abstention: 84263
+nullvotes: 2856
+blankvotes: 4721
+candidatures:
+- id: PSOE
+  votes: 147271
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 142508
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 8581
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: Ud Ca
+  votes: 601
+  name: UNIDAD CASTELLANA
+  seats: 0
+- id: CENB
+  votes: 485
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: CDS
+  votes: 351
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PH
+  votes: 288
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: TC-PNC
+  votes: 247
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PCPE
+  votes: 192
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 141
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PADE
+  votes: 140
+  name: PARTIDO DEMOCRATA ESPAÑOL
+  seats: 0
+- id: FE
+  votes: 132
+  name: LA FALANGE
+  seats: 0
+- id: DN
+  votes: 128
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: IR
+  votes: 108
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: MSR
+  votes: 85
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: FA
+  votes: 62
+  name: FALANGE AUTENTICA
+  seats: 0

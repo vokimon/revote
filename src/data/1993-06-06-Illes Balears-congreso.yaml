@@ -1,0 +1,69 @@
+name: congresoIlles Balears-1993-06-06
+call: congreso
+circumscription: Illes Balears
+date: '1993-06-06'
+real: true
+seats: 7
+threshold_percent: 3
+census: 571712
+participation: 414861
+abstention: 156851
+nullvotes: 2316
+blankvotes: 3485
+candidatures:
+- id: PP
+  votes: 191461
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 140145
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: IU
+  votes: 24574
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: PSM-ENE
+  votes: 20118
+  name: PSM-ENE NACIONALISTES DE LES ILLES BALEARS
+  seats: 0
+- id: UMMP
+  votes: 10053
+  name: UNIO MALLORQUINA, MENORQUINA I PITIUSA
+  seats: 0
+- id: VERDES
+  votes: 8971
+  name: LOS VERDES
+  seats: 0
+- id: CDS
+  votes: 7648
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: ERC
+  votes: 2848
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: ARM-ADE
+  votes: 1268
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PLN
+  votes: 550
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: ABE
+  votes: 416
+  name: ALTERNATIVA BALEAR ESPAÑOLA
+  seats: 0
+- id: POR
+  votes: 369
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: NPS
+  votes: 357
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PRB
+  votes: 282
+  name: PARTIDO RADICAL BALEAR
+  seats: 0

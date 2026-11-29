@@ -1,0 +1,49 @@
+name: congresoAlbacete-1996-03-03
+call: congreso
+circumscription: Albacete
+date: '1996-03-03'
+real: true
+seats: 4
+threshold_percent: 3
+census: 283851
+participation: 236965
+abstention: 46886
+nullvotes: 1191
+blankvotes: 2289
+candidatures:
+- id: PP
+  votes: 105294
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 103471
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 22682
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UC
+  votes: 617
+  name: UNION CENTRISTA
+  seats: 0
+- id: PRCM
+  votes: 495
+  name: PARTIDO REGIONALISTA DE CASTILLA-LA MANCHA
+  seats: 0
+- id: PH
+  votes: 301
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PRT
+  votes: 242
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: FEA
+  votes: 227
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: TC-PNC
+  votes: 156
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0

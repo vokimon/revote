@@ -1,0 +1,53 @@
+name: congresoAlmería-2019-04-28
+call: congreso
+circumscription: Almería
+date: '2019-04-28'
+real: true
+seats: 6
+threshold_percent: 3
+census: 500563
+participation: 331015
+abstention: 169548
+nullvotes: 2918
+blankvotes: 2283
+candidatures:
+- id: PSOE
+  votes: 98924
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 73952
+  name: PARTIDO POPULAR
+  seats: 2
+- id: VOX
+  votes: 62648
+  name: VOX
+  seats: 1
+- id: Cs
+  votes: 56268
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 28934
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 3452
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 536
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 412
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPA
+  votes: 353
+  name: PARTIDO COMUNISTA DEL PUEBLO ANDALUZ
+  seats: 0
+- id: PUM+J
+  votes: 335
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

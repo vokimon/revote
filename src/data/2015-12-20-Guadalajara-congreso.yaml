@@ -1,0 +1,53 @@
+name: congresoGuadalajara-2015-12-20
+call: congreso
+circumscription: Guadalajara
+date: '2015-12-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 182321
+participation: 137830
+abstention: 44491
+nullvotes: 1562
+blankvotes: 979
+candidatures:
+- id: PP
+  votes: 47365
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 30685
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C's
+  votes: 24603
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PODEMOS
+  votes: 23827
+  name: PODEMOS
+  seats: 0
+- id: IU-UPeC
+  votes: 5628
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 1152
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 1026
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VOX
+  votes: 645
+  name: VOX
+  seats: 0
+- id: RECORTES CE
+  votes: 283
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: SAIn
+  votes: 75
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0

@@ -1,0 +1,69 @@
+name: congresoCáceres-1982-10-28
+call: congreso
+circumscription: Cáceres
+date: '1982-10-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 305672
+participation: 240936
+abstention: 64736
+nullvotes: 5068
+blankvotes: 764
+candidatures:
+- id: PSOE
+  votes: 123902
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AP-PDP
+  votes: 57736
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: UCD
+  votes: 29832
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: EU
+  votes: 11988
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: CDS
+  votes: 4528
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 3831
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 1595
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 785
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: UCE
+  votes: 263
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CUC
+  votes: 258
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: MFE
+  votes: 212
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: PP
+  votes: 168
+  name: PARTIDO PROVERISTA
+  seats: 0
+- id: FE-JONS
+  votes: 4
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: LCR-MC
+  votes: 2
+  name: COALICION ELECTORAL IZQUIERDA COMUNISTA
+  seats: 0

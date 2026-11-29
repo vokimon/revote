@@ -1,0 +1,53 @@
+name: congresoSoria-2019-04-28
+call: congreso
+circumscription: Soria
+date: '2019-04-28'
+real: true
+seats: 2
+threshold_percent: 3
+census: 76861
+participation: 52892
+abstention: 23969
+nullvotes: 815
+blankvotes: 642
+candidatures:
+- id: PSOE
+  votes: 16513
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 13887
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 8501
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: VOX
+  votes: 4866
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 4481
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PPSO
+  votes: 2663
+  name: PLATAFORMA DEL PUEBLO SORIANO
+  seats: 0
+- id: PACMA
+  votes: 263
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 103
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCTE
+  votes: 81
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 77
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

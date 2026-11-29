@@ -1,0 +1,81 @@
+name: congresoValencia-1986-06-22
+call: congreso
+circumscription: Valencia
+date: '1986-06-22'
+real: true
+seats: 16
+threshold_percent: 3
+census: 1589590
+participation: 1223253
+abstention: 366337
+nullvotes: 27403
+blankvotes: 5637
+candidatures:
+- id: PSOE
+  votes: 559426
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 9
+- id: AP-PDP-PL
+  votes: 328800
+  name: COALICION POPULAR
+  seats: 5
+- id: CDS
+  votes: 99175
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: UV
+  votes: 61266
+  name: UNIO VALENCIANA
+  seats: 1
+- id: IU
+  votes: 60857
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: UPV
+  votes: 28973
+  name: UNITAT DEL POBLE VALENCIA
+  seats: 0
+- id: MUC
+  votes: 20095
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PRD
+  votes: 9500
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: LV
+  votes: 4813
+  name: LOS VERDES
+  seats: 0
+- id: PST
+  votes: 4759
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: VERDE
+  votes: 3025
+  name: VERTICE ESPAÑOL REIVINDICACION DESARROLL ECOLOGICO
+  seats: 0
+- id: FE-JONS
+  votes: 2537
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UCE
+  votes: 2159
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: ENV-URV
+  votes: 2116
+  name: ESQUERRA NACIONALISTA VALENCIANA
+  seats: 0
+- id: UPR
+  votes: 1596
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: POSI
+  votes: 1014
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PCC
+  votes: 102
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0

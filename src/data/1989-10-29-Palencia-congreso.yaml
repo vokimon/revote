@@ -1,0 +1,61 @@
+name: congresoPalencia-1989-10-29
+call: congreso
+circumscription: Palencia
+date: '1989-10-29'
+real: true
+seats: 3
+threshold_percent: 3
+census: 148731
+participation: 113840
+abstention: 34891
+nullvotes: 1088
+blankvotes: 1041
+candidatures:
+- id: PP
+  votes: 50186
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 41313
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: CDS
+  votes: 9696
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 6533
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LV-LV
+  votes: 1307
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: LVE
+  votes: 768
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 735
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PTE-UC
+  votes: 398
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: FE-JONS
+  votes: 226
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PCPE
+  votes: 222
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: AR
+  votes: 182
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PH
+  votes: 145
+  name: PARTIDO HUMANISTA
+  seats: 0

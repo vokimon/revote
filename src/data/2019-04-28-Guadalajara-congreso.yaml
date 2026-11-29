@@ -1,0 +1,49 @@
+name: congresoGuadalajara-2019-04-28
+call: congreso
+circumscription: Guadalajara
+date: '2019-04-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 186507
+participation: 144611
+abstention: 41896
+nullvotes: 1904
+blankvotes: 996
+candidatures:
+- id: PSOE
+  votes: 42521
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 28618
+  name: PARTIDO POPULAR
+  seats: 1
+- id: Cs
+  votes: 26817
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 23501
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 17524
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 1816
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 335
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCOE
+  votes: 325
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PUM+J
+  votes: 254
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0

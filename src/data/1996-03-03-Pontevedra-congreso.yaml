@@ -1,0 +1,45 @@
+name: congresoPontevedra-1996-03-03
+call: congreso
+circumscription: Pontevedra
+date: '1996-03-03'
+real: true
+seats: 8
+threshold_percent: 3
+census: 770239
+participation: 554927
+abstention: 215312
+nullvotes: 3856
+blankvotes: 5526
+candidatures:
+- id: PP
+  votes: 259634
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 178981
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: BNG
+  votes: 80408
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 1
+- id: IU
+  votes: 22377
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: LVE
+  votes: 2026
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: FPG
+  votes: 797
+  name: FRENTE POPULAR GALEGA
+  seats: 0
+- id: UC
+  votes: 715
+  name: UNION CENTRISTA
+  seats: 0
+- id: PH
+  votes: 607
+  name: PARTIDO HUMANISTA
+  seats: 0

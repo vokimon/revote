@@ -1,0 +1,53 @@
+name: congresoGranada-1977-06-15
+call: congreso
+circumscription: Granada
+date: '1977-06-15'
+real: true
+seats: 7
+threshold_percent: 3
+census: 456952
+participation: 351595
+abstention: 105357
+nullvotes: 3202
+blankvotes: 875
+candidatures:
+- id: UCD
+  votes: 152498
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: PSOE
+  votes: 111746
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PCE
+  votes: 33879
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: AP
+  votes: 24573
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PSP-US
+  votes: 12567
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: FDI
+  votes: 4235
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: FDC-EDC
+  votes: 3104
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: ASDCI
+  votes: 2146
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: RSE
+  votes: 1704
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0
+- id: MS
+  votes: 1066
+  name: MOVIMIENTO SOCIALISTA
+  seats: 0

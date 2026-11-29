@@ -1,0 +1,93 @@
+name: congresoCantabria-2008-03-09
+call: congreso
+circumscription: Cantabria
+date: '2008-03-09'
+real: true
+seats: 5
+threshold_percent: 3
+census: 488009
+participation: 372732
+abstention: 115277
+nullvotes: 2926
+blankvotes: 4551
+candidatures:
+- id: P.P.
+  votes: 184853
+  name: PARTIDO POPULAR
+  seats: 3
+- id: P.S.O.E.
+  votes: 161279
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: I.U.
+  votes: 8395
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 5094
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: LVE
+  votes: 1060
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: PACMA
+  votes: 713
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 497
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: P.S.D.
+  votes: 444
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: AMD
+  votes: 394
+  name: ALTERNATIVA MOTOR Y DEPORTES
+  seats: 0
+- id: PUM+J
+  votes: 353
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: ABLA
+  votes: 305
+  name: ALTERNATIVA EN BLANCO
+  seats: 0
+- id: FE de las JONS
+  votes: 302
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: CENB
+  votes: 297
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: C's
+  votes: 286
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: SAIn
+  votes: 219
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: PH
+  votes: 175
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PFyV
+  votes: 166
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: AES
+  votes: 157
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: D.N.
+  votes: 154
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: F.A.
+  votes: 112
+  name: FALANGE AUTENTICA
+  seats: 0

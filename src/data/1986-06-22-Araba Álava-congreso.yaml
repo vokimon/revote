@@ -1,0 +1,61 @@
+name: congresoAraba - Álava-1986-06-22
+call: congreso
+circumscription: Araba - Álava
+date: '1986-06-22'
+real: true
+seats: 4
+threshold_percent: 3
+census: 198924
+participation: 139084
+abstention: 59840
+nullvotes: 2522
+blankvotes: 986
+candidatures:
+- id: PSOE
+  votes: 45259
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: EAJ-PNV
+  votes: 26030
+  name: PARTIDO NACIONALISTA VASCO
+  seats: 1
+- id: AP-PDP-PL
+  votes: 21600
+  name: COALICION POPULAR
+  seats: 1
+- id: HB
+  votes: 16440
+  name: HERRI BATASUNA
+  seats: 0
+- id: CDS
+  votes: 11951
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: EE
+  votes: 11081
+  name: EUSKADIKO EZKERRA
+  seats: 0
+- id: IU
+  votes: 1162
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: MUC
+  votes: 814
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PST
+  votes: 533
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 333
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UPR
+  votes: 193
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: POSI
+  votes: 180
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0

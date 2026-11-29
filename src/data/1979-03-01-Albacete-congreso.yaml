@@ -1,0 +1,65 @@
+name: congresoAlbacete-1979-03-01
+call: congreso
+circumscription: Albacete
+date: '1979-03-01'
+real: true
+seats: 4
+threshold_percent: 3
+census: 238682
+participation: 170678
+abstention: 68004
+nullvotes: 1569
+blankvotes: 359
+candidatures:
+- id: UCD
+  votes: 65883
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 2
+- id: PSOE
+  votes: 65465
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PCE
+  votes: 20945
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CD
+  votes: 8224
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: UN
+  votes: 3753
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PSOE-H
+  votes: 2205
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: OCEBR-UCE
+  votes: 481
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: PTE
+  votes: 455
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: PCT
+  votes: 338
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: IR
+  votes: 311
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: ORT
+  votes: 284
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: PCARL
+  votes: 241
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: LCR
+  votes: 165
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0

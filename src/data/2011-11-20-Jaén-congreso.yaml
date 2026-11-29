@@ -1,0 +1,49 @@
+name: congresoJaén-2011-11-20
+call: congreso
+circumscription: Jaén
+date: '2011-11-20'
+real: true
+seats: 6
+threshold_percent: 3
+census: 537036
+participation: 407573
+abstention: 129463
+nullvotes: 4130
+blankvotes: 4124
+candidatures:
+- id: PP
+  votes: 183339
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 165348
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: IU-LV
+  votes: 28059
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 13727
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PA
+  votes: 4920
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: EQUO
+  votes: 2149
+  name: EQUO
+  seats: 0
+- id: PRAO
+  votes: 911
+  name: PARTIDO REGIONALISTA POR ANDALUCIA ORIENTAL
+  seats: 0
+- id: SAIn
+  votes: 454
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0
+- id: UCE
+  votes: 412
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

@@ -1,0 +1,89 @@
+name: congresoTarragona-1982-10-28
+call: congreso
+circumscription: Tarragona
+date: '1982-10-28'
+real: true
+seats: 5
+threshold_percent: 3
+census: 372329
+participation: 292736
+abstention: 79593
+nullvotes: 5547
+blankvotes: 1115
+candidatures:
+- id: PSOE
+  votes: 120880
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: CIU
+  votes: 59677
+  name: CONVERGENCIA I UNIO
+  seats: 1
+- id: AP-PDP
+  votes: 51098
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: PCE
+  votes: 13313
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: UCD
+  votes: 12535
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: ERC
+  votes: 11361
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: CDS
+  votes: 7009
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCC
+  votes: 2349
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0
+- id: NE
+  votes: 2042
+  name: NACIONALISTES D'ESQUERRA
+  seats: 0
+- id: PST
+  votes: 1779
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 1281
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PSA-PA
+  votes: 719
+  name: PARTIDO SOCIALISTA DE ANDALUCIA - PARTIDO ANDALUZ
+  seats: 0
+- id: CE-FCC
+  votes: 484
+  name: COALICION ELECTORAL FRONT COMUNISTA DE CATALUNYA
+  seats: 0
+- id: PCOE
+  votes: 444
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: SE
+  votes: 311
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: CC
+  votes: 229
+  name: CONSERVADORS DE CATALUNYA
+  seats: 0
+- id: UCE
+  votes: 209
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 183
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: MFE
+  votes: 171
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0

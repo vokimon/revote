@@ -1,0 +1,49 @@
+name: congresoBurgos-2019-11-10
+call: congreso
+circumscription: Burgos
+date: '2019-11-10'
+real: true
+seats: 4
+threshold_percent: 3
+census: 298989
+participation: 201664
+abstention: 97325
+nullvotes: 2693
+blankvotes: 2626
+candidatures:
+- id: PSOE
+  votes: 64182
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 61228
+  name: PARTIDO POPULAR
+  seats: 2
+- id: VOX
+  votes: 29579
+  name: VOX
+  seats: 0
+- id: PODEMOS-IU
+  votes: 22058
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 16214
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1415
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 645
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 620
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 404
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

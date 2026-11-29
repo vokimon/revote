@@ -1,0 +1,65 @@
+name: congresoCórdoba-2019-11-10
+call: congreso
+circumscription: Córdoba
+date: '2019-11-10'
+real: true
+seats: 6
+threshold_percent: 3
+census: 648341
+participation: 451775
+abstention: 196566
+nullvotes: 7399
+blankvotes: 5405
+candidatures:
+- id: PSOE
+  votes: 146761
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 99999
+  name: PARTIDO POPULAR
+  seats: 2
+- id: VOX
+  votes: 82534
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU
+  votes: 64769
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: Cs
+  votes: 36229
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 3946
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PCOE
+  votes: 1062
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: AxSÍ
+  votes: 1019
+  name: ANDALUCÍA POR SÍ
+  seats: 0
+- id: EB
+  votes: 760
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 549
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 544
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 478
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCTE
+  votes: 321
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0

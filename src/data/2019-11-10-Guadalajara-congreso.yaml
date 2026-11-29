@@ -1,0 +1,65 @@
+name: congresoGuadalajara-2019-11-10
+call: congreso
+circumscription: Guadalajara
+date: '2019-11-10'
+real: true
+seats: 3
+threshold_percent: 3
+census: 187371
+participation: 133796
+abstention: 53575
+nullvotes: 1642
+blankvotes: 1148
+candidatures:
+- id: PSOE
+  votes: 41167
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: VOX
+  votes: 31683
+  name: VOX
+  seats: 1
+- id: PP
+  votes: 30443
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PODEMOS-IU
+  votes: 14897
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 10169
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1266
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 287
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 284
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PDSJE
+  votes: 234
+  name: PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS
+  seats: 0
+- id: PCOE
+  votes: 195
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: FE de las JONS
+  votes: 188
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PCTE
+  votes: 106
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PCPE
+  votes: 87
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

@@ -1,0 +1,61 @@
+name: congresoSanta Cruz de Tenerife-2019-04-28
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '2019-04-28'
+real: true
+seats: 7
+threshold_percent: 3
+census: 851896
+participation: 521882
+abstention: 330014
+nullvotes: 5398
+blankvotes: 3352
+candidatures:
+- id: PSOE
+  votes: 141132
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CCa-PNC
+  votes: 102811
+  name: COALICION CANARIA-PARTIDO NACIONALISTA CANARIO
+  seats: 2
+- id: PP
+  votes: 76491
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PODEMOS-IU-EQUO
+  votes: 75695
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: Cs
+  votes: 71667
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: VOX
+  votes: 31385
+  name: VOX
+  seats: 0
+- id: PACMA
+  votes: 9157
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: AHORA CANARIAS
+  votes: 1774
+  name: 'AHORA CANARIAS: Alternativa Nacionalista Canaria ANC y Unidad del Pueblo'
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 1212
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 655
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 582
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: F8
+  votes: 571
+  name: FEMINISM8
+  seats: 0

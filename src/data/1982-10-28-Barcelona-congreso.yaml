@@ -1,7 +1,7 @@
-name: congresoBarcelona-1982-10
+name: congresoBarcelona-1982-10-28
 call: congreso
 circumscription: Barcelona
-date: 1982-10
+date: '1982-10-28'
 real: true
 seats: 33
 threshold_percent: 3
@@ -11,9 +11,9 @@ abstention: 615322
 nullvotes: 33875
 blankvotes: 10818
 candidatures:
-- id: PSC-PSOE
+- id: PSOE
   votes: 1292672
-  name: PARTIT DELS SOCIALISTES DE CATALUNYA
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
   seats: 18
 - id: CIU
   votes: 560555
@@ -23,9 +23,9 @@ candidatures:
   votes: 385967
   name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
   seats: 5
-- id: PSUC
+- id: PCE
   votes: 131314
-  name: PARTIT SOCIALISTA UNIFICAT DE CATALUNYA
+  name: PARTIDO COMUNISTA DE ESPAÑA
   seats: 1
 - id: ERC
   votes: 99852
@@ -39,9 +39,9 @@ candidatures:
   votes: 41371
   name: PARTIT DELS COMUNISTES DE CATALUNYA
   seats: 0
-- id: CC-UCD
+- id: UCD
   votes: 40222
-  name: CENTRISTES DE CATALUNYA
+  name: UNION DE CENTRO DEMOCRATICO
   seats: 0
 - id: NE
   votes: 24382
@@ -63,9 +63,9 @@ candidatures:
   votes: 3937
   name: COALICION ELECTORAL FRONT COMUNISTA DE CATALUNYA
   seats: 0
-- id: PCOC
+- id: PCOE
   votes: 2699
-  name: PARTIT COMUNISTA OBRER DE CATALUNYA
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
   seats: 0
 - id: SE
   votes: 2391
@@ -82,16 +82,4 @@ candidatures:
 - id: UCE
   votes: 1689
   name: UNIFICACION COMUNISTA DE ESPAÑA
-  seats: 0
-- id: FE-JONS
-  votes: 0
-  name: FALANGE ESPAÑOLA DE LAS JONS
-  seats: 0
-- id: PS
-  votes: 0
-  name: PARTIDO SOCIALISTA
-  seats: 0
-- id: LC (COSI)
-  votes: 0
-  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
   seats: 0

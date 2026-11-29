@@ -1,0 +1,57 @@
+name: congresoLugo-1977-06-15
+call: congreso
+circumscription: Lugo
+date: '1977-06-15'
+real: true
+seats: 5
+threshold_percent: 3
+census: 302293
+participation: 171681
+abstention: 130612
+nullvotes: 3737
+blankvotes: 802
+candidatures:
+- id: UCD
+  votes: 87059
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: AP
+  votes: 36377
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: PSOE
+  votes: 20808
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PSP-US
+  votes: 9466
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: BNPG
+  votes: 3909
+  name: BLOQUE NACIONAL POPULAR GALLEGO
+  seats: 0
+- id: PCE
+  votes: 2949
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: RSE
+  votes: 2852
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0
+- id: PSG
+  votes: 2080
+  name: PARTIDO SOCIALISTA GALEGO
+  seats: 0
+- id: FUT
+  votes: 602
+  name: FRENTE UNIDAD DE LOS TRABAJADORES
+  seats: 0
+- id: FDI
+  votes: 544
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: FJONSA
+  votes: 496
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0

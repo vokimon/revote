@@ -1,0 +1,53 @@
+name: congresoSalamanca-2011-11-20
+call: congreso
+circumscription: Salamanca
+date: '2011-11-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 312001
+participation: 217571
+abstention: 94430
+nullvotes: 2905
+blankvotes: 3223
+candidatures:
+- id: PP
+  votes: 128887
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 56331
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: UPyD
+  votes: 13276
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: IU-LV
+  votes: 9256
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: EQUO
+  votes: 1648
+  name: EQUO
+  seats: 0
+- id: Eb
+  votes: 686
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: PACMA
+  votes: 584
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PREPAL
+  votes: 408
+  name: PARTIDO REGIONALISTA DEL PAIS LEONES
+  seats: 0
+- id: H.D.
+  votes: 206
+  name: HIGIENE DEMOCRATICA
+  seats: 0
+- id: UCE
+  votes: 161
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

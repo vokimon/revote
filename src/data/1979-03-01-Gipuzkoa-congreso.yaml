@@ -1,0 +1,69 @@
+name: congresoGipuzkoa-1979-03-01
+call: congreso
+circumscription: Gipuzkoa
+date: '1979-03-01'
+real: true
+seats: 7
+threshold_percent: 3
+census: 507142
+participation: 334773
+abstention: 172369
+nullvotes: 6126
+blankvotes: 761
+candidatures:
+- id: PNV
+  votes: 87090
+  name: EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO
+  seats: 2
+- id: PSOE
+  votes: 59863
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: HB
+  votes: 57811
+  name: HERRI BATASUNA
+  seats: 1
+- id: UCD
+  votes: 50551
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: EE
+  votes: 42293
+  name: EUSKADIKO EZKERRA
+  seats: 1
+- id: PCE
+  votes: 10034
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: MC-OIC
+  votes: 4754
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: PCARL
+  votes: 4124
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: UFV
+  votes: 3419
+  name: UNION FORAL PAIS VASCO
+  seats: 0
+- id: ORT
+  votes: 2765
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: UN
+  votes: 2397
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: LCR
+  votes: 2000
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0
+- id: IR
+  votes: 498
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: FJONSA
+  votes: 287
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0

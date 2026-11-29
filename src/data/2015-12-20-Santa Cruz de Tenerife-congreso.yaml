@@ -1,0 +1,61 @@
+name: congresoSanta Cruz de Tenerife-2015-12-20
+call: congreso
+circumscription: Santa Cruz de Tenerife
+date: '2015-12-20'
+real: true
+seats: 7
+threshold_percent: 3
+census: 830368
+participation: 483294
+abstention: 347074
+nullvotes: 5365
+blankvotes: 3151
+candidatures:
+- id: PP
+  votes: 138203
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 102892
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS
+  votes: 94936
+  name: PODEMOS
+  seats: 1
+- id: CCa-PNC
+  votes: 60129
+  name: COALICIÓN CANARIA - PARTIDO NACIONALISTA CANARIO
+  seats: 1
+- id: C's
+  votes: 50257
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: IU-UPeC
+  votes: 15716
+  name: 'UNIDAD POPULAR: IZQUIERDA UNIDA, UNIDAD POPULAR EN'
+  seats: 0
+- id: PACMA
+  votes: 6537
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPYD
+  votes: 2117
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: CANARIAS DE
+  votes: 1278
+  name: 'CANARIAS DECIDE: LOS VERDES, UNIDAD DEL PUEBLO Y A'
+  seats: 0
+- id: RECORTES CE
+  votes: 1182
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: VOX
+  votes: 772
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 759
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

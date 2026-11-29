@@ -1,0 +1,81 @@
+name: congresoSoria-2008-03-09
+call: congreso
+circumscription: Soria
+date: '2008-03-09'
+real: true
+seats: 2
+threshold_percent: 3
+census: 77370
+participation: 57419
+abstention: 19951
+nullvotes: 1386
+blankvotes: 972
+candidatures:
+- id: P.P.
+  votes: 27905
+  name: PARTIDO POPULAR
+  seats: 1
+- id: P.S.O.E.
+  votes: 23868
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: I.U.
+  votes: 1253
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPyD
+  votes: 1106
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: C's
+  votes: 187
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: VERDES
+  votes: 107
+  name: LOS VERDES
+  seats: 0
+- id: LVE
+  votes: 96
+  name: LOS VERDES DE EUROPA
+  seats: 0
+- id: PACMA
+  votes: 91
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.S.D.
+  votes: 83
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: TC
+  votes: 83
+  name: TIERRA COMUNERA
+  seats: 0
+- id: PUM+J
+  votes: 66
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: D.N.
+  votes: 55
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 50
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 48
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PFyV
+  votes: 27
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: AES
+  votes: 20
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: E-2000
+  votes: 16
+  name: ESPAÑA 2000
+  seats: 0

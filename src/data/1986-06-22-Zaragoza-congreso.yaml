@@ -1,0 +1,65 @@
+name: congresoZaragoza-1986-06-22
+call: congreso
+circumscription: Zaragoza
+date: '1986-06-22'
+real: true
+seats: 8
+threshold_percent: 3
+census: 656842
+participation: 464660
+abstention: 192182
+nullvotes: 9859
+blankvotes: 3616
+candidatures:
+- id: PSOE
+  votes: 198260
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AP-PDP-PL
+  votes: 114389
+  name: COALICION POPULAR
+  seats: 2
+- id: PAR
+  votes: 52813
+  name: PARTIDO ARAGONES REGIONALISTA
+  seats: 1
+- id: CDS
+  votes: 49425
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 1
+- id: IU
+  votes: 17147
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: MUC
+  votes: 6726
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PRD
+  votes: 4500
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: VERDE
+  votes: 2570
+  name: VERTICE ESPAÑOL REIVINDICACION DESARROLL ECOLOGICO
+  seats: 0
+- id: PST
+  votes: 2052
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FE-JONS
+  votes: 1023
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UCE
+  votes: 1021
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 636
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UPR
+  votes: 623
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0

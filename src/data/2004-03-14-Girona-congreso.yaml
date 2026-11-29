@@ -1,0 +1,89 @@
+name: congresoGirona-2004-03-14
+call: congreso
+circumscription: Girona
+date: '2004-03-14'
+real: true
+seats: 6
+threshold_percent: 3
+census: 472443
+participation: 359194
+abstention: 113249
+nullvotes: 1552
+blankvotes: 2672
+candidatures:
+- id: PSOE
+  votes: 113089
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CiU
+  votes: 96928
+  name: CONVERGENCIA i UNIO
+  seats: 2
+- id: ERC
+  votes: 83482
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 2
+- id: PP
+  votes: 40959
+  name: PARTIDO POPULAR
+  seats: 0
+- id: IU
+  votes: 15070
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: EV-AV
+  votes: 1836
+  name: ELS VERDS-ALTERNATIVA VERDA
+  seats: 0
+- id: IR
+  votes: 827
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: POSI
+  votes: 620
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: CENB
+  votes: 415
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PCPE
+  votes: 299
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: CDS
+  votes: 238
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: FE
+  votes: 237
+  name: LA FALANGE
+  seats: 0
+- id: Ei
+  votes: 216
+  name: ESCONS INSUBMISOS-ALT. DELS DEMOCRATES DESCONTENTS
+  seats: 0
+- id: PFyV
+  votes: 201
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 153
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: DN
+  votes: 139
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: L.I. (LIT-CI)
+  votes: 97
+  name: LUCHA INTERNACIONALISTA
+  seats: 0
+- id: PNCA
+  votes: 87
+  name: PARTIDO NACIONALISTA CALO
+  seats: 0
+- id: MSR
+  votes: 77
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0

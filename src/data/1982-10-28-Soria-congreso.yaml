@@ -1,0 +1,49 @@
+name: congresoSoria-1982-10-28
+call: congreso
+circumscription: Soria
+date: '1982-10-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 78871
+participation: 63458
+abstention: 15413
+nullvotes: 2228
+blankvotes: 769
+candidatures:
+- id: AP-PDP
+  votes: 22820
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: PSOE
+  votes: 21639
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: UCD
+  votes: 11453
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 1
+- id: CDS
+  votes: 2881
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 715
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FN
+  votes: 405
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PST
+  votes: 278
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: UCE
+  votes: 168
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: MFE
+  votes: 102
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0

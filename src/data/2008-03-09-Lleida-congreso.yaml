@@ -1,0 +1,125 @@
+name: congresoLleida-2008-03-09
+call: congreso
+circumscription: Lleida
+date: '2008-03-09'
+real: true
+seats: 4
+threshold_percent: 3
+census: 311773
+participation: 215046
+abstention: 96727
+nullvotes: 1518
+blankvotes: 3749
+candidatures:
+- id: P.S.O.E.
+  votes: 79500
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CiU
+  votes: 60995
+  name: CONVERGENCIA I UNIO
+  seats: 1
+- id: P.P.
+  votes: 32129
+  name: PARTIDO POPULAR
+  seats: 1
+- id: ESQUERRA
+  votes: 27511
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: I.U.
+  votes: 5489
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: RC
+  votes: 561
+  name: PARTIT REPUBLICA CATALA
+  seats: 0
+- id: PACMA
+  votes: 548
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: C's
+  votes: 506
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: P.S.D.
+  votes: 386
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: Ei
+  votes: 265
+  name: EI ESCONS INSUBMISOS-ALTERNATIVA DELS DEMOCRATES DESCONTENTS
+  seats: 0
+- id: CENB
+  votes: 223
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: UPyD
+  votes: 199
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: PxCat
+  votes: 190
+  name: PARTIT PER CATALUNYA
+  seats: 0
+- id: P.C.P.E.
+  votes: 180
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: IR
+  votes: 179
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: D.N.
+  votes: 165
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: PUM+J
+  votes: 144
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: P.O.S.I.
+  votes: 124
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: PFyV
+  votes: 98
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: FE de las JONS
+  votes: 88
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 81
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: F.A.
+  votes: 46
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: P.C.
+  votes: 41
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: AES
+  votes: 34
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: PLCI
+  votes: 30
+  name: PARTIDO DE LAS LIBERTADES CIVILES
+  seats: 0
+- id: E-2000
+  votes: 25
+  name: ESPAÑA 2000
+  seats: 0
+- id: LI-LITCI
+  votes: 25
+  name: LUCHA INTERNACIONALISTA
+  seats: 0
+- id: A.u.N.
+  votes: 17
+  name: ALIANZA NACIONAL
+  seats: 0

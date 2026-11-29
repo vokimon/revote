@@ -1,0 +1,57 @@
+name: congresoCádiz-2016-06-26
+call: congreso
+circumscription: Cádiz
+date: '2016-06-26'
+real: true
+seats: 9
+threshold_percent: 3
+census: 993689
+participation: 622252
+abstention: 371437
+nullvotes: 6497
+blankvotes: 6938
+candidatures:
+- id: PP
+  votes: 198876
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 175498
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PODEMOS-IU-EQUO
+  votes: 130643
+  name: UNIDOS PODEMOS
+  seats: 2
+- id: C's
+  votes: 88029
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PACMA
+  votes: 9719
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 1750
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1417
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: VOX
+  votes: 1253
+  name: VOX
+  seats: 0
+- id: PCPE
+  votes: 767
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 472
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: P-LIB
+  votes: 393
+  name: PARTIDO LIBERTARIO
+  seats: 0

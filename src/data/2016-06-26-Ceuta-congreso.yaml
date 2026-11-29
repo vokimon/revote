@@ -1,0 +1,45 @@
+name: congresoCeuta-2016-06-26
+call: congreso
+circumscription: Ceuta
+date: '2016-06-26'
+real: true
+seats: 1
+threshold_percent: 3
+census: 61587
+participation: 31194
+abstention: 30393
+nullvotes: 357
+blankvotes: 316
+candidatures:
+- id: PP
+  votes: 15991
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PSOE
+  votes: 6974
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 0
+- id: C's
+  votes: 3549
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 3345
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 333
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VOX
+  votes: 139
+  name: VOX
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 118
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: UPyD
+  votes: 72
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0

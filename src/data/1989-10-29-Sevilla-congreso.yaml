@@ -1,0 +1,81 @@
+name: congresoSevilla-1989-10-29
+call: congreso
+circumscription: Sevilla
+date: '1989-10-29'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1142290
+participation: 816518
+abstention: 325772
+nullvotes: 6518
+blankvotes: 4083
+candidatures:
+- id: PSOE
+  votes: 438615
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 8
+- id: PP
+  votes: 153905
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 93080
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PA
+  votes: 73031
+  name: PARTIDO ANDALUCISTA
+  seats: 1
+- id: CDS
+  votes: 18420
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 8163
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PTE-UC
+  votes: 6277
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: LV-LV
+  votes: 4823
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: LVE
+  votes: 2474
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 1830
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PCPE
+  votes: 1760
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: VERDE
+  votes: 1436
+  name: VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO
+  seats: 0
+- id: FE-JONS
+  votes: 798
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PH
+  votes: 484
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: AR
+  votes: 391
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: P.PR.
+  votes: 245
+  name: PARTIDO PROVERISTA
+  seats: 0
+- id: PED
+  votes: 185
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0

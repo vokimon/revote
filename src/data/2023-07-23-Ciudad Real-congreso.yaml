@@ -1,0 +1,45 @@
+name: congresoCiudad Real-2023-07-23
+call: congreso
+circumscription: Ciudad Real
+date: '2023-07-23'
+real: true
+seats: 5
+threshold_percent: 3
+census: 391495
+participation: 286895
+abstention: 104600
+nullvotes: 3916
+blankvotes: 2353
+candidatures:
+- id: PP
+  votes: 114709
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 100102
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: VOX
+  votes: 46046
+  name: VOX
+  seats: 1
+- id: SUMAR
+  votes: 17405
+  name: SUMAR
+  seats: 0
+- id: PACMA
+  votes: 1319
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 447
+  name: FRENTE OBRERO
+  seats: 0
+- id: PUM+J
+  votes: 365
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO
+  votes: 233
+  name: RECORTES CERO
+  seats: 0

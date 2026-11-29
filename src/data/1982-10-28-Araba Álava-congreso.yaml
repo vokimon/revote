@@ -1,0 +1,65 @@
+name: congresoAraba - Álava-1982-10-28
+call: congreso
+circumscription: Araba - Álava
+date: '1982-10-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 183109
+participation: 149834
+abstention: 33275
+nullvotes: 3583
+blankvotes: 834
+candidatures:
+- id: PSOE
+  votes: 51674
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: EAJ-PNV
+  votes: 32103
+  name: PARTIDO NACIONALISTA VASCO-EUZKO ALDERDI JELTZALEA
+  seats: 1
+- id: AP-PDP
+  votes: 27974
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: HB
+  votes: 14540
+  name: AGRUPACION ELECTORES HERRI BATASUNA
+  seats: 0
+- id: EE
+  votes: 10180
+  name: EUSKADIKO EZKERRA - IZQUIERDA PARA EL SOCIALISMO
+  seats: 0
+- id: CDS
+  votes: 5604
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 1573
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PST
+  votes: 854
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 314
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: UCE
+  votes: 191
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CUC
+  votes: 140
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: PCE (M-L)
+  votes: 138
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: SE
+  votes: 132
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0

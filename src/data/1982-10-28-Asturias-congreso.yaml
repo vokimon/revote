@@ -1,0 +1,73 @@
+name: congresoAsturias-1982-10-28
+call: congreso
+circumscription: Asturias
+date: '1982-10-28'
+real: true
+seats: 10
+threshold_percent: 3
+census: 853981
+participation: 662710
+abstention: 191271
+nullvotes: 11332
+blankvotes: 2799
+candidatures:
+- id: PSOE
+  votes: 339575
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: AP-PDP
+  votes: 181965
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 3
+- id: PCE
+  votes: 53017
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 1
+- id: UCD
+  votes: 31763
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 28048
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PST
+  votes: 3570
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: PADL
+  votes: 2493
+  name: PARTIDO ASTURIANO DEMOCRATA LIBERAL
+  seats: 0
+- id: FN
+  votes: 2056
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PCOE
+  votes: 1713
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: CUC
+  votes: 1223
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: SE
+  votes: 897
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: UCE
+  votes: 712
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 567
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: FA
+  votes: 532
+  name: FALANGE ASTURIANA
+  seats: 0
+- id: LC (COSI)
+  votes: 448
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0

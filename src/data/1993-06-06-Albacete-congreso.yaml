@@ -1,0 +1,57 @@
+name: congresoAlbacete-1993-06-06
+call: congreso
+circumscription: Albacete
+date: '1993-06-06'
+real: true
+seats: 4
+threshold_percent: 3
+census: 272536
+participation: 224549
+abstention: 47987
+nullvotes: 1214
+blankvotes: 1843
+candidatures:
+- id: PSOE
+  votes: 103057
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 90453
+  name: PARTIDO POPULAR
+  seats: 2
+- id: IU
+  votes: 20841
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 4253
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 1310
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 619
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 456
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: PH
+  votes: 132
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: TC-PNC
+  votes: 130
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: PLN
+  votes: 125
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: NPS
+  votes: 116
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

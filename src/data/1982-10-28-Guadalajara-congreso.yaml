@@ -1,0 +1,65 @@
+name: congresoGuadalajara-1982-10-28
+call: congreso
+circumscription: Guadalajara
+date: '1982-10-28'
+real: true
+seats: 3
+threshold_percent: 3
+census: 108116
+participation: 91174
+abstention: 16942
+nullvotes: 1564
+blankvotes: 693
+candidatures:
+- id: PSOE
+  votes: 34212
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP-PDP
+  votes: 33748
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: UCD
+  votes: 12049
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PCE
+  votes: 3392
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CDS
+  votes: 2919
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PST
+  votes: 971
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 805
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: FE-JONS
+  votes: 365
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: SE
+  votes: 136
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: UCE
+  votes: 99
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: LC (COSI)
+  votes: 99
+  name: LIGA COMUNISTA (C.OBREROS SOCIAL.INTERNACIONALIS.)
+  seats: 0
+- id: MFE
+  votes: 66
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: PCE (M-L)
+  votes: 56
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoOurense-2011-11-20
+call: congreso
+circumscription: Ourense
+date: '2011-11-20'
+real: true
+seats: 4
+threshold_percent: 3
+census: 362679
+participation: 207140
+abstention: 155539
+nullvotes: 2854
+blankvotes: 2857
+candidatures:
+- id: PP
+  votes: 115796
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 57340
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: BNG
+  votes: 19054
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: IU-LV
+  votes: 4757
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 1677
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 1125
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 679
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 654
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: C.XXI
+  votes: 191
+  name: CONVERXENCIA VINTEÚN
+  seats: 0
+- id: UCE
+  votes: 156
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

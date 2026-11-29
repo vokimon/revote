@@ -1,0 +1,85 @@
+name: congresoCádiz-2008-03-09
+call: congreso
+circumscription: Cádiz
+date: '2008-03-09'
+real: true
+seats: 9
+threshold_percent: 3
+census: 960033
+participation: 647448
+abstention: 312585
+nullvotes: 4140
+blankvotes: 6639
+candidatures:
+- id: P.S.O.E.
+  votes: 328822
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: P.P.
+  votes: 245830
+  name: PARTIDO POPULAR
+  seats: 4
+- id: I.U.
+  votes: 30958
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CA
+  votes: 16058
+  name: COALICION ANDALUCISTA
+  seats: 0
+- id: UPyD
+  votes: 5572
+  name: UNION PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: VERDES
+  votes: 2531
+  name: LOS VERDES
+  seats: 0
+- id: PACMA
+  votes: 1547
+  name: PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.S.D.
+  votes: 1085
+  name: PARTIDO SOCIAL DEMOCRATA
+  seats: 0
+- id: P.C.P.E.
+  votes: 795
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 629
+  name: POR UN MUNDO MAS JUSTO
+  seats: 0
+- id: C's
+  votes: 558
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANIA
+  seats: 0
+- id: PH
+  votes: 389
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PFyV
+  votes: 374
+  name: FAMILIA Y VIDA
+  seats: 0
+- id: D.N.
+  votes: 368
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: AES
+  votes: 343
+  name: ALTERNATIVA ESPAÑOLA
+  seats: 0
+- id: PPCr
+  votes: 300
+  name: PARTIDO POSITIVISTA CRISTIANO
+  seats: 0
+- id: FE de las JONS
+  votes: 291
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: F.A.
+  votes: 219
+  name: FALANGE AUTENTICA
+  seats: 0

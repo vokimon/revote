@@ -1,0 +1,69 @@
+name: congresoLleida-1982-10-28
+call: congreso
+circumscription: Lleida
+date: '1982-10-28'
+real: true
+seats: 4
+threshold_percent: 3
+census: 268205
+participation: 203403
+abstention: 64802
+nullvotes: 2412
+blankvotes: 833
+candidatures:
+- id: PSOE
+  votes: 70821
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: CIU
+  votes: 56188
+  name: CONVERGENCIA I UNIO
+  seats: 1
+- id: AP-PDP
+  votes: 31832
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 1
+- id: ERC
+  votes: 11748
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: UCD
+  votes: 11484
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: CDS
+  votes: 6286
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PCE
+  votes: 5495
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PCC
+  votes: 1960
+  name: PARTIT DELS COMUNISTES DE CATALUNYA
+  seats: 0
+- id: NE
+  votes: 1630
+  name: NACIONALISTES D'ESQUERRA
+  seats: 0
+- id: PST
+  votes: 1273
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 743
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: CE-FCC
+  votes: 255
+  name: COALICION ELECTORAL FRONT COMUNISTA DE CATALUNYA
+  seats: 0
+- id: PCE (M-L)
+  votes: 227
+  name: PARTIDO COMUNISTA DE ESPAÑA (MARXISTA-LENINISTA)
+  seats: 0
+- id: UCE
+  votes: 216
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0

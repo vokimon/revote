@@ -1,0 +1,65 @@
+name: congresoHuesca-2023-07-23
+call: congreso
+circumscription: Huesca
+date: '2023-07-23'
+real: true
+seats: 3
+threshold_percent: 3
+census: 173391
+participation: 121148
+abstention: 52243
+nullvotes: 1253
+blankvotes: 1217
+candidatures:
+- id: PP
+  votes: 45783
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 40307
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: VOX
+  votes: 15155
+  name: VOX
+  seats: 0
+- id: SUMAR
+  votes: 13774
+  name: SUMAR
+  seats: 0
+- id: EXISTE
+  votes: 1312
+  name: ARAGÓN EXISTE - COALICIÓN EXISTE
+  seats: 0
+- id: PAR
+  votes: 717
+  name: PARTIDO ARAGONÉS
+  seats: 0
+- id: PACMA
+  votes: 498
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: ESCAÑOS EN BLANCO
+  votes: 475
+  name: ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS
+  seats: 0
+- id: FO
+  votes: 258
+  name: FRENTE OBRERO
+  seats: 0
+- id: PCTE
+  votes: 137
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 114
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: F.I.A.
+  votes: 84
+  name: FEDERACIÓN DE LOS INDEPENDIENTES DE ARAGÓN
+  seats: 0
+- id: RECORTES CERO
+  votes: 64
+  name: RECORTES CERO
+  seats: 0

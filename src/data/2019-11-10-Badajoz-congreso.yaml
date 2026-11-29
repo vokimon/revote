@@ -1,0 +1,45 @@
+name: congresoBadajoz-2019-11-10
+call: congreso
+circumscription: Badajoz
+date: '2019-11-10'
+real: true
+seats: 6
+threshold_percent: 3
+census: 554994
+participation: 376940
+abstention: 178054
+nullvotes: 6781
+blankvotes: 3599
+candidatures:
+- id: PSOE
+  votes: 142312
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 3
+- id: PP
+  votes: 92742
+  name: PARTIDO POPULAR
+  seats: 2
+- id: VOX
+  votes: 64016
+  name: VOX
+  seats: 1
+- id: PODEMOS-IU
+  votes: 33971
+  name: UNIDAS PODEMOS
+  seats: 0
+- id: Cs
+  votes: 29520
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 2400
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PUM+J
+  votes: 925
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 674
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0

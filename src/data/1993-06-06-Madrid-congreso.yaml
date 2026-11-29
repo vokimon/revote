@@ -1,0 +1,101 @@
+name: congresoMadrid-1993-06-06
+call: congreso
+circumscription: Madrid
+date: '1993-06-06'
+real: true
+seats: 34
+threshold_percent: 3
+census: 3977062
+participation: 3138511
+abstention: 838551
+nullvotes: 12361
+blankvotes: 30554
+candidatures:
+- id: PP
+  votes: 1373042
+  name: PARTIDO POPULAR
+  seats: 16
+- id: PSOE
+  votes: 1093015
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 13
+- id: IU
+  votes: 455685
+  name: IZQUIERDA UNIDA
+  seats: 5
+- id: CDS
+  votes: 93347
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 33295
+  name: LOS VERDES
+  seats: 0
+- id: ARM-ADE
+  votes: 13782
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: LE
+  votes: 10429
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: PST
+  votes: 4808
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: E U
+  votes: 3745
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: PRIM
+  votes: 1917
+  name: PARTIDO REGIONAL INDEPENDIENTE MADRILEÑO
+  seats: 0
+- id: FE-JONS
+  votes: 1488
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: POR
+  votes: 1391
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: FE (I)
+  votes: 1212
+  name: FALANGE ESPAÑOLA INDEPENDIENTE
+  seats: 0
+- id: PLN
+  votes: 1209
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: ARDE
+  votes: 1202
+  name: A.R.D.E. FEDERACION REPUBLICANA
+  seats: 0
+- id: ACI
+  votes: 1189
+  name: A.C.I. PANTERAS GRISES DE ESPAÑA
+  seats: 0
+- id: MCE
+  votes: 1178
+  name: MOVIMIENTO CATOLICO ESPAÑOL
+  seats: 0
+- id: PH
+  votes: 1079
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: TC-PNC
+  votes: 805
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: FPE
+  votes: 641
+  name: FRENTE PROGRESISTA DE ESPAÑA
+  seats: 0
+- id: UPL
+  votes: 608
+  name: UNION DEL PUEBLO LEONES
+  seats: 0
+- id: NPS
+  votes: 529
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0

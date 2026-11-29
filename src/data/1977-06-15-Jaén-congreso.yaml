@@ -1,0 +1,69 @@
+name: congresoJaén-1977-06-15
+call: congreso
+circumscription: Jaén
+date: '1977-06-15'
+real: true
+seats: 7
+threshold_percent: 3
+census: 403142
+participation: 316613
+abstention: 86529
+nullvotes: 2436
+blankvotes: 269
+candidatures:
+- id: PSOE
+  votes: 123708
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: UCD
+  votes: 103697
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PCE
+  votes: 29847
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: AP
+  votes: 26422
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: ASA
+  votes: 8439
+  name: AGRUP.ELEC. Y PART.INDEP. ACCION SOCIAL AGRARIA
+  seats: 0
+- id: PSP-US
+  votes: 6476
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: URA
+  votes: 5291
+  name: UNIDAD REGIONAL ANDALUZA
+  seats: 0
+- id: FDC-EDC
+  votes: 3071
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: ASDCI
+  votes: 2135
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: CJA
+  votes: 1308
+  name: ASOCIACION CIRCULOS JOSE ANTONIO
+  seats: 0
+- id: FDI
+  votes: 1278
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: PAE
+  votes: 833
+  name: PARTIDO AGRARIO ESPAÑOL
+  seats: 0
+- id: FJONSA
+  votes: 807
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: PLI
+  votes: 596
+  name: PARTIDO LIBERAL INDEPENDIENTE
+  seats: 0

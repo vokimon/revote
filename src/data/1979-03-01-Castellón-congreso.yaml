@@ -1,0 +1,81 @@
+name: congresoCastellón-1979-03-01
+call: congreso
+circumscription: Castellón
+date: '1979-03-01'
+real: true
+seats: 5
+threshold_percent: 3
+census: 309494
+participation: 243601
+abstention: 65893
+nullvotes: 3302
+blankvotes: 791
+candidatures:
+- id: UCD
+  votes: 111359
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 85727
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PCE
+  votes: 17361
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CD
+  votes: 8382
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: UN
+  votes: 5033
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: PSOE-H
+  votes: 2913
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: PCARL
+  votes: 1275
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: BEAN
+  votes: 1060
+  name: BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL
+  seats: 0
+- id: PTE
+  votes: 1012
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 962
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: ORT
+  votes: 957
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: MC-OIC
+  votes: 921
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: IR
+  votes: 887
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PCT
+  votes: 480
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FJONSA
+  votes: 421
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: POC
+  votes: 417
+  name: PARTIDO OBRERO Y CAMPESINO
+  seats: 0
+- id: LCR
+  votes: 341
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0

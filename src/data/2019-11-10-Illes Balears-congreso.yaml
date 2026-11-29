@@ -1,0 +1,57 @@
+name: congresoIlles Balears-2019-11-10
+call: congreso
+circumscription: Illes Balears
+date: '2019-11-10'
+real: true
+seats: 8
+threshold_percent: 3
+census: 807170
+participation: 458592
+abstention: 348578
+nullvotes: 4393
+blankvotes: 4668
+candidatures:
+- id: PSOE
+  votes: 115567
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PP
+  votes: 103722
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PODEMOS-IU
+  votes: 82225
+  name: UNIDAS PODEMOS
+  seats: 2
+- id: VOX
+  votes: 77520
+  name: VOX
+  seats: 2
+- id: Cs
+  votes: 33451
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: MÉS-ESQUERRA
+  votes: 18295
+  name: MÉS ESQUERRA
+  seats: 0
+- id: MÁS PAÍS
+  votes: 10652
+  name: MÁS PAÍS
+  seats: 0
+- id: PACMA
+  votes: 6207
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 947
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 573
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: P-LIB
+  votes: 372
+  name: PARTIDO LIBERTARIO
+  seats: 0

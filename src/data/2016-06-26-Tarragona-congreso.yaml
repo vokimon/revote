@@ -1,0 +1,49 @@
+name: congresoTarragona-2016-06-26
+call: congreso
+circumscription: Tarragona
+date: '2016-06-26'
+real: true
+seats: 6
+threshold_percent: 3
+census: 562990
+participation: 347861
+abstention: 215129
+nullvotes: 3241
+blankvotes: 3060
+candidatures:
+- id: ECP
+  votes: 75328
+  name: EN COMÚ PODEM-GUANYEM EL CANVI
+  seats: 1
+- id: ERC-CATSÍ
+  votes: 67759
+  name: ESQUERRA REPUBLICANA/CATALUNYA SÍ
+  seats: 1
+- id: PSOE
+  votes: 53967
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: PP
+  votes: 51241
+  name: PARTIDO POPULAR
+  seats: 1
+- id: CDC
+  votes: 47226
+  name: CONVERGÈNCIA DEMOCRÀTICA DE CATALUNYA
+  seats: 1
+- id: C's
+  votes: 39082
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PACMA
+  votes: 5680
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 853
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PCPE
+  votes: 424
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

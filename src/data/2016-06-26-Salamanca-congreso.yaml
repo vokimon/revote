@@ -1,0 +1,49 @@
+name: congresoSalamanca-2016-06-26
+call: congreso
+circumscription: Salamanca
+date: '2016-06-26'
+real: true
+seats: 4
+threshold_percent: 3
+census: 308612
+participation: 204615
+abstention: 103997
+nullvotes: 2132
+blankvotes: 1443
+candidatures:
+- id: PP
+  votes: 97672
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 43252
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: C's
+  votes: 31878
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PODEMOS-IU-EQUO
+  votes: 25441
+  name: UNIDOS PODEMOS
+  seats: 0
+- id: PACMA
+  votes: 1359
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: UPyD
+  votes: 683
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 326
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PREPAL
+  votes: 233
+  name: PARTIDO REGIONALISTA DEL PAÍS LEONÉS
+  seats: 0
+- id: PCPE
+  votes: 196
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0

@@ -1,0 +1,81 @@
+name: congresoCastellón-1993-06-06
+call: congreso
+circumscription: Castellón
+date: '1993-06-06'
+real: true
+seats: 5
+threshold_percent: 3
+census: 356994
+participation: 289589
+abstention: 67405
+nullvotes: 2267
+blankvotes: 1881
+candidatures:
+- id: PP
+  votes: 128916
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 113752
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 20250
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: UPV
+  votes: 6135
+  name: UNITAT DEL POBLE VALENCIA
+  seats: 0
+- id: CDS
+  votes: 5867
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: UV
+  votes: 5014
+  name: UNIO VALENCIANA
+  seats: 0
+- id: VERDES
+  votes: 2294
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 1096
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 564
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: ARDE
+  votes: 501
+  name: A.R.D.E. FEDERACION REPUBLICANA
+  seats: 0
+- id: POR
+  votes: 209
+  name: PARTIDO OBRERO REVOLUCIONARIO
+  seats: 0
+- id: ENV
+  votes: 164
+  name: ESQUERRA NACIONALISTA VALENCIANA
+  seats: 0
+- id: FE-JONS
+  votes: 163
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: PC
+  votes: 158
+  name: PARTIDO CANTONALISTA
+  seats: 0
+- id: PLN
+  votes: 140
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: NPS
+  votes: 119
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PH
+  votes: 99
+  name: PARTIDO HUMANISTA
+  seats: 0

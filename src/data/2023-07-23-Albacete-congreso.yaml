@@ -1,0 +1,45 @@
+name: congresoAlbacete-2023-07-23
+call: congreso
+circumscription: Albacete
+date: '2023-07-23'
+real: true
+seats: 4
+threshold_percent: 3
+census: 307988
+participation: 223917
+abstention: 84071
+nullvotes: 2726
+blankvotes: 1834
+candidatures:
+- id: PP
+  votes: 88299
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 76322
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: VOX
+  votes: 36750
+  name: VOX
+  seats: 0
+- id: SUMAR
+  votes: 15834
+  name: SUMAR
+  seats: 0
+- id: PACMA
+  votes: 1261
+  name: PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE
+  seats: 0
+- id: FO
+  votes: 381
+  name: FRENTE OBRERO
+  seats: 0
+- id: PUM+J
+  votes: 325
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: RECORTES CERO
+  votes: 185
+  name: RECORTES CERO
+  seats: 0

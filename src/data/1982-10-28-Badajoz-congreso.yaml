@@ -1,0 +1,61 @@
+name: congresoBadajoz-1982-10-28
+call: congreso
+circumscription: Badajoz
+date: '1982-10-28'
+real: true
+seats: 7
+threshold_percent: 3
+census: 460056
+participation: 371485
+abstention: 88571
+nullvotes: 6288
+blankvotes: 1530
+candidatures:
+- id: PSOE
+  votes: 209144
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: AP-PDP
+  votes: 85296
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: UCD
+  votes: 30647
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PCE
+  votes: 15368
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: EU
+  votes: 14160
+  name: EXTREMADURA UNIDA
+  seats: 0
+- id: CDS
+  votes: 5288
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PST
+  votes: 1310
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: FN
+  votes: 895
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: SE
+  votes: 683
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0
+- id: CUC
+  votes: 611
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: UCE
+  votes: 225
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 40
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0

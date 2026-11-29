@@ -1,0 +1,65 @@
+name: congresoJaén-1982-10-28
+call: congreso
+circumscription: Jaén
+date: '1982-10-28'
+real: true
+seats: 7
+threshold_percent: 3
+census: 448573
+participation: 367372
+abstention: 81201
+nullvotes: 3651
+blankvotes: 604
+candidatures:
+- id: PSOE
+  votes: 207754
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: AP-PDP
+  votes: 83833
+  name: ALIANZA POPULAR - PARTIDO DEMOCRATA POPULAR
+  seats: 2
+- id: UCD
+  votes: 32456
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 0
+- id: PCE
+  votes: 26829
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSA-PA
+  votes: 4750
+  name: PARTIDO SOCIALISTA DE ANDALUCIA - PARTIDO ANDALUZ
+  seats: 0
+- id: CDS
+  votes: 3363
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: FN
+  votes: 1789
+  name: ASOCIACION POLITICA FUERZA NUEVA
+  seats: 0
+- id: PST
+  votes: 986
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: CUC
+  votes: 425
+  name: CANDIDATURA DE UNIDAD COMUNISTA
+  seats: 0
+- id: MFE
+  votes: 285
+  name: MOVIMIENTO FALANGISTA DE ESPAÑA
+  seats: 0
+- id: PAE
+  votes: 222
+  name: PARTIDO AGRARIO ESPAÑOL
+  seats: 0
+- id: UCE
+  votes: 214
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: SE
+  votes: 211
+  name: SOLIDARIDAD ESPAÑOLA
+  seats: 0

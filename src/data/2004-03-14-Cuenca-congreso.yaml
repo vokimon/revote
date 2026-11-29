@@ -1,0 +1,73 @@
+name: congresoCuenca-2004-03-14
+call: congreso
+circumscription: Cuenca
+date: '2004-03-14'
+real: true
+seats: 3
+threshold_percent: 3
+census: 165576
+participation: 134862
+abstention: 30714
+nullvotes: 1102
+blankvotes: 2091
+candidatures:
+- id: PP
+  votes: 66515
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 60697
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 3258
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 191
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: TC-PNC
+  votes: 181
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: CENB
+  votes: 171
+  name: CIUDADANOS EN BLANCO
+  seats: 0
+- id: PFyV
+  votes: 129
+  name: PARTIDO FAMILIA Y VIDA
+  seats: 0
+- id: PH
+  votes: 112
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: IR
+  votes: 91
+  name: IZQUIERDA REPUBLICANA
+  seats: 0
+- id: PCPE
+  votes: 84
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE de las JONS
+  votes: 62
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: DN
+  votes: 61
+  name: DEMOCRACIA NACIONAL
+  seats: 0
+- id: FA
+  votes: 46
+  name: FALANGE AUTENTICA
+  seats: 0
+- id: MSR
+  votes: 37
+  name: MOVIMIENTO SOCIAL REPUBLICANO
+  seats: 0
+- id: FE
+  votes: 34
+  name: LA FALANGE
+  seats: 0

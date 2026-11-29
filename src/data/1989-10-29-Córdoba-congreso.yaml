@@ -1,0 +1,73 @@
+name: congresoCórdoba-1989-10-29
+call: congreso
+circumscription: Córdoba
+date: '1989-10-29'
+real: true
+seats: 7
+threshold_percent: 3
+census: 562348
+participation: 422777
+abstention: 139571
+nullvotes: 2391
+blankvotes: 1565
+candidatures:
+- id: PSOE
+  votes: 207503
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 5
+- id: IU
+  votes: 77106
+  name: IZQUIERDA UNIDA
+  seats: 1
+- id: PP
+  votes: 76561
+  name: PARTIDO POPULAR
+  seats: 1
+- id: PA
+  votes: 24714
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: CDS
+  votes: 21110
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: RUIZ-MATEOS
+  votes: 4893
+  name: AGRUPACION RUIZ-MATEOS
+  seats: 0
+- id: PTE-UC
+  votes: 1504
+  name: PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA
+  seats: 0
+- id: LV-LV
+  votes: 1343
+  name: LOS VERDES-LISTA VERDE
+  seats: 0
+- id: PST
+  votes: 1271
+  name: PARTIDO SOCIALISTA DE LOS TRABAJADORES
+  seats: 0
+- id: LVE
+  votes: 1153
+  name: LOS VERDES ECOLOGISTAS
+  seats: 0
+- id: PCPE
+  votes: 705
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 368
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: AR
+  votes: 216
+  name: ALIANZA POR LA REPUBLICA
+  seats: 0
+- id: PH
+  votes: 214
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: PED
+  votes: 160
+  name: UNIDAD CENTRISTA-P.E.D.
+  seats: 0

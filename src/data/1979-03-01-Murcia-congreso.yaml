@@ -1,0 +1,73 @@
+name: congresoMurcia-1979-03-01
+call: congreso
+circumscription: Murcia
+date: '1979-03-01'
+real: true
+seats: 8
+threshold_percent: 3
+census: 635376
+participation: 461971
+abstention: 173405
+nullvotes: 5762
+blankvotes: 2082
+candidatures:
+- id: PSOE
+  votes: 178621
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: UCD
+  votes: 178229
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 4
+- id: PCE
+  votes: 36090
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: CD
+  votes: 25903
+  name: COALICION DEMOCRATICA
+  seats: 0
+- id: PSOE-H
+  votes: 7784
+  name: PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)
+  seats: 0
+- id: UN
+  votes: 6925
+  name: PARTIDO UNION NACIONAL
+  seats: 0
+- id: P-CANT
+  votes: 6290
+  name: PARTIDO CANTONAL
+  seats: 0
+- id: ORT
+  votes: 4715
+  name: ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES
+  seats: 0
+- id: PCARL
+  votes: 1847
+  name: PARTIDO CARLISTA
+  seats: 0
+- id: PTE
+  votes: 1841
+  name: PARTIDO DEL TRABAJO DE ESPAÑA
+  seats: 0
+- id: OCEBR-UCE
+  votes: 1684
+  name: ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA
+  seats: 0
+- id: FJONSA
+  votes: 1469
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0
+- id: MC-OIC
+  votes: 1157
+  name: MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA
+  seats: 0
+- id: PCT
+  votes: 1050
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES
+  seats: 0
+- id: LCR
+  votes: 522
+  name: LIGA COMUNISTA REVOLUCIONARIA
+  seats: 0

@@ -1,0 +1,61 @@
+name: congresoLugo-2019-11-10
+call: congreso
+circumscription: Lugo
+date: '2019-11-10'
+real: true
+seats: 4
+threshold_percent: 3
+census: 344446
+participation: 183141
+abstention: 161305
+nullvotes: 2996
+blankvotes: 2094
+candidatures:
+- id: PP
+  votes: 68530
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 57537
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-EU
+  votes: 16548
+  name: EN COMÚN-UNIDAS PODEMOS
+  seats: 0
+- id: VOX
+  votes: 14652
+  name: VOX
+  seats: 0
+- id: BNG
+  votes: 12940
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 0
+- id: Cs
+  votes: 5811
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 0
+- id: PACMA
+  votes: 1190
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 237
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: PUM+J
+  votes: 221
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCOE
+  votes: 178
+  name: PARTIDO COMUNISTA OBRERO ESPAÑOL
+  seats: 0
+- id: PCTE
+  votes: 135
+  name: PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA
+  seats: 0
+- id: C 21
+  votes: 72
+  name: CONVERXENCIA 21
+  seats: 0

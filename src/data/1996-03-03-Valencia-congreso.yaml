@@ -1,0 +1,81 @@
+name: congresoValencia-1996-03-03
+call: congreso
+circumscription: Valencia
+date: '1996-03-03'
+real: true
+seats: 16
+threshold_percent: 3
+census: 1781719
+participation: 1453121
+abstention: 328598
+nullvotes: 6731
+blankvotes: 11175
+candidatures:
+- id: PP
+  votes: 607914
+  name: PARTIDO POPULAR
+  seats: 7
+- id: PSOE
+  votes: 534847
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 6
+- id: IU
+  votes: 174807
+  name: IZQUIERDA UNIDA
+  seats: 2
+- id: UV
+  votes: 81350
+  name: UNIO VALENCIANA
+  seats: 1
+- id: UPV-BN
+  votes: 16850
+  name: UNITAT DEL POBLE VALENCIA-BLOC NACIONALISTA
+  seats: 0
+- id: LVE
+  votes: 11249
+  name: LOS VERDES EUROPEOS
+  seats: 0
+- id: UC
+  votes: 1599
+  name: UNION CENTRISTA
+  seats: 0
+- id: ERC
+  votes: 1420
+  name: ESQUERRA REPUBLICANA DE CATALUNYA
+  seats: 0
+- id: PCPE
+  votes: 1415
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: FEA
+  votes: 621
+  name: FALANGE ESPAÑOLA AUTENTICA
+  seats: 0
+- id: ENV
+  votes: 574
+  name: ESQUERRA NACIONALISTA VALENCIANA
+  seats: 0
+- id: PH
+  votes: 486
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: CR
+  votes: 482
+  name: COALICION REPUBLICANA
+  seats: 0
+- id: PRT
+  votes: 475
+  name: PARTIDO REVOLUCIONARIO DE LOS TRABAJADORES
+  seats: 0
+- id: AUN
+  votes: 428
+  name: ALIANZA POR LA UNIDAD NACIONAL
+  seats: 0
+- id: ALAS
+  votes: 402
+  name: AGRUPACION LIBERAL AUTONOMISTA Y SOCIAL
+  seats: 0
+- id: LAE
+  votes: 296
+  name: LIGA AUTONOMA ESPAÑOLA
+  seats: 0

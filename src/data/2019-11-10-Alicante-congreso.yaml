@@ -1,0 +1,65 @@
+name: congresoAlicante-2019-11-10
+call: congreso
+circumscription: Alicante
+date: '2019-11-10'
+real: true
+seats: 12
+threshold_percent: 3
+census: 1276691
+participation: 860050
+abstention: 416641
+nullvotes: 8334
+blankvotes: 6778
+candidatures:
+- id: PSOE
+  votes: 240202
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: PP
+  votes: 207310
+  name: PARTIDO POPULAR
+  seats: 3
+- id: VOX
+  votes: 167395
+  name: VOX
+  seats: 3
+- id: PODEMOS-IU
+  votes: 108533
+  name: UNIDAS PODEMOS
+  seats: 1
+- id: Cs
+  votes: 69143
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: MÉS COMPROMÍS
+  votes: 35612
+  name: MÉS COMPROMÍS
+  seats: 0
+- id: PACMA
+  votes: 9417
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: AVANT ADELANTE LOS VERDES
+  votes: 2337
+  name: AVANT ADELANTE LOS VERDES
+  seats: 0
+- id: ERPV
+  votes: 1683
+  name: ESQUERRA REPUBLICANA DEL PAÍS VALENCIÀ
+  seats: 0
+- id: PUM+J
+  votes: 948
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: PCPE
+  votes: 911
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: RECORTES CERO-GV
+  votes: 891
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: P-LIB
+  votes: 556
+  name: PARTIDO LIBERTARIO
+  seats: 0

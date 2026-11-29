@@ -1,0 +1,57 @@
+name: congresoCuenca-1993-06-06
+call: congreso
+circumscription: Cuenca
+date: '1993-06-06'
+real: true
+seats: 3
+threshold_percent: 3
+census: 167311
+participation: 137918
+abstention: 29393
+nullvotes: 777
+blankvotes: 1064
+candidatures:
+- id: PP
+  votes: 64408
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 59763
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU
+  votes: 7041
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 3325
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 497
+  name: LOS VERDES
+  seats: 0
+- id: TC-PNC
+  votes: 361
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: LE
+  votes: 235
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: ARM-ADE
+  votes: 232
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: UC
+  votes: 124
+  name: UNION CASTELLANISTA
+  seats: 0
+- id: PLN
+  votes: 51
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 40
+  name: PARTIDO HUMANISTA
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoHuelva-1977-06-15
+call: congreso
+circumscription: Huelva
+date: '1977-06-15'
+real: true
+seats: 5
+threshold_percent: 3
+census: 255557
+participation: 189961
+abstention: 65596
+nullvotes: 2710
+blankvotes: 295
+candidatures:
+- id: UCD
+  votes: 89494
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 3
+- id: PSOE
+  votes: 63172
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PCE
+  votes: 10217
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: AP
+  votes: 9415
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 0
+- id: PSP-US
+  votes: 4819
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: AET
+  votes: 2974
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: FDC-EDC
+  votes: 2604
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: ASDCI
+  votes: 2214
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: RSE
+  votes: 1059
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0
+- id: FDI
+  votes: 988
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0

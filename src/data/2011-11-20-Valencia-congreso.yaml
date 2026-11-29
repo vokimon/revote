@@ -1,0 +1,73 @@
+name: congresoValencia-2011-11-20
+call: congreso
+circumscription: Valencia
+date: '2011-11-20'
+real: true
+seats: 16
+threshold_percent: 3
+census: 1921158
+participation: 1439140
+abstention: 482018
+nullvotes: 15754
+blankvotes: 14515
+candidatures:
+- id: PP
+  votes: 743604
+  name: PARTIDO POPULAR
+  seats: 9
+- id: PSOE
+  votes: 370499
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: IU-LV
+  votes: 96417
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 1
+- id: COMPROMÍS-Q
+  votes: 85797
+  name: BLOC-INICIATIVA-VERDS-EQUO-COALICIÓ COMPROMÍS
+  seats: 1
+- id: UPyD
+  votes: 84394
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 1
+- id: PACMA
+  votes: 6381
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: ESPAÑA 2000
+  votes: 5579
+  name: ESPAÑA 2000
+  seats: 0
+- id: Eb
+  votes: 3972
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: ESQUERRA
+  votes: 3648
+  name: ESQUERRA REPUBLICANA
+  seats: 0
+- id: UxV
+  votes: 2210
+  name: UNITS X VALENCIA
+  seats: 0
+- id: P.C.P.E.
+  votes: 1742
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: C.D.L.
+  votes: 1543
+  name: CENTRO DEMOCRATICO LIBERAL
+  seats: 0
+- id: PH
+  votes: 1221
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: RPS
+  votes: 958
+  name: REPUBLICANOS
+  seats: 0
+- id: UCE
+  votes: 906
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

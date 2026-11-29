@@ -1,0 +1,61 @@
+name: congresoJaén-1986-06-22
+call: congreso
+circumscription: Jaén
+date: '1986-06-22'
+real: true
+seats: 6
+threshold_percent: 3
+census: 487364
+participation: 369925
+abstention: 117439
+nullvotes: 4141
+blankvotes: 1171
+candidatures:
+- id: PSOE
+  votes: 201494
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AP-PDP-PL
+  votes: 98395
+  name: COALICION POPULAR
+  seats: 2
+- id: IU
+  votes: 33569
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 19507
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: PA
+  votes: 4483
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: PRD
+  votes: 2569
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: MUC
+  votes: 2042
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PSPA
+  votes: 976
+  name: PARTIDO SOCIALISTA DEL PUEBLO ANDALUZ
+  seats: 0
+- id: FE-JONS
+  votes: 534
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: UCE
+  votes: 390
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: POSI
+  votes: 338
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
+- id: UPR
+  votes: 316
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0

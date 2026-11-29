@@ -1,0 +1,81 @@
+name: congresoValladolid-1993-06-06
+call: congreso
+circumscription: Valladolid
+date: '1993-06-06'
+real: true
+seats: 5
+threshold_percent: 3
+census: 400968
+participation: 322825
+abstention: 78143
+nullvotes: 2357
+blankvotes: 3991
+candidatures:
+- id: PP
+  votes: 145368
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 115617
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: IU
+  votes: 37532
+  name: IZQUIERDA UNIDA
+  seats: 0
+- id: CDS
+  votes: 11408
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: VERDES
+  votes: 2141
+  name: LOS VERDES
+  seats: 0
+- id: LE
+  votes: 1220
+  name: LOS ECOLOGISTAS
+  seats: 0
+- id: URCL
+  votes: 908
+  name: UNIDAD REGIONALISTA DE CASTILLA Y LEON
+  seats: 0
+- id: ARM-ADE
+  votes: 573
+  name: AGRUPACION RUIZ-MATEOS-ALIANZA DEMOCR. EUROPEA
+  seats: 0
+- id: TC-PNC
+  votes: 441
+  name: TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO
+  seats: 0
+- id: FE-JONS
+  votes: 342
+  name: FALANGE ESPAÑOLA DE LAS J.O.N.S.
+  seats: 0
+- id: UC
+  votes: 222
+  name: UNION CASTELLANISTA
+  seats: 0
+- id: UPL
+  votes: 149
+  name: UNION DEL PUEBLO LEONES
+  seats: 0
+- id: PLN
+  votes: 132
+  name: PARTIDO DE LA LEY NATURAL
+  seats: 0
+- id: PH
+  votes: 132
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: MCES
+  votes: 107
+  name: MONARQUIA CRISTIANA ESPAÑOLA SOCIALDEMOCRATA
+  seats: 0
+- id: NPS
+  votes: 99
+  name: COALICION POR UN NUEVO PARTIDO SOCIALISTA
+  seats: 0
+- id: PB
+  votes: 86
+  name: PARTIDO DE EL BIERZO
+  seats: 0

@@ -1,0 +1,61 @@
+name: congresoZaragoza-2016-06-26
+call: congreso
+circumscription: Zaragoza
+date: '2016-06-26'
+real: true
+seats: 7
+threshold_percent: 3
+census: 734064
+participation: 517144
+abstention: 216920
+nullvotes: 4009
+blankvotes: 4124
+candidatures:
+- id: PP
+  votes: 179211
+  name: PARTIDO POPULAR
+  seats: 3
+- id: PSOE
+  votes: 125321
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: PODEMOS-IU-EQUO
+  votes: 104199
+  name: UNIDOS PODEMOS
+  seats: 1
+- id: C's
+  votes: 86434
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 1
+- id: PACMA
+  votes: 5025
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: EB
+  votes: 3032
+  name: ESCAÑOS EN BLANCO
+  seats: 0
+- id: VOX
+  votes: 1614
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 1395
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 1137
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: MAS
+  votes: 568
+  name: MOVIMIENTO ARAGONÉS SOCIAL
+  seats: 0
+- id: PCPE
+  votes: 564
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: INDEPENDIENTES-FIA
+  votes: 511
+  name: INDEPENDIENTES POR ARAGÓN
+  seats: 0

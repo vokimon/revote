@@ -1,0 +1,65 @@
+name: congresoMadrid-2016-06-26
+call: congreso
+circumscription: Madrid
+date: '2016-06-26'
+real: true
+seats: 36
+threshold_percent: 3
+census: 4927932
+participation: 3489376
+abstention: 1438556
+nullvotes: 23581
+blankvotes: 18137
+candidatures:
+- id: PP
+  votes: 1325665
+  name: PARTIDO POPULAR
+  seats: 15
+- id: PODEMOS-IU-EQUO
+  votes: 737885
+  name: UNIDOS PODEMOS
+  seats: 8
+- id: PSOE
+  votes: 678340
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 7
+- id: C's
+  votes: 616503
+  name: CIUDADANOS-PARTIDO DE LA CIUDADANÍA
+  seats: 6
+- id: PACMA
+  votes: 39117
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: VOX
+  votes: 16803
+  name: VOX
+  seats: 0
+- id: UPyD
+  votes: 14659
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: RECORTES CERO-GRUPO VERDE
+  votes: 7377
+  name: RECORTES CERO-GRUPO VERDE
+  seats: 0
+- id: FE de las JONS
+  votes: 3946
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: PCPE
+  votes: 3110
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PH
+  votes: 2148
+  name: PARTIDO HUMANISTA
+  seats: 0
+- id: P-LIB
+  votes: 1111
+  name: PARTIDO LIBERTARIO
+  seats: 0
+- id: SAIn
+  votes: 994
+  name: SOLIDARIDAD Y AUTOGESTIÓN INTERNACIONALISTA
+  seats: 0

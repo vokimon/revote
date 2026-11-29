@@ -1,0 +1,77 @@
+name: congresoA Coruña-1977-06-15
+call: congreso
+circumscription: A Coruña
+date: '1977-06-15'
+real: true
+seats: 9
+threshold_percent: 3
+census: 731499
+participation: 461870
+abstention: 269629
+nullvotes: 10986
+blankvotes: 2458
+candidatures:
+- id: UCD
+  votes: 221996
+  name: UNION DE CENTRO DEMOCRATICO
+  seats: 6
+- id: PSOE
+  votes: 78598
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: AP
+  votes: 50256
+  name: FEDERACION DE PARTIDOS DE ALIANZA POPULAR
+  seats: 1
+- id: PSP-US
+  votes: 23978
+  name: PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA
+  seats: 0
+- id: PCE
+  votes: 16777
+  name: PARTIDO COMUNISTA DE ESPAÑA
+  seats: 0
+- id: PSG
+  votes: 16660
+  name: PARTIDO SOCIALISTA GALEGO
+  seats: 0
+- id: FDC-EDC
+  votes: 12674
+  name: COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA
+  seats: 0
+- id: BNPG
+  votes: 8027
+  name: BLOQUE NACIONAL POPULAR GALLEGO
+  seats: 0
+- id: ASDCI
+  votes: 4728
+  name: ALIANZA SOCIALISTA DEMOCRATICA
+  seats: 0
+- id: PDG
+  votes: 3196
+  name: PARTIDO DEMOCRATA GALLEGO
+  seats: 0
+- id: FDI
+  votes: 2705
+  name: FRENTE DEMOCRATICO DE IZQUIERDAS
+  seats: 0
+- id: AN18
+  votes: 2116
+  name: ALIANZA NACIONAL 18 DE JULIO
+  seats: 0
+- id: RSE
+  votes: 2000
+  name: REFORMA SOCIAL ESPAÑOLA
+  seats: 0
+- id: AET
+  votes: 1833
+  name: AGRUPACION ELECTORAL DE TRABAJADORES
+  seats: 0
+- id: FUT
+  votes: 1738
+  name: FRENTE UNIDAD DE LOS TRABAJADORES
+  seats: 0
+- id: FJONSA
+  votes: 1144
+  name: FALANGE ESPAÑOLA DE LAS JONS AUTENTICA
+  seats: 0

@@ -1,0 +1,53 @@
+name: congresoHuesca-2011-11-20
+call: congreso
+circumscription: Huesca
+date: '2011-11-20'
+real: true
+seats: 3
+threshold_percent: 3
+census: 175713
+participation: 122687
+abstention: 53026
+nullvotes: 2117
+blankvotes: 2890
+candidatures:
+- id: PP
+  votes: 58435
+  name: PARTIDO POPULAR
+  seats: 2
+- id: PSOE
+  votes: 40721
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 1
+- id: IU-LV
+  votes: 9937
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 5408
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 1471
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 558
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: PIRATA
+  votes: 403
+  name: PARTIDO PIRATA
+  seats: 0
+- id: P.C.P.E.
+  votes: 354
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: PUM+J
+  votes: 286
+  name: POR UN MUNDO MÁS JUSTO
+  seats: 0
+- id: UCE
+  votes: 107
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0

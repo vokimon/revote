@@ -1,0 +1,57 @@
+name: congresoPontevedra-2011-11-20
+call: congreso
+circumscription: Pontevedra
+date: '2011-11-20'
+real: true
+seats: 7
+threshold_percent: 3
+census: 890054
+participation: 568485
+abstention: 321569
+nullvotes: 9706
+blankvotes: 8068
+candidatures:
+- id: PP
+  votes: 284079
+  name: PARTIDO POPULAR
+  seats: 4
+- id: PSOE
+  votes: 156880
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 2
+- id: BNG
+  votes: 67227
+  name: BLOQUE NACIONALISTA GALEGO
+  seats: 1
+- id: IU-LV
+  votes: 25834
+  name: 'IZQUIERDA UNIDA-LOS VERDES: LA IZQUIERDA PLURAL'
+  seats: 0
+- id: UPyD
+  votes: 7460
+  name: UNIÓN PROGRESO Y DEMOCRACIA
+  seats: 0
+- id: EQUO
+  votes: 4132
+  name: EQUO
+  seats: 0
+- id: PACMA
+  votes: 2932
+  name: PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL
+  seats: 0
+- id: P.C.P.E.
+  votes: 809
+  name: PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA
+  seats: 0
+- id: C.XXI
+  votes: 518
+  name: CONVERXENCIA VINTEÚN
+  seats: 0
+- id: UCE
+  votes: 432
+  name: UNIFICACIÓN COMUNISTA DE ESPAÑA
+  seats: 0
+- id: SAIn
+  votes: 408
+  name: SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA
+  seats: 0

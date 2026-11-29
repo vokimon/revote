@@ -1,0 +1,61 @@
+name: congresoAlmería-1986-06-22
+call: congreso
+circumscription: Almería
+date: '1986-06-22'
+real: true
+seats: 5
+threshold_percent: 3
+census: 313644
+participation: 212637
+abstention: 101007
+nullvotes: 2570
+blankvotes: 734
+candidatures:
+- id: PSOE
+  votes: 111617
+  name: PARTIDO SOCIALISTA OBRERO ESPAÑOL
+  seats: 4
+- id: AP-PDP-PL
+  votes: 54433
+  name: COALICION POPULAR
+  seats: 1
+- id: CDS
+  votes: 18960
+  name: CENTRO DEMOCRATICO Y SOCIAL
+  seats: 0
+- id: IU
+  votes: 11010
+  name: COALICION IZQUIERDA UNIDA
+  seats: 0
+- id: PRD
+  votes: 5565
+  name: PARTIDO REFORMISTA DEMOCRATICO
+  seats: 0
+- id: PA
+  votes: 3109
+  name: PARTIDO ANDALUCISTA
+  seats: 0
+- id: MUC
+  votes: 1741
+  name: MESA PARA LA UNIDAD DE LOS COMUNISTAS
+  seats: 0
+- id: PSPA
+  votes: 1035
+  name: PARTIDO SOCIALISTA DEL PUEBLO ANDALUZ
+  seats: 0
+- id: UPR
+  votes: 707
+  name: UNIDAD  POPULAR REPUBLICANA
+  seats: 0
+- id: UCE
+  votes: 446
+  name: UNIFICACION COMUNISTA DE ESPAÑA
+  seats: 0
+- id: FE-JONS
+  votes: 428
+  name: FALANGE ESPAÑOLA DE LAS JONS
+  seats: 0
+- id: POSI
+  votes: 282
+  name: PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA
+  seats: 0
