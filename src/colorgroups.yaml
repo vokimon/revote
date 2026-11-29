@@ -1,3 +1,6 @@
+# Ids of a group must never appear together in the same scenario:
+# the group key is also the option identity used by the animations.
+
 '#111':
 - abstention
 lightgrey:
@@ -14,6 +17,7 @@ darkcyan:
 - PP
 - P.P.
 - A.P.
+- AP
 - CC-AP
 - AP-PDP
 - AP-PDP-PL
@@ -27,11 +31,14 @@ gold:
 - ERC-RI.cat
 darkorange:
 - C's
+- Cs
 orangered:
 - PSOE
+- P.S.O.E.
 - PSC-CpC
 - PSC
 - PSC-PSOE
+- PSOE-PROGR.
 limegreen:
 - ICV-EUiA
 - ICV-EA
@@ -39,6 +46,9 @@ limegreen:
 - IC
 - IC-EV
 - IU
+- I.U.
+- IU-LV
+- PCE
 - PSUC
 - PSUC-PCE
 - PSUC-ENE
@@ -46,6 +56,32 @@ dimgrey:
 - PIRATA.CAT
 forestgreen:
 - PACMA
+crimson:
+- UPyD
+- UPYD
+seagreen:
+- RECORTES CERO
+- RECORTES CERO-GV
+- RECORTES CERO-GRUPO VERDE
+- RECORTES CE
+mediumpurple:
+- IR
+- IR-PRE
+tan:
+- PFyV
+- PFiV
+steelblue:
+- UCD
+- CC-UCD
+maroon:
+- UCE
+- U.C.E.
+sienna:
+- POR
+- P.O.R.E.
+yellowgreen:
+- VERDE
+- PEC-VERDE
 
 
 
