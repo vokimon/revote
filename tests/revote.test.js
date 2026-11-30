@@ -84,7 +84,7 @@ describe("Revote", () =>{
         const seats = Object.fromEntries(poll.candidatures.map(c => [c.id, c.dhondtseats]));
         expect(seats).toEqual({
             PP: 2, PSOE: 1, VOX: 1, SUMAR: 1,
-            PACMA: 0, FO: 0, PCTE: 0, Recortes0: 0,
+            PACMA: 0, FO: 0, PCTE: 0, "RECORTES CERO": 0,
         });
         expect(poll.candidatures.reduce((sum, c) => sum + c.votes, 0)).toBe(346888);
     });
