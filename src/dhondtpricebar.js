@@ -221,7 +221,7 @@ class DHondtPriceBarD3 {
 				.attr('height', state.optionsScale.bandwidth())
 				.attr('x', (s) => state.voteScale(0))
 				.attr('width', (s) => state.voteScale(s.seats===undefined?0:s.seats*poll.seatPrice))
-				.attr('fill', (s) => Revote.color(s.id))
+				.attr('fill', (s) => Revote.color(s))
 			;
 			return bar;
 		}
@@ -231,9 +231,9 @@ class DHondtPriceBarD3 {
 				.attr('height', state.optionsScale.bandwidth()-2)
 				.attr('x', (s) => state.voteScale(s.seats!==undefined?s.seats*poll.seatPrice:0))
 				.attr('width', (s) => state.voteScale(s.votes-(s.seats!==undefined?s.seats*poll.seatPrice:0)))
-				.attr('fill', (s) => Revote.color(s.id))
+				.attr('fill', (s) => Revote.color(s))
 				.attr('fill-opacity', 0.4)
-				.attr('stroke', (s) => Revote.color(s.id))
+				.attr('stroke', (s) => Revote.color(s))
 				.attr('stroke-width', 2)
 			;
 			return bar;

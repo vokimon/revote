@@ -44,7 +44,7 @@ var App = {
 		const hemicycleOptions = {
 			options: Revote.scenario()?.options ?? [],
 			identity: option => Revote.optionIdentity(option),
-			color: option => Revote.color(option.id),
+			color: option => Revote.color(option),
 			label: option => option.nocandidature ? option.name : option.id,
 			title: option => Revote.optionDescription(option),
 			onoptionclicked: selectOrigin,

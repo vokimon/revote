@@ -4,6 +4,7 @@ import m from 'mithril';
 import _ from './translate';
 import subscriptable from './subscriptable';
 import * as d3 from 'd3';
+import stringHash from 'string-hash';
 import colorgroups from './colorgroups.yaml';
 import tasks from './tasks'
 
@@ -191,26 +192,20 @@ Revote.transfer = function(scenario, fromOption, toOption, nvotes) {
 };
 
 var optionGroups = {}
+var paletteColor = function(identity) {
+	// Deterministic slot: colors must not depend on load order nor on the id spelling
+	return d3.schemeCategory10[stringHash(identity) % d3.schemeCategory10.length];
+};
 var loadFixedColors = function() {
-	var colors = [];
-	var options = [];
 	Object.keys(colorgroups).map(function(color) {
 		colorgroups[color].map(function(option) {
-			colors.push(color);
-			options.push(option);
 			optionGroups[option] = color;
 		});
 	});
-	var preallocatedColors = d3.scaleOrdinal(colors);
-	var normalColors = d3.scaleOrdinal(d3.schemeCategory10);
-	// Preallocate non-votes
-	options.map(function(option) {
-		preallocatedColors(option);
-	});
-	Revote.color = function(id) {
-		if (options.indexOf(id)!==-1)
-			return preallocatedColors(id);
-		return normalColors(id);
+	Revote.color = function(option) {
+		const group = optionGroups[option.id];
+		if (group) return group;
+		return paletteColor(Revote.optionIdentity(option));
 	};
 };
 

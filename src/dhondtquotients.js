@@ -52,7 +52,7 @@ DHondtQuotients.view = function(vn) {
 				[...Array(ndivisors).keys()].map(function(seat) {
 					if (seat===0)
 						return m('th.candidature', {
-							style: { background: Revote.color(option.id) },
+							style: { background: Revote.color(option) },
 						}, Revote.shortName(option));
 					return m('td'
 						+(seat<=option.seats? '.taken':'')

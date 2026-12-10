@@ -1,4 +1,5 @@
 import { describe, test, expect, vi } from 'vitest';
+import { schemeCategory10 } from 'd3';
 import pristineData from '../src/data/2023-07-23-Cantabria-congreso.yaml';
 import { parseScenarioFilename } from '../src/stockscenarios.js';
 import tasks from '../src/tasks.js';
@@ -171,6 +172,46 @@ describe("Revote", () =>{
                 id: 'abstention',
                 nocandidature: true
             })).toBe('nonvote:abstention');
+        });
+    });
+
+    describe('color', () => {
+        async function colorByOption(options) {
+            vi.resetModules();
+            const { default: freshRevote } = await import('../src/revote.js');
+            return Object.fromEntries(options.map(
+                option => [option.name, freshRevote.color(option)]
+            ));
+        }
+
+        test('color of grouped candidature returns its group color', () => {
+            expect(Revote.color({ id: 'PSOE' })).toBe('orangered');
+        });
+
+        test('color of grouped non-vote returns its group color', () => {
+            expect(Revote.color({ id: 'abstention', nocandidature: true })).toBe('#111');
+        });
+
+        test('color of a renamed continuation matches its previous id', () => {
+            const previous = Revote.color({ id: 'BNG', name: 'Bloque Nacionalista Galego' });
+            const renamed = Revote.color({ id: 'B.N.G.', name: 'Bloque Nacionalista Galego' });
+            expect(renamed).toBe(previous);
+        });
+
+        test('color of ungrouped option belongs to the palette', () => {
+            expect(schemeCategory10).toContain(
+                Revote.color({ id: 'unknown-id', name: 'Partido X' })
+            );
+        });
+
+        test('color does not depend on the order options are queried', async () => {
+            const options = [
+                { id: 'first-id', name: 'Partido Primero' },
+                { id: 'second-id', name: 'Partido Segundo' },
+            ];
+            const forward = await colorByOption(options);
+            const backward = await colorByOption([...options].reverse());
+            expect(backward).toEqual(forward);
         });
     });
 
